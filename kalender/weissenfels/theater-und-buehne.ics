@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theater & Bühne in Weißenfels · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:blk-kulturhaus-weissenfels-20261218-1900-der-nussknacker-ballett@myeven
+ thub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T190000
+DTEND;TZID=Europe/Berlin:20261218T210000
+SUMMARY:Der Nussknacker – Ballett
+LOCATION:Kulturhaus Weißenfels\, Merseburger Straße 14\, 06667 Weißenfel
+ s
+DESCRIPTION:Ballett Der Nussknacker.\nEnde: laut Quelle nicht angegeben\nQu
+ elle (bitte vor dem Besuch prüfen): https://www.weissenfels.de/Kurzmen%C3
+ %BC/Der-Nussknacker-Ballett.php?object=tx\,3678.4.1&ModID=11&FID=3720.2603
+ 22.1&NavID=3678.7&La=1
+URL:https://www.weissenfels.de/Kurzmen%C3%BC/Der-Nussknacker-Ballett.php?ob
+ ject=tx,3678.4.1&ModID=11&FID=3720.260322.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blk-kulturhaus-weissenfels-20270109-1800-the-addams-family-das-musical-
+ kulturphoenix-e-v-de@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270109T180000
+DTEND;TZID=Europe/Berlin:20270109T200000
+SUMMARY:The Addams Family – Das Musical (Kulturphönix e.V.) – Derniere
+LOCATION:Kulturhaus Weißenfels\, Merseburger Straße 14\, 06667 Weißenfel
+ s
+DESCRIPTION:Letzte Vorstellung des Musicals Addams Family vom Verein Kultur
+ phönix.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.weissenfels.de/Kurzmen%C3%BC/The-Addams-Family-Das-M
+ usical-pr%C3%A4sentiert-vom-Kulturph%C3%B6nix-e-V-Derniere.php?object=tx\,
+ 3678.4.1&ModID=11&FID=3720.260874.1&NavID=3678.7&La=1
+URL:https://www.weissenfels.de/Kurzmen%C3%BC/The-Addams-Family-Das-Musical-
+ pr%C3%A4sentiert-vom-Kulturph%C3%B6nix-e-V-Derniere.php?object=tx,3678.4.1
+ &ModID=11&FID=3720.260874.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blk-kulturhaus-weissenfels-20270114-2000-die-feisten-moskito@myeventhub
+ .de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270114T200000
+DTEND;TZID=Europe/Berlin:20270114T220000
+SUMMARY:die feisten – Moskito
+LOCATION:Kulturhaus Weißenfels\, Merseburger Straße 14\, 06667 Weißenfel
+ s
+DESCRIPTION:Musikkabarett des Duos die feisten.\nEnde: laut Quelle nicht an
+ gegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.weissenfels.de
+ /Kurzmen%C3%BC/die-feisten-Moskito.php?object=tx\,3678.4.1&ModID=11&FID=37
+ 20.260337.1&NavID=3678.7&La=1
+URL:https://www.weissenfels.de/Kurzmen%C3%BC/die-feisten-Moskito.php?object
+ =tx,3678.4.1&ModID=11&FID=3720.260337.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blk-kulturhaus-weissenfels-20270312-1930-heissmann-rassau-live-2027@mye
+ venthub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T193000
+DTEND;TZID=Europe/Berlin:20270312T213000
+SUMMARY:Heißmann & Rassau LIVE 2027
+LOCATION:Kulturhaus Weißenfels\, Merseburger Straße 14\, 06667 Weißenfel
+ s
+DESCRIPTION:Comedy mit dem fränkischen Duo Heißmann & Rassau.\nEnde: laut
+  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
+ w.weissenfels.de/Kurzmen%C3%BC/Hei%C3%9Fmann-Rassau-Hei%C3%9Fmann-Rassau-L
+ IVE-2027-.php?object=tx\,3678.4.1&ModID=11&FID=3720.260586.1&NavID=3678.7&
+ La=1
+URL:https://www.weissenfels.de/Kurzmen%C3%BC/Hei%C3%9Fmann-Rassau-Hei%C3%9F
+ mann-Rassau-LIVE-2027-.php?object=tx,3678.4.1&ModID=11&FID=3720.260586.1&N
+ avID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blk-kulturhaus-weissenfels-20270528-2000-farid-if-was-waere-wenn@myeven
+ thub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270528T200000
+DTEND;TZID=Europe/Berlin:20270528T220000
+SUMMARY:FARID – IF – WAS WÄRE WENN …
+LOCATION:Kulturhaus Weißenfels\, Merseburger Straße 14\, 06667 Weißenfel
+ s
+DESCRIPTION:Zaubershow des Magiers Farid.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://www.weissenfels.de/Kurzm
+ en%C3%BC/FARID-IF-WAS-W%C3%84RE-WENN-.php?object=tx\,3678.4.1&ModID=11&FID
+ =3720.260317.1&NavID=3678.7&La=1
+URL:https://www.weissenfels.de/Kurzmen%C3%BC/FARID-IF-WAS-W%C3%84RE-WENN-.p
+ hp?object=tx,3678.4.1&ModID=11&FID=3720.260317.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blk-kulturhaus-weissenfels-20270530-1900-sebastian-klussmann-gefragt-ge
+ sagt-hirn-turbo-mit@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270530T190000
+DTEND;TZID=Europe/Berlin:20270530T210000
+SUMMARY:Sebastian Klussmann – Gefragt – Gesagt: Hirn-Turbo mit Live-Qui
+ z
+LOCATION:Kulturhaus Weißenfels\, Merseburger Straße 14\, 06667 Weißenfel
+ s
+DESCRIPTION:Quiz-Bühnenprogramm mit Sebastian Klussmann.\nEnde: laut Quell
+ e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.weis
+ senfels.de/Kurzmen%C3%BC/Sebastian-Klussmann-Gefragt-Gesagt-Hirn-Turbo-mit
+ -Live-Quiz.php?object=tx\,3678.4.1&ModID=11&FID=3720.260587.1&NavID=3678.7
+ &La=1
+URL:https://www.weissenfels.de/Kurzmen%C3%BC/Sebastian-Klussmann-Gefragt-Ge
+ sagt-Hirn-Turbo-mit-Live-Quiz.php?object=tx,3678.4.1&ModID=11&FID=3720.260
+ 587.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schlager & Party in Sömmerda · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:soem-volkshaus-20261217-1500-heimatgefuehle-zur-weihnachtszeit-2026-pra
+ esentier@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T150000
+DTEND;TZID=Europe/Berlin:20261217T170000
+SUMMARY:Heimatgefühle zur Weihnachtszeit 2026 präsentiert von Sigrid & Ma
+ rina
+LOCATION:Volkshaus Sömmerda\, Weißenseer Straße 33/35\, 99610 Sömmerda
+DESCRIPTION:Schlager- und Volksmusiknachmittag zur Weihnachtszeit.\nEnde: l
+ aut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https:/
+ /www.volkshaus-soemmerda.de/events/heimatgefuhle-zur-weihnachtszeit-2026-p
+ rasentiert-von-sigrid-marina/
+URL:https://www.volkshaus-soemmerda.de/events/heimatgefuhle-zur-weihnachtsz
+ eit-2026-prasentiert-von-sigrid-marina/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soem-volkshaus-20270306-1800-schlager-total-die-grosse-deutsche-hitpara
+ de@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T180000
+DTEND;TZID=Europe/Berlin:20270306T200000
+SUMMARY:Schlager Total – Die große deutsche Hitparade
+LOCATION:Volkshaus Sömmerda\, Weißenseer Straße 33/35\, 99610 Sömmerda
+DESCRIPTION:Schlagershow mit bekannten Hits.\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.volkshaus-soemmer
+ da.de/events/schlager-total-die-grosse-deutsche-hitparade/
+URL:https://www.volkshaus-soemmerda.de/events/schlager-total-die-grosse-deu
+ tsche-hitparade/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soem-volkshaus-20270508-1500-rudy-giovannini-das-grosse-muttertagskonze
+ rt-2027@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270508T150000
+DTEND;TZID=Europe/Berlin:20270508T170000
+SUMMARY:Rudy Giovannini – Das große Muttertagskonzert 2027
+LOCATION:Volkshaus Sömmerda\, Weißenseer Straße 33/35\, 99610 Sömmerda
+DESCRIPTION:Muttertagskonzert mit dem Tenor Rudy Giovannini.\nEnde: laut Qu
+ elle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.v
+ olkshaus-soemmerda.de/events/rudy-giovannini-das-grosse-muttertagskonzert-
+ 2027/
+URL:https://www.volkshaus-soemmerda.de/events/rudy-giovannini-das-grosse-mu
+ ttertagskonzert-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

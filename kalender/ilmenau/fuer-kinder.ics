@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Für Kinder in Ilmenau · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261221-1630-santa-claus-das-musical@myeventhub.d
+ e
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261221T163000
+DTEND;TZID=Europe/Berlin:20261221T183000
+SUMMARY:Santa Claus – Das Musical
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Weihnachtsmusical für die ganze Familie.\nEnde: laut Quelle ni
+ cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhall
+ e-ilmenau.de/events/dingsibumsi-363-2-373-436-263-988-352-577/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-363-2-373-436-263-9
+ 88-352-577/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261223-1600-froschkoenig@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261223T160000
+DTEND;TZID=Europe/Berlin:20261223T180000
+SUMMARY:Froschkönig
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Märchenaufführung für Kinder.\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilmenau
+ .de/events/vorlage-9-747-925/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-9-747-925/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270122-1600-die-schluempfe-das-musical@myeventhu
+ b.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T160000
+DTEND;TZID=Europe/Berlin:20270122T180000
+SUMMARY:Die Schlümpfe – Das Musical
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Familienmusical mit den Schlümpfen.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilm
+ enau.de/events/dingsibumsi-717/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-717/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270207-1510-kinderfasching-ikk@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T151000
+DTEND;TZID=Europe/Berlin:20270207T171000
+SUMMARY:Kinderfasching – IKK
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Kinderfasching des Ilmenauer Karnevalsklubs.\nEnde: laut Quelle
+  nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festh
+ alle-ilmenau.de/events/vorlage-921/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-921/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270314-1500-musical-meets-kids-wenn-das-maerchen
+ buch-durcheina@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270314T150000
+DTEND;TZID=Europe/Berlin:20270314T170000
+SUMMARY:Musical meets Kids – Wenn das Märchenbuch durcheinander gerät
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Familienmusical mit Märchenfiguren.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilm
+ enau.de/events/dingsibumsi-363-2-373-436-263-988-352-117/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-363-2-373-436-263-9
+ 88-352-117/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270318-1500-dibedibedab-das-kikaninchen-musical@
+ myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270318T150000
+DTEND;TZID=Europe/Berlin:20270318T170000
+SUMMARY:Dibedibedab! – Das Kikaninchen-Musical
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Musical mit dem Kikaninchen für kleine Kinder.\nEnde: laut Que
+ lle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.fe
+ sthalle-ilmenau.de/events/automatisch-gespeicherter-entwurf-103-564/
+URL:https://www.festhalle-ilmenau.de/events/automatisch-gespeicherter-entwu
+ rf-103-564/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270415-1630-tabaluga-und-lilli@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270415T163000
+DTEND;TZID=Europe/Berlin:20270415T183000
+SUMMARY:Tabaluga und Lilli
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Familienmusical mit Tabaluga.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilmenau.de
+ /events/vorlage-2/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

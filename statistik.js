@@ -8,6 +8,8 @@
     var intern = /^https?:\/\/([a-z0-9-]+\.)?myeventhub\.de(\/|$)/i.test(document.referrer || '');
     var neu = (!n || n.type === 'navigate') && !intern; // Neuladen, Zurück-Taste und Klicks innerhalb der Seite = kein neuer Besuch
     var rh = ''; try { rh = document.referrer && !intern ? new URL(document.referrer).hostname : ''; } catch (x) {}
+    // Herkunft (Thomas 29.11.2026): ohne Referrer die Kennzeichnung utm_source der Adresse (z. B. „chatgpt.com“), nur Buchstaben/Ziffern/Punkt/Bindestrich
+    if (!rh && !intern) try { rh = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase().replace(/[^a-z0-9.-]/g, '').slice(0, 60); } catch (x) {}
     var d = JSON.stringify({ e: neu ? 1 : 0, p: location.pathname, r: neu ? rh : '' }); // nur Seite + Name der Herkunfts-Website, nie die volle Adresse
     if (navigator.sendBeacon) navigator.sendBeacon(W + '/h', d);
     else fetch(W + '/h', { method: 'POST', body: d, keepalive: true, mode: 'no-cors' });

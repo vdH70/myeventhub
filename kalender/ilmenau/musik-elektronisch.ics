@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elektronisch in Ilmenau · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270327-2000-2-ilmenauer-osterrave-beginn@myevent
+ hub.de
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Beginn: 2. Ilmenauer Osterrave
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Elektronische Osterparty bis in den Morgen.\nLaufzeit: 27.3.202
+ 7 bis 28.3.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.festha
+ lle-ilmenau.de/events/vorlage-15/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-15/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270327-2000-2-ilmenauer-osterrave-ende@myeventhu
+ b.de
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Letzter Tag: 2. Ilmenauer Osterrave
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Elektronische Osterparty bis in den Morgen.\nLaufzeit: 27.3.202
+ 7 bis 28.3.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.festha
+ lle-ilmenau.de/events/vorlage-15/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-15/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270410-2000-alex-christensen-friends-classical-d
+ ance-show@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270410T200000
+DTEND;TZID=Europe/Berlin:20270410T220000
+SUMMARY:Alex Christensen & Friends – Classical Dance Show
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Dance-Klassiker im Orchesterklang.\nEnde: laut Quelle nicht ang
+ egeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilmen
+ au.de/events/dingsibumsi-363-2-373-436-263-988-352-928__trashed-136__trash
+ ed-545/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-363-2-373-436-263-9
+ 88-352-928__trashed-136__trashed-545/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

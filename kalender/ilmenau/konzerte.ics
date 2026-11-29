@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Konzerte in Ilmenau · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261203-1900-peter-orloff-schwarzmeer-kosaken-cho
+ r@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T210000
+SUMMARY:Peter Orloff & Schwarzmeer Kosaken Chor
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert von Peter Orloff mit dem Schwarzmeer Kosaken Chor.\nEnd
+ e: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): htt
+ ps://www.festhalle-ilmenau.de/events/vorlage-9-383/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-9-383/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261204-2000-danceperados-of-ireland-spirit-of-ir
+ ish-christmas@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T200000
+DTEND;TZID=Europe/Berlin:20261204T220000
+SUMMARY:Danceperados of Ireland – Spirit of Irish Christmas
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Irische Tanz- und Musikshow zur Weihnachtszeit.\nEnde: laut Que
+ lle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.fe
+ sthalle-ilmenau.de/events/automatisch-gespeicherter-entwurf-103__trashed-6
+ 65/
+URL:https://www.festhalle-ilmenau.de/events/automatisch-gespeicherter-entwu
+ rf-103__trashed-665/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261212-2000-the-dark-tenor-das-weihnachtskonzert
+ @myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T200000
+DTEND;TZID=Europe/Berlin:20261212T220000
+SUMMARY:The Dark Tenor – Das Weihnachtskonzert
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Weihnachtskonzert von The Dark Tenor zwischen Klassik und Rock.
+ \nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen)
+ : https://www.festhalle-ilmenau.de/events/automatisch-gespeicherter-entwur
+ f-3-870-352/
+URL:https://www.festhalle-ilmenau.de/events/automatisch-gespeicherter-entwu
+ rf-3-870-352/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261213-1600-katharina-herz-praesentiert-das-gros
+ se-weihnachtsf@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T160000
+DTEND;TZID=Europe/Berlin:20261213T180000
+SUMMARY:Katharina Herz präsentiert: Das große Weihnachtsfest
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Schlager-Weihnachtsshow mit Katharina Herz.\nEnde: laut Quelle 
+ nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festha
+ lle-ilmenau.de/events/vorlage-7/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261218-2000-heinz-rudolf-kunze-das-sagt-der-rich
+ tige-live-solo@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T200000
+DTEND;TZID=Europe/Berlin:20261218T220000
+SUMMARY:Heinz Rudolf Kunze – Das sagt der Richtige – Live Solo
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Solokonzert von Heinz Rudolf Kunze.\nEnde: laut Quelle nicht an
+ gegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilme
+ nau.de/events/dingsibumsi-363-2-373-2-780__trashed-803/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-363-2-373-2-780__tr
+ ashed-803/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261219-1930-musical-night-in-concert@myeventhub.
+ de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T193000
+DTEND;TZID=Europe/Berlin:20261219T213000
+SUMMARY:Musical Night in Concert
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert mit Liedern aus bekannten Musicals.\nEnde: laut Quelle 
+ nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festha
+ lle-ilmenau.de/events/vorlage-6/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261227-1600-the-magical-music-of-harry-potter-li
+ ve-in-concert@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+DTEND;TZID=Europe/Berlin:20261227T180000
+SUMMARY:The Magical Music of Harry Potter – Live in Concert
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert mit der Filmmusik aus Harry Potter.\nEnde: laut Quelle 
+ nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festha
+ lle-ilmenau.de/events/485-391/
+URL:https://www.festhalle-ilmenau.de/events/485-391/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20261227-2000-der-herr-der-ringe-der-hobbit-das-ko
+ nzert@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261227T200000
+DTEND;TZID=Europe/Berlin:20261227T220000
+SUMMARY:Der Herr der Ringe & Der Hobbit – Das Konzert
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert mit der Filmmusik aus Herr der Ringe und Hobbit.\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.festhalle-ilmenau.de/events/485-391-847/
+URL:https://www.festhalle-ilmenau.de/events/485-391-847/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270104-1700-neujahrskonzert-mit-dem-sorbischen-n
+ ational-ensemb@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270104T170000
+DTEND;TZID=Europe/Berlin:20270104T190000
+SUMMARY:Neujahrskonzert mit dem Sorbischen National-Ensemble
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Neujahrskonzert des Sorbischen National-Ensembles.\nEnde: laut 
+ Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www
+ .festhalle-ilmenau.de/events/dingsibumsi-363-2-373-436-263-988-352-557/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-363-2-373-436-263-9
+ 88-352-557/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270221-1700-schlager-total-die-grosse-deutsche-h
+ itparade@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T170000
+DTEND;TZID=Europe/Berlin:20270221T190000
+SUMMARY:SCHLAGER TOTAL – Die große deutsche Hitparade
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Schlagershow mit bekannten Hits.\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilmenau
+ .de/events/vorlage-12/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270310-1600-immer-wieder-stefan-die-tour@myevent
+ hub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270310T160000
+DTEND;TZID=Europe/Berlin:20270310T180000
+SUMMARY:Immer wieder Stefan – Die Tour
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Schlagerkonzert „Immer wieder Stefan“ auf Tour.\nEnde: laut
+  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
+ w.festhalle-ilmenau.de/events/vorlage-10-384/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-10-384/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270312-2000-vivaldi-die-vier-jahreszeiten@myeven
+ thub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+DTEND;TZID=Europe/Berlin:20270312T220000
+SUMMARY:VIVALDI – Die Vier Jahreszeiten
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Vivaldis Vier Jahreszeiten mit der Philharmonie der Solisten.\n
+ Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): 
+ https://www.festhalle-ilmenau.de/events/vorlage-9-459/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-9-459/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270321-1600-die-hommage-an-udo-juergens-das-konz
+ ert-mit-alex-p@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T160000
+DTEND;TZID=Europe/Berlin:20270321T180000
+SUMMARY:Die Hommage an Udo Jürgens – Das Konzert mit Alex Parker
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert mit Liedern von Udo Jürgens.\nEnde: laut Quelle nicht 
+ angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-il
+ menau.de/events/vorlage-10-941/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-10-941/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270402-2000-one-night-of-dire-straits-tribute-sh
+ ow@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270402T200000
+DTEND;TZID=Europe/Berlin:20270402T220000
+SUMMARY:One Night of Dire Straits – Tribute Show
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Tribute-Show mit Liedern von Dire Straits.\nEnde: laut Quelle n
+ icht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhal
+ le-ilmenau.de/events/fritz-kalkbrenner-kontinentego-tour-2025-2-358/
+URL:https://www.festhalle-ilmenau.de/events/fritz-kalkbrenner-kontinentego-
+ tour-2025-2-358/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270410-2000-alex-christensen-friends-classical-d
+ ance-show@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270410T200000
+DTEND;TZID=Europe/Berlin:20270410T220000
+SUMMARY:Alex Christensen & Friends – Classical Dance Show
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Dance-Klassiker im Orchesterklang.\nEnde: laut Quelle nicht ang
+ egeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilmen
+ au.de/events/dingsibumsi-363-2-373-436-263-988-352-928__trashed-136__trash
+ ed-545/
+URL:https://www.festhalle-ilmenau.de/events/dingsibumsi-363-2-373-436-263-9
+ 88-352-928__trashed-136__trashed-545/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270417-1930-medlz-die-90er-a-cappella@myeventhub
+ .de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270417T193000
+DTEND;TZID=Europe/Berlin:20270417T213000
+SUMMARY:MEDLZ „Die 90er – a cappella“
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:A-cappella-Konzert mit Hits der 90er.\nEnde: laut Quelle nicht 
+ angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-il
+ menau.de/events/vorlage-11/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-11/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270430-2000-von-wegen-lisbeth-clubtour-2027@myev
+ enthub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270430T200000
+DTEND;TZID=Europe/Berlin:20270430T220000
+SUMMARY:Von Wegen Lisbeth – Clubtour 2027
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert der Band Von Wegen Lisbeth.\nEnde: laut Quelle nicht an
+ gegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilme
+ nau.de/events/vorlage-17/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-17/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270501-2000-the-12-tenors-legacy-tour@myeventhub
+ .de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270501T200000
+DTEND;TZID=Europe/Berlin:20270501T220000
+SUMMARY:The 12 Tenors – Legacy Tour
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert der 12 Tenors.\nEnde: laut Quelle nicht angegeben\nQuel
+ le (bitte vor dem Besuch prüfen): https://www.festhalle-ilmenau.de/events
+ /automatisch-gespeicherter-entwurf-103-350/
+URL:https://www.festhalle-ilmenau.de/events/automatisch-gespeicherter-entwu
+ rf-103-350/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270502-1500-muttertag-mit-monika-martin@myeventh
+ ub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270502T150000
+DTEND;TZID=Europe/Berlin:20270502T170000
+SUMMARY:Muttertag mit Monika Martin
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Schlagerkonzert mit Monika Martin zum Muttertag.\nEnde: laut Qu
+ elle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.f
+ esthalle-ilmenau.de/events/vorlage-8/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-8/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270506-2000-tom-gaebel-singt-sinatra-tour-2027@m
+ yeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270506T200000
+DTEND;TZID=Europe/Berlin:20270506T220000
+SUMMARY:Tom Gaebel singt Sinatra – Tour 2027
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Tom Gaebel singt Lieder von Frank Sinatra.\nEnde: laut Quelle n
+ icht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.festhal
+ le-ilmenau.de/events/vorlage-4/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270522-1900-grosse-ilmenauer-onkelz-nacht-beginn
+ @myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Beginn: Große Ilmenauer Onkelz Nacht
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Tribute-Abend mit Liedern der Böhsen Onkelz.\nLaufzeit: 22.5.2
+ 027 bis 23.5.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.fest
+ halle-ilmenau.de/events/vorlage-3/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270522-1900-grosse-ilmenauer-onkelz-nacht-ende@m
+ yeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Letzter Tag: Große Ilmenauer Onkelz Nacht
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Tribute-Abend mit Liedern der Böhsen Onkelz.\nLaufzeit: 22.5.2
+ 027 bis 23.5.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.fest
+ halle-ilmenau.de/events/vorlage-3/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-festhalle-ilmenau-20270531-1700-hansi-hinterseer-das-beste@myeventhu
+ b.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20270531T170000
+DTEND;TZID=Europe/Berlin:20270531T190000
+SUMMARY:Hansi Hinterseer – Das Beste
+LOCATION:Festhalle Ilmenau\, 98693 Ilmenau
+DESCRIPTION:Konzert von Hansi Hinterseer.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://www.festhalle-ilmenau.de
+ /events/vorlage-14/
+URL:https://www.festhalle-ilmenau.de/events/vorlage-14/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

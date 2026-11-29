@@ -39,14 +39,17 @@ async function setup(env) {
   }
   ready = true;
 }
-function refName(h) {
+function refName(h) { // 29.11.2026: KIs (Gemini, Copilot, weitere) und Handy-Apps ergänzt; h = Hostname oder utm_source
   h = String(h || '').toLowerCase().replace(/^www\./, '').slice(0, 100);
   if (!h) return 'Direkt / unbekannt';
-  const m = [[/(^|\.)google\./, 'Google'], [/(^|\.)bing\.com$/, 'Bing'], [/(^|\.)duckduckgo\.com$/, 'DuckDuckGo'],
-    [/(^|\.)ecosia\.org$/, 'Ecosia'], [/(^|\.)yahoo\./, 'Yahoo'], [/(^|\.)(facebook\.com|fb\.me)$/, 'Facebook'],
-    [/(^|\.)instagram\.com$/, 'Instagram'], [/(^|\.)(t\.co|x\.com|twitter\.com)$/, 'X / Twitter'],
-    [/(^|\.)(whatsapp\.com|wa\.me)$/, 'WhatsApp'], [/(^|\.)(chatgpt\.com|openai\.com)$/, 'ChatGPT'],
-    [/(^|\.)perplexity\.ai$/, 'Perplexity'], [/(^|\.)claude\.ai$/, 'Claude']].find(([rx]) => rx.test(h));
+  const m = [[/(^|\.)gemini\.google\.com$|^gemini$|^bard/, 'Gemini (KI)'], [/(^|\.)copilot\.(microsoft|cloud\.microsoft|com)|^copilot$|edgeservices\.bing\.com$/, 'Copilot (KI)'],
+    [/(^|\.)(chatgpt\.com|openai\.com)$|^chatgpt$|^openai$/, 'ChatGPT (KI)'], [/(^|\.)perplexity\.ai$|^perplexity$/, 'Perplexity (KI)'],
+    [/(^|\.)claude\.ai$|^claude$|anthropic/, 'Claude (KI)'],
+    [/(^|\.)(you\.com|phind\.com|chat\.mistral\.ai|meta\.ai|deepseek\.com|grok\.com|poe\.com|kagi\.com)$/, 'andere KI'],
+    [/(^|\.)google\.|^com\.google\./, 'Google'], [/(^|\.)bing\.com$/, 'Bing'], [/(^|\.)duckduckgo\.com$/, 'DuckDuckGo'],
+    [/(^|\.)ecosia\.org$/, 'Ecosia'], [/(^|\.)yahoo\./, 'Yahoo'], [/(^|\.)(facebook\.com|fb\.me)$|^com\.facebook\./, 'Facebook'],
+    [/(^|\.)instagram\.com$|^com\.instagram\./, 'Instagram'], [/(^|\.)(t\.co|x\.com|twitter\.com)$/, 'X / Twitter'],
+    [/(^|\.)(whatsapp\.com|wa\.me)$|^com\.whatsapp/, 'WhatsApp']].find(([rx]) => rx.test(h));
   return m ? m[1] : (/^[a-z0-9.-]+$/.test(h) ? h : 'andere');
 }
 const stamp = () => Date.now() * 1000 + Math.floor(Math.random() * 1000);
@@ -193,7 +196,7 @@ async function api(request, env) {
     env.DB.prepare('DELETE FROM fails WHERE id < ?').bind((now - 86400e3) * 1000),
   ]);
   return { status: 200, body: { tage: days, von: first, bis: today, aufrufe: views, besuche: visits,
-    jeTag: Object.entries(perDay).sort(), seiten: top(seiten, 50).map(([k, n]) => [k, n, sekSeite[k] ? Math.round(sekSeite[k] / n) : null]), sekSum, sekAufrufe: du.length ? views : 0, herkunft: top(herkunft, 20), klicks: top(klicks, 60), klicksN, suchbegriffe, sucheN, google, stand: new Date(now).toISOString() } };
+    jeTag: Object.entries(perDay).sort(), seiten: top(seiten, 50).map(([k, n]) => [k, n, sekSeite[k] ? Math.round(sekSeite[k] / n) : null]), sekSum, sekAufrufe: du.length ? views : 0, herkunft: top(herkunft, 30), klicks: top(klicks, 60), klicksN, suchbegriffe, sucheN, google, stand: new Date(now).toISOString() } };
 }
 
 export default {
