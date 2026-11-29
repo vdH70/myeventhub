@@ -10,38 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:gt-heidewaldstadion-20261128-1400-fc-guetersloh-sportfreunde-lotte-regi
- onalliga-west@myeventhub.de
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Berlin:20261128T140000
-DTEND;TZID=Europe/Berlin:20261128T160000
-SUMMARY:FC Gütersloh – Sportfreunde Lotte (Regionalliga West)
-LOCATION:NRG24 Stadion im Heidewald\, Gütersloh
-DESCRIPTION:Fußball-Regionalliga-Heimspiel des FC Gütersloh im Stadion im
-  Heidewald.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
- ch prüfen): https://www.fcguetersloh.de/teams/herren/die-erste/team-spiel
- e
-URL:https://www.fcguetersloh.de/teams/herren/die-erste/team-spiele
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:gt-heidewaldstadion-20261212-fc-guetersloh-1-fc-koeln-u21-regionalliga-
  west@myeventhub.de

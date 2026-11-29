@@ -28,18 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ks-theaterstuebchen-20261128-geschlossene-gesellschaft@myeventhub.de
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Berlin:20261128T200000
-DTEND;TZID=Europe/Berlin:20261128T220000
-SUMMARY:Geschlossene Gesellschaft
-LOCATION:Theaterstübchen\, Jordanstraße 11\, 34117 Kassel
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.theaterstuebchen.de/events/
-URL:https://www.theaterstuebchen.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ks-theaterstuebchen-20261129-2000-henrik-freischlader@myeventhub.de
 DTSTAMP:20261121T000000Z
 DTSTART;TZID=Europe/Berlin:20261129T200000
@@ -162,13 +150,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ks-musikpark-a7-20261205-albanian-meets-deutschrap@myeventhub.de
 DTSTAMP:20261126T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;TZID=Europe/Berlin:20261205T230000
+DTEND;TZID=Europe/Berlin:20261206T010000
 SUMMARY:Albanian meets Deutschrap
 LOCATION:Musikpark A7\, Miramstraße 74\, 34123 Kassel
-DESCRIPTION:Party mit albanischer Musik und Deutschrap.\nQuelle (bitte vor 
- dem Besuch prüfen): https://www.musikpark-a7.de/events/albanian-meets-05-
- 12-2026
+DESCRIPTION:Party mit albanischer Musik und Deutschrap.\nEnde: laut Quelle 
+ nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.musikp
+ ark-a7.de/events/albanian-meets-05-12-2026
 URL:https://www.musikpark-a7.de/events/albanian-meets-05-12-2026
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -395,6 +383,18 @@ URL:https://www.theaterstuebchen.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ks-musikpark-a7-20261219-russian-glamour-festival@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T230000
+DTEND;TZID=Europe/Berlin:20261220T010000
+SUMMARY:Russian Glamour Festival
+LOCATION:Musikpark A7\, Miramstraße 74\, 34123 Kassel
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.musikpark-a7.de/events/russian-festival-19-12-2026
+URL:https://www.musikpark-a7.de/events/russian-festival-19-12-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ks-schlachthof-20261220-1600-groove-juice-christmas-jazz@myeventhub.de
 DTSTAMP:20261103T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
@@ -504,13 +504,13 @@ BEGIN:VEVENT
 UID:ks-musikpark-a7-20261226-christmas-rave-mit-gregor-le-dahl@myeventhub.d
  e
 DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;TZID=Europe/Berlin:20261226T230000
+DTEND;TZID=Europe/Berlin:20261227T010000
 SUMMARY:Christmas Rave mit Gregor le Dahl
 LOCATION:Musikpark A7\, Miramstraße 74\, 34123 Kassel
-DESCRIPTION:Weihnachts-Rave mit Gregor le Dahl.\nQuelle (bitte vor dem Besu
- ch prüfen): https://www.musikpark-a7.de/events/christmas-rave-mit-gregor-
- le-dahl-26-12-2026
+DESCRIPTION:Weihnachts-Rave mit Gregor le Dahl.\nEnde: laut Quelle nicht an
+ gegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.musikpark-a7.d
+ e/events/christmas-rave-mit-gregor-le-dahl-26-12-2026
 URL:https://www.musikpark-a7.de/events/christmas-rave-mit-gregor-le-dahl-26
  -12-2026
 TRANSP:TRANSPARENT
@@ -585,12 +585,13 @@ BEGIN:VEVENT
 UID:ks-musikpark-a7-20261231-welcome-2027-kassels-groesste-silvesterparty@m
  yeventhub.de
 DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;TZID=Europe/Berlin:20261231T213000
+DTEND;TZID=Europe/Berlin:20261231T233000
 SUMMARY:Welcome 2027 – Kassels größte Silvesterparty
 LOCATION:Musikpark A7\, Miramstraße 74\, 34123 Kassel
-DESCRIPTION:Silvesterparty im Musikpark A7.\nQuelle (bitte vor dem Besuch p
- rüfen): https://www.musikpark-a7.de/events/welcome-2027
+DESCRIPTION:Silvesterparty im Musikpark A7.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://www.musikpark-a7.de/ev
+ ents/welcome-2027
 URL:https://www.musikpark-a7.de/events/welcome-2027
 TRANSP:TRANSPARENT
 END:VEVENT

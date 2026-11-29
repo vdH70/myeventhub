@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:ham-allee-center-20261113-gemeinsam-gutes-tun-ende@myeventhub.de
 DTSTAMP:20261108T000000Z
@@ -22,6 +39,30 @@ DESCRIPTION:Vereine\, Schulen\, Kitas und soziale Einrichtungen aus Hamm mi
  26\nQuelle (bitte vor dem Besuch prüfen): https://www.allee-center-hamm.d
  e/events/gemeinsam-gutes-tun-e57282/
 URL:https://www.allee-center-hamm.de/events/gemeinsam-gutes-tun-e57282/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ham-allee-center-20261213-verkaufsoffener-adventssonntag@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T130000
+DTEND;TZID=Europe/Berlin:20261213T150000
+SUMMARY:Verkaufsoffener Adventssonntag
+LOCATION:Allee-Center Hamm\, Richard-Matthaei-Platz 1\, 59065 Hamm
+DESCRIPTION:13:00 bis 18:00 Uhr\nEnde: laut Quelle nicht angegeben\nQuelle 
+ (bitte vor dem Besuch prüfen): https://www.allee-center-hamm.de/events/
+URL:https://www.allee-center-hamm.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ham-allee-center-20261219-weihnachtsshow@myeventhub.de
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T150000
+DTEND;TZID=Europe/Berlin:20261219T170000
+SUMMARY:Weihnachtsshow
+LOCATION:Allee-Center Hamm\, Richard-Matthaei-Platz 1\, 59065 Hamm
+DESCRIPTION:15 bis 18 Uhr\nEnde: laut Quelle nicht angegeben\nQuelle (bitte
+  vor dem Besuch prüfen): https://www.allee-center-hamm.de/events/
+URL:https://www.allee-center-hamm.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

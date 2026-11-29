@@ -10,39 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:ohz-museumsanlage-osterholz-20261128-osterholzer-winterlichter@myeventh
- ub.de
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Berlin:20261128T130000
-DTEND;TZID=Europe/Berlin:20261128T150000
-SUMMARY:Osterholzer Winterlichter
-LOCATION:Museumsanlage Osterholz mit Norddeutschem Vogelmuseum\, Bördestra
- ße 42\, 27711 Osterholz-Scharmbeck
-DESCRIPTION:Weihnachtsmarkt im Stadtteil Osterholz\, 13–20 Uhr\; Lichteru
- mzug 17 Uhr\, Rudelsingen 18.30 Uhr.\nEnde: laut Quelle nicht angegeben\nQ
- uelle (bitte vor dem Besuch prüfen): https://osterholzer-winterlichter.de
- /
-URL:https://osterholzer-winterlichter.de/
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:ohz-innenstadt-osterholz-scharmbeck-20261204-weihnachtsmarkt-osterholz-
  scharmbeck-beginn@myeventhub.de
