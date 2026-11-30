@@ -10,29 +10,48 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:pb-stadthalle-delbrueck-20261203-die-schneekoenigin-von-hans-christian-
  andersen@myeventhub.de
-DTSTAMP:20261107T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261203T160000
+DTEND;TZID=Europe/Berlin:20261203T180000
 SUMMARY:Die Schneekönigin von Hans Christian Andersen
 LOCATION:Stadthalle Delbrück\, Boker Straße 6\, 33129 Delbrück
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.stadthalle-d
- elbrueck.de/de/events-erleben/programm/termine/schneekoenigin.php
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.stadthalle-delbrueck.de/de/events-erleben/programm/
+ termine/schneekoenigin.php
 URL:https://www.stadthalle-delbrueck.de/de/events-erleben/programm/termine/
  schneekoenigin.php
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pb-stadthalle-delbrueck-20261205-lalelu-a-cappella-comedy@myeventhub.de
-DTSTAMP:20261107T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261205T200000
+DTEND;TZID=Europe/Berlin:20261205T220000
 SUMMARY:LaLeLu - a cappella comedy
 LOCATION:Stadthalle Delbrück\, Boker Straße 6\, 33129 Delbrück
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.stadthalle-d
- elbrueck.de/de/events-erleben/programm/termine/LaLeLuacappellacomedy.php
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.stadthalle-delbrueck.de/de/events-erleben/programm/
+ termine/LaLeLuacappellacomedy.php
 URL:https://www.stadthalle-delbrueck.de/de/events-erleben/programm/termine/
  LaLeLuacappellacomedy.php
 TRANSP:TRANSPARENT

@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:gerhard-marcks-haus-20250101-marcks-meets-buergerschaft-ende@myeventhub
  .de
@@ -94,19 +111,6 @@ LOCATION:Gerhard-Marcks-Haus\, Am Wall 208\, 28195 Bremen
 DESCRIPTION:Laufzeit: 21.8.2026 bis 11.1.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://marcks.de/
 URL:https://marcks.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:gak-bremen-20260829-gedaechtnisluecken-revisited-ende@myeventhub.de
-DTSTAMP:20261011T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Letzter Tag: Gedächtnislücken #revisited
-LOCATION:GAK Gesellschaft für Aktuelle Kunst\, Teerhof 21\, 28199 Bremen
-DESCRIPTION:Temporäres Denkmal zu den Lücken der Aufklärung im NSU-Kompl
- ex\, gezeigt in den Posterrahmen der GAK.\nLaufzeit: 29.8.2026 bis 29.11.2
- 026\nQuelle (bitte vor dem Besuch prüfen): https://gak-bremen.de/
-URL:https://gak-bremen.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -477,21 +481,6 @@ URL:https://weserburg.de/ausstellung/better-together-poul-und-aase-gernes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bhv-dsm-20261115-sonderausstellung-grosse-geschichten-kleine-schiff-beg
- inn@myeventhub.de
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Beginn: Sonderausstellung „Große Geschichten – Kleine Schiffe
- “
-LOCATION:Deutsches Schifffahrtsmuseum\, Hans-Scharoun-Platz 1\, 27568 Breme
- rhaven
-DESCRIPTION:Laufzeit: 15.11.2026 bis 6.9.2027\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.dsm.museum/kalender
-URL:https://www.dsm.museum/kalender
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bhv-dsm-20261115-sonderausstellung-grosse-geschichten-kleine-schiff-end
  e@myeventhub.de
 DTSTAMP:20261114T000000Z
@@ -507,21 +496,6 @@ URL:https://www.dsm.museum/kalender
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bhv-dsm-20261115-sonderausstellung-still-stehen-seeleute-und-geflue-beg
- inn@myeventhub.de
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Beginn: Sonderausstellung „Still Stehen – Seeleute und Geflüch
- tete in der Pandemie“
-LOCATION:Deutsches Schifffahrtsmuseum\, Hans-Scharoun-Platz 1\, 27568 Breme
- rhaven
-DESCRIPTION:Laufzeit: 15.11.2026 bis 21.3.2027\nQuelle (bitte vor dem Besuc
- h prüfen): https://www.dsm.museum/kalender
-URL:https://www.dsm.museum/kalender
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bhv-dsm-20261115-sonderausstellung-still-stehen-seeleute-und-geflue-end
  e@myeventhub.de
 DTSTAMP:20261114T000000Z
@@ -532,21 +506,6 @@ SUMMARY:Letzter Tag: Sonderausstellung „Still Stehen – Seeleute und Gef
 LOCATION:Deutsches Schifffahrtsmuseum\, Hans-Scharoun-Platz 1\, 27568 Breme
  rhaven
 DESCRIPTION:Laufzeit: 15.11.2026 bis 21.3.2027\nQuelle (bitte vor dem Besuc
- h prüfen): https://www.dsm.museum/kalender
-URL:https://www.dsm.museum/kalender
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bhv-dsm-20261115-sonderausstellung-tiere-an-bord-wissen-ware-wunder-beg
- inn@myeventhub.de
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Beginn: Sonderausstellung „Tiere an Bord – Wissen\, Ware\, Wund
- er“
-LOCATION:Deutsches Schifffahrtsmuseum\, Hans-Scharoun-Platz 1\, 27568 Breme
- rhaven
-DESCRIPTION:Laufzeit: 15.11.2026 bis 17.5.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.dsm.museum/kalender
 URL:https://www.dsm.museum/kalender
 TRANSP:TRANSPARENT
@@ -685,6 +644,74 @@ DESCRIPTION:Rund 100 Werke von Fritz und Hermine Overbeck mit Birken als Mo
  is 7.2.2027\nQuelle (bitte vor dem Besuch prüfen): https://overbeck-museu
  m.de/ausstellungen/birken/
 URL:https://overbeck-museum.de/ausstellungen/birken/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hb-galerie-kramer-20261130-different-languages-beginn@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Beginn: Different Languages
+LOCATION:Galerie Kramer\, Vor dem Steintor 46\, 28203 Bremen
+DESCRIPTION:Ausstellung mit Jean-François Guiton\, Atsushi Mannami\, Joach
+ im Manz und Noriyuki Suzuki.\nLaufzeit: 30.11.2026 bis 12.12.2026\nQuelle 
+ (bitte vor dem Besuch prüfen): https://www.galeriekramer.de/
+URL:https://www.galeriekramer.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hb-galerie-kramer-20261130-different-languages-ende@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Letzter Tag: Different Languages
+LOCATION:Galerie Kramer\, Vor dem Steintor 46\, 28203 Bremen
+DESCRIPTION:Ausstellung mit Jean-François Guiton\, Atsushi Mannami\, Joach
+ im Manz und Noriyuki Suzuki.\nLaufzeit: 30.11.2026 bis 12.12.2026\nQuelle 
+ (bitte vor dem Besuch prüfen): https://www.galeriekramer.de/
+URL:https://www.galeriekramer.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hb-galerie-mitte-20261130-entre-les-lignes-projekt-bremen-frankreich-be
+ ginn@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Beginn: ENTRE LES LIGNES – Projekt Bremen/Frankreich
+LOCATION:Galerie Mitte im KUBO\, Beim Paulskloster 12\, 28203 Bremen
+DESCRIPTION:Ausstellung mit Sabine Emmerich\, Ivan Le Pays und Ivana Matić
+ \; Eintritt frei.\nLaufzeit: 30.11.2026 bis 18.12.2026\nQuelle (bitte vor 
+ dem Besuch prüfen): https://www.galeriemitte.eu/aktuell/
+URL:https://www.galeriemitte.eu/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hb-galerie-mitte-20261130-entre-les-lignes-projekt-bremen-frankreich-en
+ de@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Letzter Tag: ENTRE LES LIGNES – Projekt Bremen/Frankreich
+LOCATION:Galerie Mitte im KUBO\, Beim Paulskloster 12\, 28203 Bremen
+DESCRIPTION:Ausstellung mit Sabine Emmerich\, Ivan Le Pays und Ivana Matić
+ \; Eintritt frei.\nLaufzeit: 30.11.2026 bis 18.12.2026\nQuelle (bitte vor 
+ dem Besuch prüfen): https://www.galeriemitte.eu/aktuell/
+URL:https://www.galeriemitte.eu/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hb-galerie-des-westens-20261211-did-you-know-that-rabbits-are-the-futur
+ e-food-eroe@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T200000
+DTEND;TZID=Europe/Berlin:20261211T220000
+SUMMARY:Did you know that rabbits are the future food? (Eröffnung)
+LOCATION:Galerie des Westens (GaDeWe)\, Reuterstraße 9-17\, 28217 Bremen
+DESCRIPTION:Projekt der Hochschule für Künste Bremen\, Klasse Korpys/Löf
+ fler\; Eröffnung 11.12.2026 20 Uhr.\nEnde: laut Quelle nicht angegeben\nQ
+ uelle (bitte vor dem Besuch prüfen): https://www.gadewe.de
+URL:https://www.gadewe.de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

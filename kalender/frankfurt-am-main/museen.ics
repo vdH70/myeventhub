@@ -10,37 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:f-juedisches-museum-20251218-follow-the-function-ende@myeventhub.de
-DTSTAMP:20261025T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Letzter Tag: Follow the Function?
-LOCATION:Jüdisches Museum Frankfurt\, Bertha-Pappenheim-Platz 1\, 60311 Fr
- ankfurt am Main
-DESCRIPTION:Kabinettpräsentation.\nLaufzeit: 18.12.2025 bis 29.11.2026\nQu
- elle (bitte vor dem Besuch prüfen): https://www.juedischesmuseum.de/besuc
- h/ausstellungen
-URL:https://www.juedischesmuseum.de/besuch/ausstellungen
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:f-juedisches-museum-20260326-armin-stern-maler-und-zionist-ende@myevent
  hub.de
@@ -66,21 +35,6 @@ LOCATION:Junges Museum Frankfurt\, Saalhof 1\, 60311 Frankfurt am Main
 DESCRIPTION:Laufzeit: 28.3.2026 bis 30.5.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://junges-museum-frankfurt.de/
 URL:https://junges-museum-frankfurt.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f-juedisches-museum-20260426-ostend-blick-in-ein-juedisches-viertel-end
- e@myeventhub.de
-DTSTAMP:20261025T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Letzter Tag: Ostend – Blick in ein Jüdisches Viertel
-LOCATION:Jüdisches Museum Frankfurt\, Bertha-Pappenheim-Platz 1\, 60311 Fr
- ankfurt am Main
-DESCRIPTION:Ort: Hochbunker an der Friedberger Anlage.\nLaufzeit: 26.4.2026
-  bis 29.11.2026\nQuelle (bitte vor dem Besuch prüfen): https://www.juedis
- chesmuseum.de/besuch/ausstellungen
-URL:https://www.juedischesmuseum.de/besuch/ausstellungen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -386,21 +340,6 @@ LOCATION:Museum Angewandte Kunst\, Schaumainkai 17\, 60594 Frankfurt am Mai
  n
 DESCRIPTION:Laufzeit: 28.11.2026 bis 7.3.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.museumangewandtekunst.de/de/kalender/
-URL:https://www.museumangewandtekunst.de/de/kalender/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f-museum-angewandte-kunst-20261129-fuehrung-how-to-design-a-revolution@
- myeventhub.de
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Berlin:20261129T150000
-DTEND;TZID=Europe/Berlin:20261129T170000
-SUMMARY:Führung: How to Design a Revolution
-LOCATION:Museum Angewandte Kunst\, Schaumainkai 17\, 60594 Frankfurt am Mai
- n
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nPreis: im Eintritt enthalten
- \nQuelle (bitte vor dem Besuch prüfen): https://www.museumangewandtekunst
- .de/de/kalender/
 URL:https://www.museumangewandtekunst.de/de/kalender/
 TRANSP:TRANSPARENT
 END:VEVENT

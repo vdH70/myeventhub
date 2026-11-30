@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:kl-k-in-lautern-20261128-kuenstlernachlass-horst-schwab-beginn@myeventh
  ub.de
@@ -50,19 +33,6 @@ SUMMARY:Letzter Tag: Künstlernachlass Horst Schwab
 LOCATION:K in Lautern\, Fackelrondell 1\, 67655 Kaiserslautern
 DESCRIPTION:Laufzeit: 28.11.2026 bis 27.2.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.k-in-lautern.de/events/
-URL:https://www.k-in-lautern.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kl-k-in-lautern-20261129-kostenloses-kinderbasteln-mit-emilia@myeventhu
- b.de
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Berlin:20261129T130000
-DTEND;TZID=Europe/Berlin:20261129T150000
-SUMMARY:Kostenloses Kinderbasteln mit Emilia
-LOCATION:K in Lautern\, Fackelrondell 1\, 67655 Kaiserslautern
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.k-in-lautern.de/events/
 URL:https://www.k-in-lautern.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -309,6 +279,19 @@ URL:https://friedenskapelle-kl.de/programm-und-tickets/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kl-friedenskapelle-20270403-sven-ruppert@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Sven Ruppert
+LOCATION:Friedenskapelle Kaiserslautern\, Friedenstraße 42\, 67657 Kaisers
+ lautern
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://friedenskapelle-
+ kl.de/programm-und-tickets/
+URL:https://friedenskapelle-kl.de/programm-und-tickets/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kl-friedenskapelle-20270404-joshua-endress-achtung-ich-zaubere-zaubersh
  ow-fuer@myeventhub.de
 DTSTAMP:20261107T000000Z
@@ -379,12 +362,42 @@ URL:https://friedenskapelle-kl.de/programm-und-tickets/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kl-friedenskapelle-20270508-eva-paula-pick-martin-preiser-8-mai-1945-es
+ -hoert@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Eva Paula Pick & Martin Preiser – 8. Mai 1945: „Es hört nie au
+ f!“
+LOCATION:Friedenskapelle Kaiserslautern\, Friedenstraße 42\, 67657 Kaisers
+ lautern
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://friedenskapelle-
+ kl.de/programm-und-tickets/
+URL:https://friedenskapelle-kl.de/programm-und-tickets/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kl-friedenskapelle-20270522-wind-licht-trompete-und-harfe-ein-aussergew
  oehnlic@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:wind.licht: Trompete und Harfe – ein außergewöhnliches Duo
+LOCATION:Friedenskapelle Kaiserslautern\, Friedenstraße 42\, 67657 Kaisers
+ lautern
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://friedenskapelle-
+ kl.de/programm-und-tickets/
+URL:https://friedenskapelle-kl.de/programm-und-tickets/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kl-friedenskapelle-20270603-eva-paula-pick-morphy-burkhart-stolopololpe
+ rn-und@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Eva Paula Pick & Morphy Burkhart: „stolopololpern und wanandeln
+ “
 LOCATION:Friedenskapelle Kaiserslautern\, Friedenstraße 42\, 67657 Kaisers
  lautern
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://friedenskapelle-

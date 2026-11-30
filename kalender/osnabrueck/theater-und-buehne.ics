@@ -28,19 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:os-emma-theater-20261129-zorn@myeventhub.de
-DTSTAMP:20261118T000000Z
-DTSTART;TZID=Europe/Berlin:20261129T193000
-DTEND;TZID=Europe/Berlin:20261129T213000
-SUMMARY:Zorn (ausverkauft)
-LOCATION:emma-theater (Theater Osnabrück)\, Lotter Straße 6\, 49078 Osnab
- rück
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nAusverkauft\nQuelle (bitte v
- or dem Besuch prüfen): https://www.theater-osnabrueck.de/spielplan/
-URL:https://www.theater-osnabrueck.de/spielplan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:os-emma-theater-20261201-moechte-die-witwe-angesprochen-werden-platzier
  t-si@myeventhub.de
 DTSTAMP:20261118T000000Z
@@ -407,12 +394,6 @@ DESCRIPTION:Theater Osnabrück. Operette von Emmerich Kálmán.\nEnde: laut
   Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
  w.theater-osnabrueck.de/kalender/
 URL:https://www.theater-osnabrueck.de/kalender/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ABGESAGT: Die Csárdásfürstin am 15.12.2026 (laut Veranstalte
- r)
-TRIGGER;VALUE=DATE-TIME:20261129T170000Z
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

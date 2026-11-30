@@ -72,9 +72,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-zeche-carl-20261203-2000-le-fly@myeventhub.de
-DTSTAMP:20261107T000000Z
-DTSTART;TZID=Europe/Berlin:20261203T200000
-DTEND;TZID=Europe/Berlin:20261203T220000
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261203T193000
+DTEND;TZID=Europe/Berlin:20261203T213000
 SUMMARY:Le Fly
 LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
 DESCRIPTION:Konzert in der Zeche Carl.\nEnde: laut Quelle nicht angegeben\n
@@ -352,15 +352,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e-zeche-carl-20270123-2000-reverend-hardy-hardon-the-church-of-elvis@my
  eventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 DTEND;TZID=Europe/Berlin:20270123T220000
-SUMMARY:Reverend Hardy Hardon & The Church of Elvis
+SUMMARY:ABGESAGT: Reverend Hardy Hardon & The Church of Elvis
 LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
 DESCRIPTION:Konzert in der Zeche Carl.\nEnde: laut Quelle nicht angegeben\n
  Quelle (bitte vor dem Besuch prüfen): https://www.zechecarl.de/carlsprogr
  amm
 URL:https://www.zechecarl.de/carlsprogramm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Reverend Hardy Hardon & The Church of Elvis am 23.1.2
+ 027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261201T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -655,6 +661,42 @@ URL:https://www.zechecarl.de/carlsprogramm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-zeche-carl-20270320-our-mirage@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T193000
+DTEND;TZID=Europe/Berlin:20270320T213000
+SUMMARY:Our Mirage
+LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.zechecarl.de/carlsprogramm
+URL:https://www.zechecarl.de/carlsprogramm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-zeche-carl-20270323-jean-michel-blais@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270323T200000
+DTEND;TZID=Europe/Berlin:20270323T220000
+SUMMARY:Jean-Michel Blais
+LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.zechecarl.de/carlsprogramm
+URL:https://www.zechecarl.de/carlsprogramm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-zeche-carl-20270325-yungmon-lyran-dasz@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270325T200000
+DTEND;TZID=Europe/Berlin:20270325T220000
+SUMMARY:Yungmon & Lyran Dasz
+LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.zechecarl.de/carlsprogramm
+URL:https://www.zechecarl.de/carlsprogramm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-katakomben-theater-20270412-ludovico-einaudi@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270412T190000
@@ -665,6 +707,18 @@ LOCATION:Katakomben-Theater im Girardet Haus\, Girardetstraße 8\, 45131 Es
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://katakombentheater.info/
 URL:https://katakombentheater.info/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-zeche-carl-20270415-gewalt-nachholtermin-vom-09-04-2026@myeventhub.de
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270415T200000
+DTEND;TZID=Europe/Berlin:20270415T220000
+SUMMARY:Gewalt (Nachholtermin vom 09.04.2026)
+LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.zechecarl.de/carlsprogramm
+URL:https://www.zechecarl.de/carlsprogramm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

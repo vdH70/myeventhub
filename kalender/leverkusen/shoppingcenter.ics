@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:lev-rathaus-galerie-20261123-unser-weihnachtsprogramm-beginn@myeventhub
  .de
@@ -52,20 +35,6 @@ LOCATION:Rathaus-Galerie Leverkusen\, Friedrich-Ebert-Platz 2\, 51373 Lever
  kusen
 DESCRIPTION:Laufzeit: 23.11.2026 bis 24.12.2026\nQuelle (bitte vor dem Besu
  ch prüfen): https://www.rathaus-galerie-leverkusen.de/events/
-URL:https://www.rathaus-galerie-leverkusen.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lev-rathaus-galerie-20261129-verkaufsoffener-sonntag@myeventhub.de
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Berlin:20261129T130000
-DTEND;TZID=Europe/Berlin:20261129T150000
-SUMMARY:Verkaufsoffener Sonntag
-LOCATION:Rathaus-Galerie Leverkusen\, Friedrich-Ebert-Platz 2\, 51373 Lever
- kusen
-DESCRIPTION:Geöffnet von 13 bis 18 Uhr.\nEnde: laut Quelle nicht angegeben
- \nQuelle (bitte vor dem Besuch prüfen): https://www.rathaus-galerie-lever
- kusen.de/events/
 URL:https://www.rathaus-galerie-leverkusen.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
