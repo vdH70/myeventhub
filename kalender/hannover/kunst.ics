@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:h-museum-fuer-textile-kunst-20260228-jeremy-gobe-lace-is-more-die-kunst
  -mit-spitze-kora-ende@myeventhub.de
@@ -22,6 +39,537 @@ LOCATION:Museum für textile Kunst\, Borchersstraße 23\, 30559 Hannover
 DESCRIPTION:Laufzeit: 28.2.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://museum-fuer-textile-kunst.de/ausstellungen/
 URL:https://museum-fuer-textile-kunst.de/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261014-anton-henning-neue-bilder-fuer-die-samml-x-e
+ nde@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Letzter Tag: Anton Henning – Neue Bilder für die Sammlung
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Ausstellung im Sprengel Museum Hannover.\nLaufzeit: 14.10.2026 
+ bis 28.3.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel
+ -museum.de/anton-henning
+URL:https://www.sprengel-museum.de/anton-henning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261128-nevin-aladag-reverb-kurt-schwitters-prei-x-b
+ eginn@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Beginn: Nevin Aladağ. Reverb – Kurt Schwitters Preis 2026
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Ausstellung im Sprengel Museum Hannover.\nLaufzeit: 28.11.2026 
+ bis 21.2.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel
+ -museum.de/aladag
+URL:https://www.sprengel-museum.de/aladag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261128-nevin-aladag-reverb-kurt-schwitters-prei-x-e
+ nde@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Letzter Tag: Nevin Aladağ. Reverb – Kurt Schwitters Preis 2026
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Ausstellung im Sprengel Museum Hannover.\nLaufzeit: 28.11.2026 
+ bis 21.2.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel
+ -museum.de/aladag
+URL:https://www.sprengel-museum.de/aladag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261201-eroeffnung-hannes-malte-mahler-ihr-werde-183
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261201T183000
+DTEND;TZID=Europe/Berlin:20261201T203000
+SUMMARY:Eröffnung: Hannes Malte Mahler – Ihr werdet schon sehen!
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Ausstellungseröffnung im Sprengel Museum Hannover.\nEnde: laut
+  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
+ w.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261202-hannes-malte-mahler-ihr-werdet-schon-seh-x-b
+ eginn@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Beginn: Hannes Malte Mahler – Ihr werdet schon sehen. Eine Retros
+ pektive
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Ausstellung im Sprengel Museum Hannover.\nLaufzeit: 2.12.2026 b
+ is 21.3.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel-
+ museum.de/mahler
+URL:https://www.sprengel-museum.de/mahler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261202-hannes-malte-mahler-ihr-werdet-schon-seh-x-e
+ nde@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Letzter Tag: Hannes Malte Mahler – Ihr werdet schon sehen. Eine R
+ etrospektive
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Ausstellung im Sprengel Museum Hannover.\nLaufzeit: 2.12.2026 b
+ is 21.3.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel-
+ museum.de/mahler
+URL:https://www.sprengel-museum.de/mahler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261204-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T150000
+DTEND;TZID=Europe/Berlin:20261204T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261204-musikalische-aktivierung-der-installatio-160
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T160000
+DTEND;TZID=Europe/Berlin:20261204T180000
+SUMMARY:Musikalische Aktivierung der Installation von Nevin Aladağ
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Musikalische Aktivierung im Sprengel Museum Hannover (30 Minute
+ n).\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüf
+ en): https://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261205-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261205T150000
+DTEND;TZID=Europe/Berlin:20261205T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261211-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T150000
+DTEND;TZID=Europe/Berlin:20261211T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261211-musikalische-aktivierung-der-installatio-160
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T160000
+DTEND;TZID=Europe/Berlin:20261211T180000
+SUMMARY:Musikalische Aktivierung der Installation von Nevin Aladağ
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Musikalische Aktivierung im Sprengel Museum Hannover (30 Minute
+ n).\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüf
+ en): https://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261211-glitterballshooting-performance-von-hann-180
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T180000
+DTEND;TZID=Europe/Berlin:20261211T200000
+SUMMARY:Glitterballshooting – Performance von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Performance im Sprengel Museum Hannover.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel-
+ museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261212-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T150000
+DTEND;TZID=Europe/Berlin:20261212T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261218-offene-werkstatt-1400@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T140000
+DTEND;TZID=Europe/Berlin:20261218T160000
+SUMMARY:Offene Werkstatt
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Offene Werkstatt im Sprengel Museum Hannover.\nEnde: laut Quell
+ e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.spre
+ ngel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261218-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T150000
+DTEND;TZID=Europe/Berlin:20261218T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261218-musikalische-aktivierung-der-installatio-160
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T160000
+DTEND;TZID=Europe/Berlin:20261218T180000
+SUMMARY:Musikalische Aktivierung der Installation von Nevin Aladağ
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Musikalische Aktivierung im Sprengel Museum Hannover (30 Minute
+ n).\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüf
+ en): https://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261219-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T150000
+DTEND;TZID=Europe/Berlin:20261219T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261226-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261226T150000
+DTEND;TZID=Europe/Berlin:20261226T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261227-musikalische-aktivierung-der-installatio-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+DTEND;TZID=Europe/Berlin:20261227T170000
+SUMMARY:Musikalische Aktivierung der Installation von Nevin Aladağ
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Musikalische Aktivierung im Sprengel Museum Hannover (30 Minute
+ n).\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüf
+ en): https://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20261227-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+DTEND;TZID=Europe/Berlin:20261227T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270102-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270102T150000
+DTEND;TZID=Europe/Berlin:20270102T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270103-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270103T150000
+DTEND;TZID=Europe/Berlin:20270103T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270105-kuenstlergespraech-anton-henning-1830@myeven
+ thub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T183000
+DTEND;TZID=Europe/Berlin:20270105T203000
+SUMMARY:Künstlergespräch Anton Henning
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Gespräch im Sprengel Museum Hannover.\nEnde: laut Quelle nicht
+  angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.sprengel-mu
+ seum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270108-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T150000
+DTEND;TZID=Europe/Berlin:20270108T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270109-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270109T150000
+DTEND;TZID=Europe/Berlin:20270109T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270115-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T150000
+DTEND;TZID=Europe/Berlin:20270115T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270116-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270116T150000
+DTEND;TZID=Europe/Berlin:20270116T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270122-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T150000
+DTEND;TZID=Europe/Berlin:20270122T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270123-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T150000
+DTEND;TZID=Europe/Berlin:20270123T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270124-auf-einen-cay-mit-vahit-abi-1530@myeventhub.
+ de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T153000
+DTEND;TZID=Europe/Berlin:20270124T173000
+SUMMARY:Auf einen Çay mit Vahit Abi
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Erzählnachmittag im Sprengel Museum Hannover.\nEnde: laut Quel
+ le nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.spr
+ engel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270129-offene-werkstatt-1400@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T140000
+DTEND;TZID=Europe/Berlin:20270129T160000
+SUMMARY:Offene Werkstatt
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Offene Werkstatt im Sprengel Museum Hannover.\nEnde: laut Quell
+ e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.spre
+ ngel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270129-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T150000
+DTEND;TZID=Europe/Berlin:20270129T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270130-private-domain-mitmachinstallation-von-h-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T150000
+DTEND;TZID=Europe/Berlin:20270130T170000
+SUMMARY:Private Domain – Mitmachinstallation von Hannes Malte Mahler
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachaktion im Sprengel Museum Hannover (15–17 Uhr).\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270220-experimentelle-kunstvermittlung-zum-mitm-110
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270220T110000
+DTEND;TZID=Europe/Berlin:20270220T130000
+SUMMARY:Experimentelle Kunstvermittlung zum Mitmachen
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Mitmachangebot im Sprengel Museum Hannover (11–17 Uhr).\nEnde
+ : laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): http
+ s://www.sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270226-offene-werkstatt-1400@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270226T140000
+DTEND;TZID=Europe/Berlin:20270226T160000
+SUMMARY:Offene Werkstatt
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Offene Werkstatt im Sprengel Museum Hannover.\nEnde: laut Quell
+ e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.spre
+ ngel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270228-stille-stunde-abenteuer-abstraktion-1600@mye
+ venthub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270228T160000
+DTEND;TZID=Europe/Berlin:20270228T180000
+SUMMARY:Stille Stunde: Abenteuer Abstraktion
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Stille Stunde im Sprengel Museum Hannover.\nEnde: laut Quelle n
+ icht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.sprenge
+ l-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270307-vortrag-und-gespraech-perspektiven-kuens-150
+ 0@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T150000
+DTEND;TZID=Europe/Berlin:20270307T170000
+SUMMARY:Vortrag und Gespräch: Perspektiven – Künstlerinnen im öffentli
+ chen Raum
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Vortrag und Gespräch im Sprengel Museum Hannover.\nEnde: laut 
+ Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www
+ .sprengel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-sprengel-museum-20270319-offene-werkstatt-1400@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270319T140000
+DTEND;TZID=Europe/Berlin:20270319T160000
+SUMMARY:Offene Werkstatt
+LOCATION:Sprengel Museum Hannover\, Kurt-Schwitters-Platz\, 30169 Hannover
+DESCRIPTION:Offene Werkstatt im Sprengel Museum Hannover.\nEnde: laut Quell
+ e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.spre
+ ngel-museum.de/kalender
+URL:https://www.sprengel-museum.de/kalender
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
