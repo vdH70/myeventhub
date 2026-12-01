@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:m-sammlung-schack-20211020-spitzentreffen-werke-der-neuen-pinakothek-in
  -der-s-ende@myeventhub.de
@@ -469,20 +452,6 @@ LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
 DESCRIPTION:Laufzeit: 26.11.2026 bis 4.4.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.pinakothek.de/de/ausstellung/liaisons-francaises
 URL:https://www.pinakothek.de/de/ausstellung/liaisons-francaises
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:m-nsdoku-20261130-eroeffnung-der-ausstellung-das-klassenfoto@myeventhub
- .de
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Berlin:20261130T190000
-DTEND;TZID=Europe/Berlin:20261130T210000
-SUMMARY:Eröffnung der Ausstellung „Das Klassenfoto“
-LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, 80333
-  München
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.nsdoku.de/programm/aktuell
-URL:https://www.nsdoku.de/programm/aktuell
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -318,32 +318,8 @@ URL:https://www.kultur-bahnhof-eller.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d-fft-kap1-20261130-loud-and-proud@myeventhub.de
-DTSTAMP:20261119T000000Z
-DTSTART;TZID=Europe/Berlin:20261130T180000
-DTEND;TZID=Europe/Berlin:20261130T200000
-SUMMARY:Loud and Proud
-LOCATION:Balletthaus am Rhein\, Studio 3
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.fft-duesseldorf.de/spielplan/
-URL:https://www.fft-duesseldorf.de/spielplan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d-fft-kap1-20261130-das-koennen-wir-uns-nicht-leisten@myeventhub.de
-DTSTAMP:20261119T000000Z
-DTSTART;TZID=Europe/Berlin:20261130T190000
-DTEND;TZID=Europe/Berlin:20261130T210000
-SUMMARY:Das können wir uns nicht leisten
-LOCATION:Foyer
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.fft-duesseldorf.de/spielplan/
-URL:https://www.fft-duesseldorf.de/spielplan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:me-stadthalle-hilden-20261201-in-80-tagen-um-die-welt@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T190000
 DTEND;TZID=Europe/Berlin:20261201T210000
 SUMMARY:In 80 Tagen um die Welt
@@ -719,14 +695,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:me-stadthalle-hilden-20261208-flamenco-night-flamencomania@myeventhub.d
  e
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261208T200000
 DTEND;TZID=Europe/Berlin:20261208T220000
-SUMMARY:Flamenco Night – Flamencomania
+SUMMARY:ABGESAGT: Flamenco Night – Flamencomania
 LOCATION:Stadthalle Hilden\, Fritz-Gressard-Platz 1\, 40721 Hilden
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.stadthalle-hilden.de/programm/
 URL:https://www.stadthalle-hilden.de/programm/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Flamenco Night – Flamencomania am 8.12.2026 (laut V
+ eranstalter)
+TRIGGER;VALUE=DATE-TIME:20261202T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -939,7 +921,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:me-stadthalle-hilden-20261213-weihnachtskonzert-chor-84-damenchor-hilde
  n@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T130000
 SUMMARY:Weihnachtskonzert – Chor ´84 Damenchor Hilden

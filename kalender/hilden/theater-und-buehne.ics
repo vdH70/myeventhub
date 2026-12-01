@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:me-stadthalle-hilden-20261201-in-80-tagen-um-die-welt@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T190000
 DTEND;TZID=Europe/Berlin:20261201T210000
 SUMMARY:In 80 Tagen um die Welt
@@ -43,14 +43,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:me-stadthalle-hilden-20261208-flamenco-night-flamencomania@myeventhub.d
  e
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Berlin:20261208T200000
 DTEND;TZID=Europe/Berlin:20261208T220000
-SUMMARY:Flamenco Night – Flamencomania
+SUMMARY:ABGESAGT: Flamenco Night – Flamencomania
 LOCATION:Stadthalle Hilden\, Fritz-Gressard-Platz 1\, 40721 Hilden
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.stadthalle-hilden.de/programm/
 URL:https://www.stadthalle-hilden.de/programm/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Flamenco Night – Flamencomania am 8.12.2026 (laut V
+ eranstalter)
+TRIGGER;VALUE=DATE-TIME:20261202T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

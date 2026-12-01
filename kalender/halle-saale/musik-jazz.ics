@@ -10,53 +10,9 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:hal-steintor-variete-20261130-1930-tom-gaebel-his-orchestra@myeventhub.
- de
-DTSTAMP:20261107T000000Z
-DTSTART;TZID=Europe/Berlin:20261130T193000
-DTEND;TZID=Europe/Berlin:20261130T213000
-SUMMARY:Tom Gaebel & His Orchestra
-LOCATION:Steintor-Varieté\, Am Steintor 10\, 06112 Halle (Saale)
-DESCRIPTION:Konzert im Steintor-Varieté.\nEnde: laut Quelle nicht angegebe
- n\nQuelle (bitte vor dem Besuch prüfen): https://www.steintor-variete.de/
- veranstaltungsort/steintor-variete-2/
-URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hal-objekt5-20261130-open-jazz-stage-mit-max-rembe-im-quintett@myeventh
- ub.de
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Open Jazz Stage mit Max Rembe im Quintett
-LOCATION:Objekt 5\, Seebener Straße 5\, 06114 Halle (Saale)
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.objekt5.com/
- events-tickets
-URL:https://www.objekt5.com/events-tickets
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:hal-objekt5-20261206-antje-frenck-and-friends-let-it-snow@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Antje Frenck and Friends – Let it snow
