@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:w-von-der-heydt-museum-20261006-museum-a-bis-z-von-anfang-bis-zukunft-e
  nde@myeventhub.de
@@ -50,6 +67,20 @@ DESCRIPTION:Ausstellung\, laut Park seit 12. September 2026.\nLaufzeit: 12.
  10.2026 bis 3.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.s
  kulpturenpark-waldfrieden.de/
 URL:https://www.skulpturenpark-waldfrieden.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:w-cafe-ada-20270104-vernissage-konzert-ausstellung-mit-alfonso-gravina@
+ myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270104T163000
+DTEND;TZID=Europe/Berlin:20270104T183000
+SUMMARY:Vernissage & Konzert: Ausstellung mit Alfonso Gravina
+LOCATION:Café ADA\, Wiesenstr. 6\, 42105 Wuppertal
+DESCRIPTION:Einlass 15:30\, Beginn 16:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nPreis: Eintritt frei\nQuelle (bitte vor dem Besuch prüfen): https:/
+ /www.cafeada.de/
+URL:https://www.cafeada.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

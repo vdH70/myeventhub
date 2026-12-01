@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:mg-new-box-20270613-the-plant-festival@myeventhub.de
 DTSTAMP:20261107T000000Z
@@ -20,6 +37,19 @@ LOCATION:NEW Box\, Am Nordpark 299\, 41069 Mönchengladbach
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://new-box.de/termi
  ne/
 URL:https://new-box.de/termine/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mg-sparkassenpark-20270724-bobfest@myeventhub.de
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Berlin:20270724T133000
+DTEND;TZID=Europe/Berlin:20270724T153000
+SUMMARY:BOBfest
+LOCATION:SparkassenPark Mönchengladbach\, Am Hockeypark 1\, 41179 Mönchen
+ gladbach
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://sparkassenpark.de/sparkassenpark-veranstaltungen/
+URL:https://sparkassenpark.de/sparkassenpark-veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
