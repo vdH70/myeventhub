@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:f-juedisches-museum-20260326-armin-stern-maler-und-zionist-ende@myevent
  hub.de
@@ -409,6 +426,19 @@ LOCATION:Städel Museum\, Schaumainkai 63\, 60596 Frankfurt am Main
 DESCRIPTION:Laufzeit: 2.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.staedelmuseum.de/de/ausstellungen
 URL:https://www.staedelmuseum.de/de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-volksbuehne-20270122-ei-kall-ausstellungseroeffnung-im-foyer@myeventh
+ ub.de
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T183000
+DTEND;TZID=Europe/Berlin:20270122T203000
+SUMMARY:»Ei Kall!« (Ausstellungseröffnung im Foyer)
+LOCATION:Foyer
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://volksbuehne.net/termine
+URL:https://volksbuehne.net/termine
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

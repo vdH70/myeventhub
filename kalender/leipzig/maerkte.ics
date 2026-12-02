@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:l-felsenkeller-20261130-felsenkeller-weihnachtsmarkt-2026-beginn@myeven
  thub.de
@@ -62,6 +79,19 @@ LOCATION:Felsenkeller Leipzig\, Karl-Heine-Straße 32\, 04229 Leipzig
 DESCRIPTION:Laufzeit: 5.12.2026 bis 6.12.2026\nQuelle (bitte vor dem Besuch
   prüfen): https://www.felsenkeller-leipzig.com/programm/
 URL:https://www.felsenkeller-leipzig.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:l-neues-schauspiel-20261220-wintermarkt-theatergarten@myeventhub.de
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T120000
+DTEND;TZID=Europe/Berlin:20261220T140000
+SUMMARY:WINTERMARKT (Theatergarten)
+LOCATION:Neues Schauspiel Leipzig\, Lützner Straße 29\, 04177 Leipzig
+DESCRIPTION:Wintermarkt im Theatergarten\, laut Seite Eintritt frei.\nEnde:
+  laut Quelle nicht angegeben\nPreis: Eintritt frei\nQuelle (bitte vor dem 
+ Besuch prüfen): https://www.neuesschauspielleipzig.de/spielplan
+URL:https://www.neuesschauspielleipzig.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

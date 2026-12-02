@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:hh-mkg-20250801-xuly-bet-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -533,23 +516,9 @@ URL:https://stadthaus.gedenkstaetten-hamburg.de/de/veranstaltungen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hh-museum-der-natur-zoologie-20261201-short-film-screenings-for-childre
- n@myeventhub.de
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=Europe/Berlin:20261201T160000
-DTEND;TZID=Europe/Berlin:20261201T180000
-SUMMARY:Short film screenings for children
-LOCATION:Museum der Natur Hamburg – Zoologie (LIB)\, Bundesstraße 52\, 2
- 0146 Hamburg
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://hamburg.leibniz-lib.de/en/events.html
-URL:https://hamburg.leibniz-lib.de/en/events.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hh-cap-san-diego-20261206-haengematten-und-nikolauslesung-fuer-kinder@m
  yeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Hängematten- und Nikolauslesung für Kinder
@@ -563,7 +532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hh-cap-san-diego-20261212-haengematten-und-adventslesung-fuer-kinder@my
  eventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Hängematten- und Adventslesung für Kinder
@@ -577,7 +546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hh-cap-san-diego-20261213-haengematten-und-adventslesung-fuer-kinder@my
  eventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Hängematten- und Adventslesung für Kinder
