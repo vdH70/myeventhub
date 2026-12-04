@@ -10,55 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:ke-kuenstlerhaus-20261202-django-3000-unplugged@myeventhub.de
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Berlin:20261202T210000
-DTEND;TZID=Europe/Berlin:20261202T230000
-SUMMARY:Django 3000 unplugged
-LOCATION:Künstlerhaus Kempten\, Beethovenstraße 2\, 87435 Kempten (Allgä
- u)
-DESCRIPTION:Konzert im Künstlerhaus Kempten (Café\, Bar\, Bühne).\nEinla
- ss 20:00\, Beginn 21:00 Uhr\nEnde: laut Quelle nicht angegeben\nQuelle (bi
- tte vor dem Besuch prüfen): https://www.kuenstlerhaus-kempten.de/2026/12/
- 03/03-12-26-django-3000-unplugged/
-URL:https://www.kuenstlerhaus-kempten.de/2026/12/03/03-12-26-django-3000-un
- plugged/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ke-kuenstlerhaus-20261203-django-3000-unplugged@myeventhub.de
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Berlin:20261203T210000
-DTEND;TZID=Europe/Berlin:20261203T230000
-SUMMARY:Django 3000 unplugged
-LOCATION:Künstlerhaus Kempten\, Beethovenstraße 2\, 87435 Kempten (Allgä
- u)
-DESCRIPTION:Konzert im Künstlerhaus Kempten (Café\, Bar\, Bühne).\nEinla
- ss 20:00\, Beginn 21:00 Uhr\nEnde: laut Quelle nicht angegeben\nQuelle (bi
- tte vor dem Besuch prüfen): https://www.kuenstlerhaus-kempten.de/2026/12/
- 03/03-12-26-django-3000-unplugged/
-URL:https://www.kuenstlerhaus-kempten.de/2026/12/03/03-12-26-django-3000-un
- plugged/
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:ke-kuenstlerhaus-20270312-jamaram-with-special-guest-jahcoustix@myevent
  hub.de

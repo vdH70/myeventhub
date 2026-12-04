@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:w-von-der-heydt-museum-20261006-museum-a-bis-z-von-anfang-bis-zukunft-e
  nde@myeventhub.de
@@ -67,21 +50,6 @@ DESCRIPTION:Ausstellung\, laut Park seit 12. September 2026.\nLaufzeit: 12.
  10.2026 bis 3.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.s
  kulpturenpark-waldfrieden.de/
 URL:https://www.skulpturenpark-waldfrieden.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:w-skulpturenpark-waldfrieden-20261203-prof-dr-gerda-breuer-franz-krause
- -und-der-wupperta@myeventhub.de
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Berlin:20261203T170000
-DTEND;TZID=Europe/Berlin:20261203T190000
-SUMMARY:Prof. Dr. Gerda Breuer: Franz Krause und der Wuppertaler Arbeitskre
- is zwischen Surrealismus und Informel
-LOCATION:Skulpturenpark Waldfrieden\, Hirschstr. 12\, 42285 Wuppertal
-DESCRIPTION:Vortrag im Café Podest zur Ausstellung „Farbe\, Farbe!“.\n
- Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): 
- https://skulpturenpark-waldfrieden.de/veranstaltungen/vorschau
-URL:https://skulpturenpark-waldfrieden.de/veranstaltungen/vorschau
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
