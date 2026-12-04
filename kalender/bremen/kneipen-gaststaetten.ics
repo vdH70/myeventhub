@@ -57,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bettys-black-pearl-20261204-black-mojo-crew@myeventhub.de
-DTSTAMP:20261120T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Berlin:20261204T200000
 DTEND;TZID=Europe/Berlin:20261204T220000
 SUMMARY:Black Mojo Crew
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bettys-black-pearl-20261209-betty-s-jazz-night@myeventhub.de
-DTSTAMP:20261011T000000Z
-DTSTART;TZID=Europe/Berlin:20261209T200000
-DTEND;TZID=Europe/Berlin:20261209T220000
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Berlin:20261209T193000
+DTEND;TZID=Europe/Berlin:20261209T213000
 SUMMARY:Betty's Jazz Night
 LOCATION:Betty's Black Pearl\, Kolpingstraße 14\, 28195 Bremen
-DESCRIPTION:Monatliche Jazz Night\; Details laut Veranstalter folgen.\n20:0
+DESCRIPTION:Monatliche Jazz Night\; Details laut Veranstalter folgen.\n19:3
  0 Uhr (die Quelle sagt nicht\, ob Einlass oder Beginn)\nEnde: laut Quelle 
  nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.bettys
  blackpearl.de/deutsch/events/
@@ -381,15 +381,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bettys-black-pearl-20261218-henning-pertiet@myeventhub.de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
-SUMMARY:Henning Pertiet
+SUMMARY:ABGESAGT: Henning Pertiet
 LOCATION:Betty's Black Pearl\, Kolpingstraße 14\, 28195 Bremen
 DESCRIPTION:Blues & Boogie Woogie Piano.\n20:00 Uhr (die Quelle sagt nicht\
  , ob Einlass oder Beginn)\nEnde: laut Quelle nicht angegeben\nQuelle (bitt
  e vor dem Besuch prüfen): https://www.bettysblackpearl.de/deutsch/events/
 URL:https://www.bettysblackpearl.de/deutsch/events/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Henning Pertiet am 18.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261205T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
