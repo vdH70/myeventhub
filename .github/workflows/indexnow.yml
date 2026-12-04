@@ -1,0 +1,60 @@
+# Thomas 04.12.2026 („Ja, plus IndexNow für Bing“): neue und geänderte Seiten aus der sitemap einmal am Tag an IndexNow melden
+# (Bing, Yandex, Seznam; Bing liefert auch DuckDuckGo, Ecosia, Yahoo, ChatGPT-Suche). Schlüsseldatei <32 hex>.txt im Wurzelverzeichnis
+# (kommt über push_site.sh aus eventzz/website/indexnow/). Von Hand starten (workflow_dispatch) = ganze sitemap melden.
+# Meldet nur Adressen, die in der sitemap stehen (also keine noindex-Seiten). Kostet kein Claude-Kontingent.
+name: IndexNow melden
+on:
+  schedule:
+    - cron: '23 19 * * *'   # 20:23 bzw. 21:23 Uhr deutsche Zeit
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            sitemap.xml
+          sparse-checkout-cone-mode: false
+      - name: Geänderte Seiten bestimmen und melden
+        env:
+          FULL: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: |
+          KEY=$(git ls-tree --name-only HEAD | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          [ -n "$KEY" ] || { echo "Kein IndexNow-Schlüssel im Repo – nichts gemeldet"; exit 0; }
+          : > changed.txt
+          if [ "$FULL" != "1" ]; then
+            git fetch -q --shallow-since="3 days ago" origin main || true
+            OLD=$(git rev-list -1 --before="24 hours ago" FETCH_HEAD 2>/dev/null || true)
+            if [ -n "$OLD" ]; then git diff --name-only "$OLD" HEAD -- '*.html' > changed.txt; else FULL=1; fi
+          fi
+          FULL=$FULL python3 - "$KEY" <<'PY'
+          import json, os, re, sys, urllib.request
+          key = sys.argv[1]; site = "https://www.myeventhub.de"
+          locs = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          if os.environ.get("FULL") == "1":
+              urls = locs
+          else:
+              ok = set(locs); urls = []
+              for p in open("changed.txt", encoding="utf-8").read().split():
+                  if p == "index.html": u = site + "/"
+                  elif p.endswith("/index.html"): u = site + "/" + p[:-len("index.html")]
+                  else: continue
+                  if u in ok: urls.append(u)
+          print(f"{len(urls)} Adressen zu melden (sitemap: {len(locs)})")
+          for i in range(0, len(urls), 10000):
+              body = json.dumps({"host": "www.myeventhub.de", "key": key, "keyLocation": f"{site}/{key}.txt", "urlList": urls[i:i + 10000]}).encode()
+              req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r: print("IndexNow:", r.status)
+              except urllib.error.HTTPError as e:
+                  print("IndexNow-Fehler:", e.code, e.read()[:300]); sys.exit(1)
+          PY
