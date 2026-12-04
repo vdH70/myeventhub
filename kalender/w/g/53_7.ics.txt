@@ -545,16 +545,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:emd-landesmuseum-20261208-1900-die-entwicklung-des-nikolausfestes-in-os
  tfriesland@myeventhub.de
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T210000
-SUMMARY:Die Entwicklung des Nikolausfestes in Ostfriesland (Dienstagsrunde)
+SUMMARY:ABGESAGT: Die Entwicklung des Nikolausfestes in Ostfriesland (Diens
+ tagsrunde)
 LOCATION:Rathaus am Delft\, Emden
 DESCRIPTION:Vortrag des Historikers Dr. Benjamin van der Linde im Rahmen de
  r Dienstagsrunde von 1820dieKUNST.\nEnde: laut Quelle nicht angegeben\nPre
  is: Mitglieder frei\, Nichtmitglieder 5 EUR\nQuelle (bitte vor dem Besuch 
  prüfen): https://1820diekunst.de/veranstaltungen/
 URL:https://1820diekunst.de/veranstaltungen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Die Entwicklung des Nikolausfestes in Ostfriesland (D
+ ienstagsrunde) am 8.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261205T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
