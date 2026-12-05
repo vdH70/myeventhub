@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:sn-kunstverein-mv-20261031-aperture-monitor-field-mouth-language-ende@m
  yeventhub.de
@@ -42,21 +25,6 @@ DESCRIPTION:Gruppenausstellung mit Keta Gavasheli\, Danae Io\, Chantal Kauf
  or-field-mouth-language
 URL:https://kvmvsn.de/de/ausstellungen/aperture-monitor-field-mouth-languag
  e
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sn-kunstverein-mv-20261204-1900-conditions-of-critique@myeventhub.de
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=Europe/Berlin:20261204T190000
-DTEND;TZID=Europe/Berlin:20261204T210000
-SUMMARY:Conditions of Critique
-LOCATION:Kunstverein für Mecklenburg und Vorpommern\, Spieltordamm 5\, 190
- 55 Schwerin
-DESCRIPTION:Gesprächsveranstaltung im Kunstverein mit Kerstin Stakemeier\,
-  Sabeth Buchmann und Steph Holl-Trieu.\nEnde: laut Quelle nicht angegeben\
- nQuelle (bitte vor dem Besuch prüfen): https://kvmvsn.de/de/programm/cash
- mere-radio
-URL:https://kvmvsn.de/de/programm/cashmere-radio
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

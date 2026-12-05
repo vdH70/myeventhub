@@ -30,10 +30,31 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:j-cafe-wagner-20261211-wildfire-music-fliegende-haie-alle-gehn-dumm-tou
  r@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Wildfire Music: Fliegende Haie – Alle Gehn Dumm Tour 2026
+SUMMARY:ABGESAGT: Wildfire Music: Fliegende Haie – Alle Gehn Dumm Tour 20
+ 26
+LOCATION:Café Wagner\, Wagnergasse 26\, 07743 Jena
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.wagnerverein
+ -jena.de/de/programm/
+URL:https://www.wagnerverein-jena.de/de/programm/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Wildfire Music: Fliegende Haie – Alle Gehn Dumm Tou
+ r 2026 am 11.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261206T170000Z
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:j-cafe-wagner-20270123-wildfire-music-nachtkinder-pass-auf-dein-herz-au
+ f@myeventhub.de
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Wildfire Music: Nachtkinder – „Pass auf dein Herz auf“ Tour 2
+ 027
 LOCATION:Café Wagner\, Wagnergasse 26\, 07743 Jena
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.wagnerverein
  -jena.de/de/programm/
@@ -63,6 +84,18 @@ LOCATION:KuBa Jena\, Jena
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.kuba-jena.de/veranstaltungen/
 URL:https://www.kuba-jena.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:j-cafe-wagner-20270306-rahels-kleine-welt-tour@myeventhub.de
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:RAHELs kleine Welt Tour
+LOCATION:Café Wagner\, Wagnergasse 26\, 07743 Jena
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.wagnerverein
+ -jena.de/de/programm/
+URL:https://www.wagnerverein-jena.de/de/programm/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
