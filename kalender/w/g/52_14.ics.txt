@@ -236,15 +236,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff-oderhaehne-20261210-1930-work-life-what@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T193000
 DTEND;TZID=Europe/Berlin:20261210T213000
-SUMMARY:Work Life What?
+SUMMARY:ABGESAGT: Work Life What?
 LOCATION:Kabarett Die Oderhähne\, Frankfurt (Oder)
 DESCRIPTION:Kabarettprogramm des Ensembles im Kabarett Die Oderhähne in Fr
  ankfurt (Oder).\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem 
  Besuch prüfen): https://www.oderhaehne.de/
 URL:https://www.oderhaehne.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Work Life What? am 10.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261206T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

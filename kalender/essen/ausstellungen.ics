@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-red-dot-design-museum-20260710-ausgezeichnet-design-on-stage-2026-end
  e@myeventhub.de
@@ -113,6 +130,21 @@ DESCRIPTION:Fotoausstellung\; Eröffnung am 29.10.2026 um 19 Uhr.\nLaufzeit
  /www.essen.de/leben/kultur_/alte_synagoge/alte_synagoge_startseite.de.html
 URL:https://www.essen.de/leben/kultur_/alte_synagoge/alte_synagoge_startsei
  te.de.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-katakomben-theater-20261215-ausstellungseroeffnung-vergaenglichkeit-u
+ nd-augenb@myeventhub.de
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T190000
+DTEND;TZID=Europe/Berlin:20261215T210000
+SUMMARY:Ausstellungseröffnung „Vergänglichkeit und Augenblick“ (Eirin
+ i Bratti\, Peter Horn)
+LOCATION:Katakomben-Theater im Girardet Haus\, Girardetstraße 8\, 45131 Es
+ sen
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://katakombentheater.info/
+URL:https://katakombentheater.info/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

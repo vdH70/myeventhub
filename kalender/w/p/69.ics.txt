@@ -176,15 +176,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hd-kulturfenster-20261205-1900-hey-moment-aka-stefan-ebert@myeventhub.d
  e
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261205T210000
-SUMMARY:Hey Moment aka Stefan Ebert
+SUMMARY:ABGESAGT: Hey Moment aka Stefan Ebert
 LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
 DESCRIPTION:Bühnenabend im Kulturfenster in Bergheim.\nEnde: laut Quelle n
  icht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.kulturf
  enster.de/
 URL:https://www.kulturfenster.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Hey Moment aka Stefan Ebert am 5.12.2026 (laut Verans
+ talter)
+TRIGGER;VALUE=DATE-TIME:20261205T160000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -382,14 +388,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hd-kulturfenster-20261211-1900-hg-butzko@myeventhub.de
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
-SUMMARY:HG Butzko
+SUMMARY:VERLEGT: HG Butzko
 LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
-DESCRIPTION:Kabarett im Kulturfenster in Bergheim.\nEnde: laut Quelle nicht
-  angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.kulturfenst
- er.de/
+DESCRIPTION:Laut Kulturfenster Heidelberg verschoben\, neuer Termin noch ni
+ cht genannt.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Bes
+ uch prüfen): https://www.kulturfenster.de/
 URL:https://www.kulturfenster.de/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -457,6 +463,19 @@ DESCRIPTION:Kindertheater im Kulturfenster in Bergheim.\nEnde: laut Quelle
  nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.kultur
  fenster.de/
 URL:https://www.kulturfenster.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-providenzkirche-20261212-weihnachtslieder-zum-mitsingen@myeventhub.d
+ e
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T180000
+DTEND;TZID=Europe/Berlin:20261212T200000
+SUMMARY:Weihnachtslieder zum Mitsingen
+LOCATION:Providenzkirche Heidelberg\, Hauptstraße 90a\, 69117 Heidelberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://ekihd.de/kalender/konzertkalender/
+URL:https://ekihd.de/kalender/konzertkalender/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -547,6 +566,18 @@ URL:https://ekihd.de/kalender/konzertkalender/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hd-kulturfenster-20261213-bal-folk@myeventhub.de
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T190000
+DTEND;TZID=Europe/Berlin:20261213T210000
+SUMMARY:Bal Folk
+LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kulturfenster.de/
+URL:https://www.kulturfenster.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hd-taeter-theater-20261213-gastspiel-das-jagdgewehr@myeventhub.de
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T190000
@@ -568,6 +599,18 @@ LOCATION:Haus der Astronomie\, Königstuhl 17\, 69117 Heidelberg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.haus-der-astronomie.de/veranstaltungen
 URL:https://www.haus-der-astronomie.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-kulturfenster-20261217-hale01-elaj@myeventhub.de
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T190000
+DTEND;TZID=Europe/Berlin:20261217T210000
+SUMMARY:hale01 & Elaj
+LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
+DESCRIPTION:Jahresabschlusskonzert\nEnde: laut Quelle nicht angegeben\nQuel
+ le (bitte vor dem Besuch prüfen): https://www.kulturfenster.de/
+URL:https://www.kulturfenster.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1149,6 +1192,18 @@ URL:https://ekihd.de/kalender/konzertkalender/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hd-kulturfenster-20270207-bal-folk@myeventhub.de
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T190000
+DTEND;TZID=Europe/Berlin:20270207T210000
+SUMMARY:Bal Folk
+LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kulturfenster.de/
+URL:https://www.kulturfenster.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hd-cafe-central-weinheim-20270211-1900-skampida@myeventhub.de
 DTSTAMP:20261125T000000Z
 DTSTART;TZID=Europe/Berlin:20270211T190000
@@ -1340,6 +1395,30 @@ DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270305T190000
 DTEND;TZID=Europe/Berlin:20270305T210000
 SUMMARY:Paul Falc
+LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kulturfenster.de/
+URL:https://www.kulturfenster.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-kulturfenster-20270312-david-mayonga-aka-roger-rekless@myeventhub.de
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T193000
+DTEND;TZID=Europe/Berlin:20270312T213000
+SUMMARY:David Mayonga aka Roger Rekless
+LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kulturfenster.de/
+URL:https://www.kulturfenster.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-kulturfenster-20270314-bal-folk@myeventhub.de
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Berlin:20270314T190000
+DTEND;TZID=Europe/Berlin:20270314T210000
+SUMMARY:Bal Folk
 LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.kulturfenster.de/

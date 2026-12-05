@@ -57,15 +57,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hd-kulturfenster-20261205-1900-hey-moment-aka-stefan-ebert@myeventhub.d
  e
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261205T210000
-SUMMARY:Hey Moment aka Stefan Ebert
+SUMMARY:ABGESAGT: Hey Moment aka Stefan Ebert
 LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
 DESCRIPTION:Bühnenabend im Kulturfenster in Bergheim.\nEnde: laut Quelle n
  icht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.kulturf
  enster.de/
 URL:https://www.kulturfenster.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Hey Moment aka Stefan Ebert am 5.12.2026 (laut Verans
+ talter)
+TRIGGER;VALUE=DATE-TIME:20261205T160000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,14 +101,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hd-kulturfenster-20261211-1900-hg-butzko@myeventhub.de
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
 DTEND;TZID=Europe/Berlin:20261211T210000
-SUMMARY:HG Butzko
+SUMMARY:VERLEGT: HG Butzko
 LOCATION:Kulturfenster Heidelberg\, Kirchstraße 16\, 69115 Heidelberg
-DESCRIPTION:Kabarett im Kulturfenster in Bergheim.\nEnde: laut Quelle nicht
-  angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.kulturfenst
- er.de/
+DESCRIPTION:Laut Kulturfenster Heidelberg verschoben\, neuer Termin noch ni
+ cht genannt.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Bes
+ uch prüfen): https://www.kulturfenster.de/
 URL:https://www.kulturfenster.de/
 TRANSP:TRANSPARENT
 END:VEVENT
