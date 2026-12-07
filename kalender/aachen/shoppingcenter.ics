@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ac-aquis-plaza-20261203-weihnachtsprogramm-im-aquis-plaza-beginn@myeven
  thub.de
@@ -76,56 +59,6 @@ LOCATION:Aquis Plaza\, Adalbertstraße 100\, 52062 Aachen
 DESCRIPTION:Weihnachtsaktion im Center\, laut Seite 3.12. bis 24.12.2026.\n
  Laufzeit: 4.12.2026 bis 24.12.2026\nQuelle (bitte vor dem Besuch prüfen):
   https://www.aquis-plaza.de/events/
-URL:https://www.aquis-plaza.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ac-aquis-plaza-20261206-shoppen-am-sonntag@myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T130000
-DTEND;TZID=Europe/Berlin:20261206T150000
-SUMMARY:Shoppen am Sonntag
-LOCATION:Aquis Plaza\, Adalbertstraße 100\, 52062 Aachen
-DESCRIPTION:Verkaufsoffen laut Seite 13.00 bis 18.00 Uhr.\nEnde: laut Quell
- e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.aqui
- s-plaza.de/events/
-URL:https://www.aquis-plaza.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ac-aquis-plaza-20261206-weihnachtlicher-besuch@myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T130000
-DTEND;TZID=Europe/Berlin:20261206T150000
-SUMMARY:Weihnachtlicher Besuch
-LOCATION:Aquis Plaza\, Adalbertstraße 100\, 52062 Aachen
-DESCRIPTION:laut Seite 13 bis 17 Uhr.\nEnde: laut Quelle nicht angegeben\nQ
- uelle (bitte vor dem Besuch prüfen): https://www.aquis-plaza.de/events/
-URL:https://www.aquis-plaza.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ac-aquis-plaza-20261206-gospel-im-advent@myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T160000
-DTEND;TZID=Europe/Berlin:20261206T180000
-SUMMARY:Gospel im Advent
-LOCATION:Aquis Plaza\, Adalbertstraße 100\, 52062 Aachen
-DESCRIPTION:Zwei Auftritte laut Seite: 16 und 17 Uhr.\nEnde: laut Quelle ni
- cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.aquis-pl
- aza.de/events/
-URL:https://www.aquis-plaza.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ac-aquis-plaza-20261206-gospel-im-advent-1700@myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T170000
-DTEND;TZID=Europe/Berlin:20261206T190000
-SUMMARY:Gospel im Advent
-LOCATION:Aquis Plaza\, Adalbertstraße 100\, 52062 Aachen
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.aquis-plaza.de/events/
 URL:https://www.aquis-plaza.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT

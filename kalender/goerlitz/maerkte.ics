@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Märkte in Görlitz · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gr-theater-20261209-kleiner-theater-weihnachtsmarkt-beginn@myeventhub.d
+ e
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Beginn: Kleiner Theater-Weihnachtsmarkt
+LOCATION:Theatervorplatz Görlitz
+DESCRIPTION:Weihnachtsmarkt auf dem Theatervorplatz an ausgewählten Tagen 
+ (Zeiten laut Spielplan).\nLaufzeit: 9.12.2026 bis 23.12.2026\nQuelle (bitt
+ e vor dem Besuch prüfen): https://www.g-h-t.de/de/spielplan/-/2026-12/
+URL:https://www.g-h-t.de/de/spielplan/-/2026-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gr-theater-20261209-kleiner-theater-weihnachtsmarkt-ende@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Letzter Tag: Kleiner Theater-Weihnachtsmarkt
+LOCATION:Theatervorplatz Görlitz
+DESCRIPTION:Weihnachtsmarkt auf dem Theatervorplatz an ausgewählten Tagen 
+ (Zeiten laut Spielplan).\nLaufzeit: 9.12.2026 bis 23.12.2026\nQuelle (bitt
+ e vor dem Besuch prüfen): https://www.g-h-t.de/de/spielplan/-/2026-12/
+URL:https://www.g-h-t.de/de/spielplan/-/2026-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:un-innenstadt-unna-20261113-1130-weihnachtsmarkt-unna-ende@myeventhub.d
  e
@@ -51,18 +34,6 @@ LOCATION:Innenstadt Unna (Marktplatz und Kirchplatz)\, Unna
 DESCRIPTION:Weihnachtsmarkt\, täglich 11:30–20:00 Uhr\; Totensonntag (22
  .11.) geschlossen\nLaufzeit: 15.11.2026 bis 22.12.2026\nQuelle (bitte vor 
  dem Besuch prüfen): https://www.weihnachtsmarkt-unna.de/
-URL:https://www.weihnachtsmarkt-unna.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:un-innenstadt-unna-20261206-nikolaustreffen-mit-karaoke@myeventhub.de
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T180000
-DTEND;TZID=Europe/Berlin:20261206T200000
-SUMMARY:Nikolaustreffen mit Karaoke
-LOCATION:Bühne an der Sparkasse
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.weihnachtsmarkt-unna.de/
 URL:https://www.weihnachtsmarkt-unna.de/
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:me-wilhelm-fabry-museum-20260927-fotograf-volker-kraemer-der-mensch-im-
  blick-ende@myeventhub.de
@@ -38,19 +21,6 @@ LOCATION:Wilhelm-Fabry-Museum\, Benrather Straße 32a\, 40721 Hilden
 DESCRIPTION:Laufzeit: 27.9.2026 bis 17.1.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.wilhelm-fabry-museum.de/
 URL:https://www.wilhelm-fabry-museum.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:me-wilhelm-fabry-museum-20261206-pop-up-bistro-weihnachtsspecial-fuer-k
- lein-und-gro@myeventhub.de
-DTSTAMP:20261107T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T150000
-DTEND;TZID=Europe/Berlin:20261206T170000
-SUMMARY:Pop Up Bistro – Weihnachtsspecial für Klein und Groß
-LOCATION:Wilhelm-Fabry-Museum\, Benrather Straße 32a\, 40721 Hilden
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://wilhelm-fabry-museum.de/veranstaltungen/
-URL:https://wilhelm-fabry-museum.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:n-spielzeugmuseum-20260220-games-geschichte-n-ende@myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -76,34 +59,6 @@ LOCATION:Stadtmuseum im Fembo-Haus\, Nürnberg
 DESCRIPTION:Laufzeit: 4.12.2026 bis 13.12.2026\nQuelle (bitte vor dem Besuc
  h prüfen): https://museen.nuernberg.de/fembohaus
 URL:https://museen.nuernberg.de/fembohaus
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:n-db-museum-20261206-geschichten-fuer-kleine-eisenbahnfans@myeventhub.d
- e
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T143000
-DTEND;TZID=Europe/Berlin:20261206T163000
-SUMMARY:Geschichten für kleine Eisenbahnfans
-LOCATION:DB Museum Nürnberg\, Lessingstraße 6\, 90443 Nürnberg
-DESCRIPTION:Für Kinder von 5 bis 8 Jahren\, 30 Minuten.\nEnde: laut Quelle
-  nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://dbmuseum.
- de/nuernberg/veranstaltungen/geschichten-fuer-kleine-eisenbahnfans-2
-URL:https://dbmuseum.de/nuernberg/veranstaltungen/geschichten-fuer-kleine-e
- isenbahnfans-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:n-spielzeugmuseum-20261206-schattenkunst-und-schattenspiel@myeventhub.d
- e
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=Europe/Berlin:20261206T150000
-DTEND;TZID=Europe/Berlin:20261206T170000
-SUMMARY:Schattenkunst und Schattenspiel
-LOCATION:Spielzeugmuseum Nürnberg\, Nürnberg
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://museen.nuernberg.de/spielzeugmuseum/
-URL:https://museen.nuernberg.de/spielzeugmuseum/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

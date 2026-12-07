@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Punk/Metal in Weinheim · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270213-metal-night@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T203000
+DTEND;TZID=Europe/Berlin:20270213T223000
+SUMMARY:metal night
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 20:30\, Beginn 20:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270227-sleeping-sun-a-tribute-to-nightwish@m
+ yeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T200000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:sleeping sun- a tribute to nightwish
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 19:00\, Beginn 20:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270320-pestpocken-rawside-dorfterror@myevent
+ hub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T193000
+DTEND;TZID=Europe/Berlin:20270320T213000
+SUMMARY:pestpocken\, rawside\, dorfterror
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 18:30\, Beginn 19:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270328-demented-are-go@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270328T193000
+DTEND;TZID=Europe/Berlin:20270328T213000
+SUMMARY:demented are go
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 18:30\, Beginn 19:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270403-temperance-dragony@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270403T200000
+DTEND;TZID=Europe/Berlin:20270403T220000
+SUMMARY:temperance\, dragony
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 19:00\, Beginn 20:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270518-mantar@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270518T191500
+DTEND;TZID=Europe/Berlin:20270518T211500
+SUMMARY:mantar
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 18:30\, Beginn 19:15 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hd-cafe-central-weinheim-20270729-kryptos@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Berlin:20270729T190000
+DTEND;TZID=Europe/Berlin:20270729T210000
+SUMMARY:kryptos
+LOCATION:Café Central Weinheim\, Bahnhofstraße 19\, 69469 Weinheim
+DESCRIPTION:Einlass 18:30\, Beginn 19:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://cafecentral.de/
+URL:https://cafecentral.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

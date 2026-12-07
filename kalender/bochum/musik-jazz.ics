@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jazz in Bochum · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bo-ruhrcongress-20270426-till-broenner-swr-big-band-amore@myeventhub.de
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Till Brönner & SWR Big Band – AMORE
+LOCATION:RuhrCongress Bochum\, Stadionring 20\, 44791 Bochum
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.ruhrcongress
+ -bochum.de/besuchen/veranstaltungen
+URL:https://www.ruhrcongress-bochum.de/besuchen/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bo-ruhrcongress-20280127-swr-big-band-max-mutzke-noch-viel-mehr@myevent
+ hub.de
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:SWR Big Band + Max Mutzke – „Noch viel mehr!“
+LOCATION:RuhrCongress Bochum\, Stadionring 20\, 44791 Bochum
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.ruhrcongress
+ -bochum.de/besuchen/veranstaltungen
+URL:https://www.ruhrcongress-bochum.de/besuchen/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
