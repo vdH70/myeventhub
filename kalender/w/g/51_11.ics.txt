@@ -180,29 +180,15 @@ URL:https://glockenmuseum-apolda.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hal-objekt5-20261209-acoustica@myeventhub.de
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Acoustica (ausverkauft)
-LOCATION:Objekt 5\, Seebener Straße 5\, 06114 Halle (Saale)
-DESCRIPTION:Konzert oder Tanzabend im Kulturverein Objekt 5.\nAusverkauft\n
- Quelle (bitte vor dem Besuch prüfen): https://www.objekt5.com/events-tick
- ets
-URL:https://www.objekt5.com/events-tickets
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20261207-der-kleine-muck@myeventhub.de
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Berlin:20261207T110000
-DTEND;TZID=Europe/Berlin:20261207T130000
-SUMMARY:Der kleine Muck (ausverkauft)
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nAusverkauft\nQuelle (bitte v
- or dem Besuch prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
+UID:hal-oper-20261208-haensel-und-gretel@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261208T110000
+DTEND;TZID=Europe/Berlin:20261208T130000
+SUMMARY:Hänsel und Gretel
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -250,6 +236,18 @@ URL:https://www.objekt5.com/events-tickets
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20261209-haensel-und-gretel@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261209T100000
+DTEND;TZID=Europe/Berlin:20261209T120000
+SUMMARY:Hänsel und Gretel
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-steintor-variete-20261209-1700-steintor-weihnachtsrevue-2026@myeven
  thub.de
 DTSTAMP:20261201T000000Z
@@ -278,16 +276,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hal-oper-20261209-1900-toene-texte-ein-musikalisch-literarischer-abend-
  mi@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Berlin:20261209T190000
 DTEND;TZID=Europe/Berlin:20261209T210000
-SUMMARY:Töne & Texte: Ein musikalisch-literarischer Abend mit KS Anke Bern
- dt und Toni Burghard Friedrich
+SUMMARY:ABGESAGT: Töne & Texte: Ein musikalisch-literarischer Abend mit KS
+  Anke Berndt und Toni Burghard Friedrich
 LOCATION:Operncafé
 DESCRIPTION:Musikalisch-literarischer Abend der Oper Halle (Operncafé).\nE
  nde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): h
  ttps://www.buehnen-halle.de/de/program
 URL:https://www.buehnen-halle.de/de/program
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Töne & Texte: Ein musikalisch-literarischer Abend mi
+ t KS Anke Berndt und Toni Burghard Friedrich am 9.12.2026 (laut Veranstalt
+ er)
+TRIGGER;VALUE=DATE-TIME:20261209T160000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -385,6 +390,18 @@ URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20261210-christmas-in-l-a-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261210T200000
+DTEND;TZID=Europe/Berlin:20261210T220000
+SUMMARY:Christmas in L.A. (Konzert\, Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-puppentheater-20261210-baba-dunjas-letzte-liebe@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T200000
@@ -414,6 +431,18 @@ DESCRIPTION:Schlager- und Volksmusiknachmittag zur Weihnachtszeit.\nEnde: l
 URL:https://www.weissenfels.de/Kurzmen%C3%BC/-Heimatgef%C3%BChle-zur-Weihna
  chtszeit-2026-pr%C3%A4sentiert-von-Sigrid-Marina.php?object=tx,3678.4.1&Mo
  dID=11&FID=3720.260084.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261211-der-nussknacker-ballett@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T110000
+DTEND;TZID=Europe/Berlin:20261211T130000
+SUMMARY:Der Nussknacker (Ballett)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -472,7 +501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20261211-1930-im-freibad-grenzenloser-spass@myeven
  thub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Berlin:20261211T193000
 DTEND;TZID=Europe/Berlin:20261211T213000
 SUMMARY:Im Freibad – Grenzenloser Spaß
@@ -542,6 +571,18 @@ DTSTART;TZID=Europe/Berlin:20261211T201500
 DTEND;TZID=Europe/Berlin:20261211T221500
 SUMMARY:»Die ganze Welt ist eine Bühne« – Shakespeares Narren
 LOCATION:nt-Schaufenster
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261211-volkseigenton-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T210000
+DTEND;TZID=Europe/Berlin:20261211T230000
+SUMMARY:VolkseigenTon (Konzert\, Operncafé)
+LOCATION:Operncafé
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.buehnen-halle.de/de/program
 URL:https://www.buehnen-halle.de/de/program
@@ -817,20 +858,6 @@ URL:https://www.stadthalle-apolda.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20261212-all-i-want-for-christmas-die-spekt
- akulaere-weihnac@myeventhub.de
-DTSTAMP:20261106T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T193000
-DTEND;TZID=Europe/Berlin:20261212T213000
-SUMMARY:All I want for Christmas – Die spektakuläre Weihnachts-Pop-Show
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20261212-festliches-weihnachtskonzert@myeven
  thub.de
 DTSTAMP:20261106T000000Z
@@ -843,6 +870,20 @@ DESCRIPTION:Großes Haus Quedlinburg.\nEnde: laut Quelle nicht angegeben\nQ
  uelle (bitte vor dem Besuch prüfen): https://harztheater.de/produktion/fe
  stliches-weihnachtskonzert
 URL:https://harztheater.de/produktion/festliches-weihnachtskonzert
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20261212-all-i-want-for-christmas-die-spekt
+ akulaere-weihnac@myeventhub.de
+DTSTAMP:20261106T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T193000
+DTEND;TZID=Europe/Berlin:20261212T213000
+SUMMARY:All I want for Christmas – Die spektakuläre Weihnachts-Pop-Show
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -979,6 +1020,18 @@ URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20261214-haensel-und-gretel@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261214T110000
+DTEND;TZID=Europe/Berlin:20261214T130000
+SUMMARY:Hänsel und Gretel
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-steintor-variete-20261214-steintor-weihnachtsrevue-2026@myeventhub.
  de
 DTSTAMP:20261107T000000Z
@@ -1038,6 +1091,30 @@ URL:https://www.marktkirche-halle.de/index.php?modul=kkal&modus=termine&lan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20261215-christmas-in-l-a-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T200000
+DTEND;TZID=Europe/Berlin:20261215T220000
+SUMMARY:Christmas in L.A. (Konzert\, Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261216-haensel-und-gretel@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T110000
+DTEND;TZID=Europe/Berlin:20261216T130000
+SUMMARY:Hänsel und Gretel
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-neues-theater-20261216-sein-oder-nichtsein-to-be-or-not-to-be@myeve
  nthub.de
 DTSTAMP:20261107T000000Z
@@ -1061,6 +1138,18 @@ DESCRIPTION:Kabarettabend im Steintor-Varieté.\nEnde: laut Quelle nicht an
  gegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.steintor-varie
  te.de/veranstaltungsort/steintor-variete-2/
 URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261217-der-nussknacker-ballett@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T110000
+DTEND;TZID=Europe/Berlin:20261217T130000
+SUMMARY:Der Nussknacker (Ballett)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1160,6 +1249,18 @@ URL:https://www.weissenfels.de/Kurzmen%C3%BC/Der-Nussknacker-Ballett.php?ob
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20261218-der-nussknacker-ballett@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T110000
+DTEND;TZID=Europe/Berlin:20261218T130000
+SUMMARY:Der Nussknacker (Ballett)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-haendel-haus-20261218-weihnachtskonzert-der-musikschule-sonate@myev
  enthub.de
 DTSTAMP:20261107T000000Z
@@ -1186,7 +1287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20261218-1930-sitzenbleiben@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T193000
 DTEND;TZID=Europe/Berlin:20261218T213000
 SUMMARY:Sitzenbleiben
@@ -1350,7 +1451,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20261219-1800-kabarett-dinner-mit-kabarett-mix@mye
  venthub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Kabarett-Dinner mit „Kabarett-Mix“
@@ -1479,7 +1580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20261220-1600-kabarett-mix@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Kabarett-Mix
@@ -1528,6 +1629,18 @@ URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20261220-christmas-in-l-a-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T200000
+DTEND;TZID=Europe/Berlin:20261220T220000
+SUMMARY:Christmas in L.A. (Konzert\, Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hbs-harztheater-halberstadt-20261220-der-kleine-muck@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
@@ -1538,6 +1651,30 @@ LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://harztheater.de/spielplan
 URL:https://harztheater.de/spielplan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261221-kuechenoper@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261221T093000
+DTEND;TZID=Europe/Berlin:20261221T113000
+SUMMARY:Küchenoper
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261221-kuechenoper-1100@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261221T110000
+DTEND;TZID=Europe/Berlin:20261221T130000
+SUMMARY:Küchenoper
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1782,18 +1919,6 @@ URL:https://www.objekt5.com/events-tickets
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-zora-20261225-x-mas-in-der-zora-karaoke-im-gewoelbe@myeventhub.de
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Berlin:20261225T210000
-DTEND;TZID=Europe/Berlin:20261225T230000
-SUMMARY:X-Mas in der Zora – Karaoke im Gewölbe
-LOCATION:ZORA – Soziokulturelles Zentrum\, Steinhof 1\, 38820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://zora.de/
-URL:https://zora.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20261225-pinocchio-tanz-der-abenteuer@myeven
  thub.de
 DTSTAMP:20261024T000000Z
@@ -1806,6 +1931,18 @@ DESCRIPTION:Großes Haus Quedlinburg. Letzte Vorstellung.\nEnde: laut Quell
  e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://harzthea
  ter.de/produktion/pinocchio-tanz-der-abenteuer
 URL:https://harztheater.de/produktion/pinocchio-tanz-der-abenteuer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-zora-20261225-x-mas-in-der-zora-karaoke-im-gewoelbe@myeventhub.de
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Berlin:20261225T210000
+DTEND;TZID=Europe/Berlin:20261225T230000
+SUMMARY:X-Mas in der Zora – Karaoke im Gewölbe
+LOCATION:ZORA – Soziokulturelles Zentrum\, Steinhof 1\, 38820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://zora.de/
+URL:https://zora.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2149,33 +2286,6 @@ URL:https://volkspark-halle.events/events/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20261231-die-zirkusprinzessin@myeventhub.de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20261231T150000
-DTEND;TZID=Europe/Berlin:20261231T170000
-SUMMARY:Die Zirkusprinzessin
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20261231-die-zirkusprinzessin-1900@myeventh
- ub.de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20261231T190000
-DTEND;TZID=Europe/Berlin:20261231T210000
-SUMMARY:Die Zirkusprinzessin
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20261231-achtsam-morden@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20261231T150000
@@ -2201,6 +2311,33 @@ DESCRIPTION:Großes Haus Quedlinburg. Ausverkauft.\nEnde: laut Quelle nicht
   angegeben\nQuelle (bitte vor dem Besuch prüfen): https://harztheater.de/
  produktion/achtsam-morden
 URL:https://harztheater.de/produktion/achtsam-morden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20261231-die-zirkusprinzessin@myeventhub.de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T150000
+DTEND;TZID=Europe/Berlin:20261231T170000
+SUMMARY:Die Zirkusprinzessin
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20261231-die-zirkusprinzessin-1900@myeventh
+ ub.de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+DTEND;TZID=Europe/Berlin:20261231T210000
+SUMMARY:Die Zirkusprinzessin
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2577,20 +2714,6 @@ URL:https://www.objekt5.com/events-tickets
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20270108-il-barbiere-di-siviglia@myeventhub
- .de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20270108T193000
-DTEND;TZID=Europe/Berlin:20270108T213000
-SUMMARY:Il Barbiere di Siviglia
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20270108-the-original-jukebox-heroes@myevent
  hub.de
 DTSTAMP:20261024T000000Z
@@ -2603,6 +2726,20 @@ DESCRIPTION:Großes Haus Quedlinburg. Gastspiel.\nEnde: laut Quelle nicht a
  ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://harztheater.de/pr
  oduktion/juke-box-heroes
 URL:https://harztheater.de/produktion/juke-box-heroes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20270108-il-barbiere-di-siviglia@myeventhub
+ .de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T193000
+DTEND;TZID=Europe/Berlin:20270108T213000
+SUMMARY:Il Barbiere di Siviglia
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2917,19 +3054,6 @@ URL:https://www.halle-messe.de/veranstaltungskalender
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20270116-achtsam-morden@myeventhub.de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20270116T193000
-DTEND;TZID=Europe/Berlin:20270116T213000
-SUMMARY:Achtsam morden
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20270116-siegfried@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20270116T150000
@@ -2941,6 +3065,19 @@ DESCRIPTION:Großes Haus Quedlinburg. 14:10 Stückeinführung in der Neuen
  Bühne.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch p
  rüfen): https://harztheater.de/produktion/siegfried
 URL:https://harztheater.de/produktion/siegfried
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20270116-achtsam-morden@myeventhub.de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20270116T193000
+DTEND;TZID=Europe/Berlin:20270116T213000
+SUMMARY:Achtsam morden
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3190,18 +3327,6 @@ URL:https://www.stadthalle-apolda.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-zora-20270122-lesung-jan-off@myeventhub.de
-DTSTAMP:20261103T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Lesung: Jan Off
-LOCATION:ZORA – Soziokulturelles Zentrum\, Steinhof 1\, 38820 Halberstadt
-DESCRIPTION:Lesung in der ZORA Halberstadt.\nQuelle (bitte vor dem Besuch p
- rüfen): https://zora.de/
-URL:https://zora.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20270122-die-zirkusprinzessin@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20270122T193000
@@ -3213,6 +3338,18 @@ DESCRIPTION:Großes Haus Quedlinburg.\nEnde: laut Quelle nicht angegeben\nQ
  uelle (bitte vor dem Besuch prüfen): https://harztheater.de/produktion/di
  e-zirkusprinzessin
 URL:https://harztheater.de/produktion/die-zirkusprinzessin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-zora-20270122-lesung-jan-off@myeventhub.de
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lesung: Jan Off
+LOCATION:ZORA – Soziokulturelles Zentrum\, Steinhof 1\, 38820 Halberstadt
+DESCRIPTION:Lesung in der ZORA Halberstadt.\nQuelle (bitte vor dem Besuch p
+ rüfen): https://zora.de/
+URL:https://zora.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3438,20 +3575,6 @@ URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20270129-sinfoniekonzert-nr-3-chatschaturja
- n-rachmaninow-ts@myeventhub.de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20270129T193000
-DTEND;TZID=Europe/Berlin:20270129T213000
-SUMMARY:Sinfoniekonzert Nr. 3: Chatschaturjan & Rachmaninow & Tschaikowski
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20270129-draussen-vor-der-tuer@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20270129T180000
@@ -3466,6 +3589,33 @@ URL:https://harztheater.de/produktion/draussen-vor-der-tuer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20270129-sinfoniekonzert-nr-3-chatschaturja
+ n-rachmaninow-ts@myeventhub.de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T193000
+DTEND;TZID=Europe/Berlin:20270129T213000
+SUMMARY:Sinfoniekonzert Nr. 3: Chatschaturjan & Rachmaninow & Tschaikowski
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270130-blick-hinter-die-kulissen-ganzes-haus-oper@myeventhub
+ .de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T150000
+DTEND;TZID=Europe/Berlin:20270130T170000
+SUMMARY:Blick hinter die Kulissen (Ganzes Haus Oper)
+LOCATION:Ganzes Haus Oper
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20270130-kabarett-mix@myeventhub.de
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T193000
@@ -3476,6 +3626,18 @@ LOCATION:Kabarett „Die Kiebitzensteiner“\, Schleifweg 8a\, 06114 Halle
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.kiebitzensteiner.de/spielplan/
 URL:https://www.kiebitzensteiner.de/spielplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270130-la-traviata-premiere@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T193000
+DTEND;TZID=Europe/Berlin:20270130T213000
+SUMMARY:La traviata (Premiere)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3506,6 +3668,18 @@ DESCRIPTION:Konzert im Kammermusiksaal des Händel-Hauses.\nEnde: laut Quel
  le nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://haendel
  haus.de/hh/veranstaltungsliste
 URL:https://haendelhaus.de/hh/veranstaltungsliste
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270131-infinity-ballett@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T160000
+DTEND;TZID=Europe/Berlin:20270131T180000
+SUMMARY:Infinity (Ballett)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3561,20 +3735,6 @@ URL:https://www.stadthalle-apolda.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hbs-harztheater-halberstadt-20270131-ein-abend-mit-angelika-milster@mye
- venthub.de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20270131T180000
-DTEND;TZID=Europe/Berlin:20270131T200000
-SUMMARY:Ein Abend mit Angelika Milster
-LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
- 820 Halberstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://harztheater.de/spielplan
-URL:https://harztheater.de/spielplan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20270131-der-kleine-muck@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20270131T150000
@@ -3586,6 +3746,20 @@ DESCRIPTION:Großes Haus Quedlinburg. Letzte Vorstellung.\nEnde: laut Quell
  e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://harzthea
  ter.de/produktion/der-kleine-muck
 URL:https://harztheater.de/produktion/der-kleine-muck
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hbs-harztheater-halberstadt-20270131-ein-abend-mit-angelika-milster@mye
+ venthub.de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T180000
+DTEND;TZID=Europe/Berlin:20270131T200000
+SUMMARY:Ein Abend mit Angelika Milster
+LOCATION:Harztheater – Großes Haus Halberstadt\, Spiegelstraße 20a\, 38
+ 820 Halberstadt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://harztheater.de/spielplan
+URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3814,6 +3988,21 @@ URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hz-harztheater-quedlinburg-20270211-il-barbiere-di-siviglia@myeventhub.
+ de
+DTSTAMP:20261024T000000Z
+DTSTART;TZID=Europe/Berlin:20270211T150000
+DTEND;TZID=Europe/Berlin:20270211T170000
+SUMMARY:Il Barbiere di Siviglia
+LOCATION:Harztheater Quedlinburg (Großes Haus und Neue Bühne)\, Marschlin
+ ger Hof 17/18\, 06484 Quedlinburg
+DESCRIPTION:Großes Haus Quedlinburg.\nEnde: laut Quelle nicht angegeben\nQ
+ uelle (bitte vor dem Besuch prüfen): https://harztheater.de/produktion/il
+ -barbiere-di-sivglia
+URL:https://harztheater.de/produktion/il-barbiere-di-sivglia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hbs-harztheater-halberstadt-20270211-rampenlicht-reingeschaut-cardillac
  @myeventhub.de
 DTSTAMP:20261024T000000Z
@@ -3828,18 +4017,29 @@ URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hz-harztheater-quedlinburg-20270211-il-barbiere-di-siviglia@myeventhub.
- de
-DTSTAMP:20261024T000000Z
-DTSTART;TZID=Europe/Berlin:20270211T150000
-DTEND;TZID=Europe/Berlin:20270211T170000
-SUMMARY:Il Barbiere di Siviglia
-LOCATION:Harztheater Quedlinburg (Großes Haus und Neue Bühne)\, Marschlin
- ger Hof 17/18\, 06484 Quedlinburg
-DESCRIPTION:Großes Haus Quedlinburg.\nEnde: laut Quelle nicht angegeben\nQ
- uelle (bitte vor dem Besuch prüfen): https://harztheater.de/produktion/il
- -barbiere-di-sivglia
-URL:https://harztheater.de/produktion/il-barbiere-di-sivglia
+UID:hal-oper-20270212-lullaby-oper-fuer-die-allerkleinsten-operncafe@myeven
+ thub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270212T100000
+DTEND;TZID=Europe/Berlin:20270212T120000
+SUMMARY:Lullaby – Oper für die Allerkleinsten (Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270212-veronika-der-kaktus-laesst-dich-gruessen@myeventhub.d
+ e
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270212T193000
+DTEND;TZID=Europe/Berlin:20270212T213000
+SUMMARY:Veronika\, der Kaktus lässt dich grüßen
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3872,6 +4072,31 @@ DESCRIPTION:Beatles-Tribute der London West End Beatles.\nEnde: laut Quelle
 URL:https://www.weissenfels.de/Kurzmen%C3%BC/YESTERDAY-A-TRIBUTE-TO-THE-BEA
  TLES-performed-by-the-London-West-End-Beatles.php?object=tx,3678.4.1&ModID
  =11&FID=3720.260299.1&NavID=3678.7&La=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270213-lullaby-oper-fuer-die-allerkleinsten-operncafe@myeven
+ thub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T100000
+DTEND;TZID=Europe/Berlin:20270213T120000
+SUMMARY:Lullaby – Oper für die Allerkleinsten (Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270213-die-kinder-des-monsieur-mathieu@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T180000
+DTEND;TZID=Europe/Berlin:20270213T200000
+SUMMARY:Die Kinder des Monsieur Mathieu
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3915,6 +4140,32 @@ URL:https://harztheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20270214-lullaby-oper-fuer-die-allerkleinsten-operncafe@myeven
+ thub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T100000
+DTEND;TZID=Europe/Berlin:20270214T120000
+SUMMARY:Lullaby – Oper für die Allerkleinsten (Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-haendel-halle-20270214-5-sinfoniekonzert-berlioz-la-damnation-de-fa
+ ust@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T110000
+DTEND;TZID=Europe/Berlin:20270214T130000
+SUMMARY:5. Sinfoniekonzert (Berlioz: La damnation de Faust)
+LOCATION:Händel HALLE\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20270214-valentinstagspecial@myeventhub.de
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Berlin:20270214T160000
@@ -3942,6 +4193,18 @@ URL:https://www.saalebulls.com/spielplan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20270214-infinity-ballett@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T180000
+DTEND;TZID=Europe/Berlin:20270214T200000
+SUMMARY:Infinity (Ballett)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hz-harztheater-quedlinburg-20270214-achtsam-morden@myeventhub.de
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Berlin:20270214T150000
@@ -3953,6 +4216,43 @@ DESCRIPTION:Großes Haus Quedlinburg.\nEnde: laut Quelle nicht angegeben\nQ
  uelle (bitte vor dem Besuch prüfen): https://harztheater.de/produktion/ac
  htsam-morden
 URL:https://harztheater.de/produktion/achtsam-morden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270215-die-kinder-des-monsieur-mathieu@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270215T110000
+DTEND;TZID=Europe/Berlin:20270215T130000
+SUMMARY:Die Kinder des Monsieur Mathieu
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-haendel-halle-20270215-5-sinfoniekonzert-berlioz-la-damnation-de-fa
+ ust@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270215T193000
+DTEND;TZID=Europe/Berlin:20270215T213000
+SUMMARY:5. Sinfoniekonzert (Berlioz: La damnation de Faust)
+LOCATION:Händel HALLE\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270216-die-kinder-des-monsieur-mathieu@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270216T110000
+DTEND;TZID=Europe/Berlin:20270216T130000
+SUMMARY:Die Kinder des Monsieur Mathieu
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4000,6 +4300,18 @@ LOCATION:Kabarett „Die Kiebitzensteiner“\, Schleifweg 8a\, 06114 Halle
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.kiebitzensteiner.de/spielplan/
 URL:https://www.kiebitzensteiner.de/spielplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270219-die-zauberfloete-wiederaufnahme@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270219T193000
+DTEND;TZID=Europe/Berlin:20270219T213000
+SUMMARY:Die Zauberflöte (Wiederaufnahme)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4417,6 +4729,18 @@ URL:https://www.weissenfels.de/Kurzmen%C3%BC/The-Music-of-Ludovico-Einaudi-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20270305-romeo-und-julia@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T193000
+DTEND;TZID=Europe/Berlin:20270305T213000
+SUMMARY:Romeo und Julia
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-kiebitzensteiner-20270306-im-freibad-grenzenloser-spass@myeventhub.
  de
 DTSTAMP:20261206T000000Z
@@ -4428,6 +4752,18 @@ LOCATION:Kabarett „Die Kiebitzensteiner“\, Schleifweg 8a\, 06114 Halle
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.kiebitzensteiner.de/spielplan/
 URL:https://www.kiebitzensteiner.de/spielplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270306-im-weissen-roessl@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T193000
+DTEND;TZID=Europe/Berlin:20270306T213000
+SUMMARY:Im weißen Rössl
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4483,6 +4819,42 @@ DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.steintor-variete.de/veranstaltungsort/steintor-vari
  ete-2/
 URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270307-la-traviata@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T180000
+DTEND;TZID=Europe/Berlin:20270307T200000
+SUMMARY:La traviata
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270308-eierlikoer-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270308T140000
+DTEND;TZID=Europe/Berlin:20270308T160000
+SUMMARY:Eierlikör!? (Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270308-eierlikoer-operncafe-1800@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270308T180000
+DTEND;TZID=Europe/Berlin:20270308T200000
+SUMMARY:Eierlikör!? (Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4584,6 +4956,18 @@ URL:https://www.kiebitzensteiner.de/spielplan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hal-oper-20270312-im-weissen-roessl@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T193000
+DTEND;TZID=Europe/Berlin:20270312T213000
+SUMMARY:Im weißen Rössl
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hal-steintor-variete-20270312-das-phantom-der-oper@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270312T193000
@@ -4607,6 +4991,18 @@ DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.steintor-variete.de/veranstaltungsort/steintor-vari
  ete-2/
 URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270313-medea-das-ballett@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T193000
+DTEND;TZID=Europe/Berlin:20270313T213000
+SUMMARY:Medea (Das Ballett)
+LOCATION:Oper Halle\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5055,6 +5451,19 @@ DTSTART;TZID=Europe/Berlin:20270331T180000
 DTEND;TZID=Europe/Berlin:20270331T200000
 SUMMARY:Upside Down (KostProbe)
 LOCATION:Oper
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20270402-lullaby-oper-fuer-die-allerkleinsten-operncafe@myeven
+ thub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270402T100000
+DTEND;TZID=Europe/Berlin:20270402T120000
+SUMMARY:Lullaby – Oper für die Allerkleinsten (Operncafé)
+LOCATION:Operncafé
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.buehnen-halle.de/de/program
 URL:https://www.buehnen-halle.de/de/program

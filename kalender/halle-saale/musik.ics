@@ -28,19 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hal-objekt5-20261209-acoustica@myeventhub.de
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Acoustica (ausverkauft)
-LOCATION:Objekt 5\, Seebener Straße 5\, 06114 Halle (Saale)
-DESCRIPTION:Konzert oder Tanzabend im Kulturverein Objekt 5.\nAusverkauft\n
- Quelle (bitte vor dem Besuch prüfen): https://www.objekt5.com/events-tick
- ets
-URL:https://www.objekt5.com/events-tickets
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hal-marktkirche-20261208-orgelmusik-am-dienstagnachmittag@myeventhub.de
 DTSTAMP:20261106T000000Z
 DTSTART;TZID=Europe/Berlin:20261208T160000
@@ -73,16 +60,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hal-oper-20261209-1900-toene-texte-ein-musikalisch-literarischer-abend-
  mi@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Berlin:20261209T190000
 DTEND;TZID=Europe/Berlin:20261209T210000
-SUMMARY:Töne & Texte: Ein musikalisch-literarischer Abend mit KS Anke Bern
- dt und Toni Burghard Friedrich
+SUMMARY:ABGESAGT: Töne & Texte: Ein musikalisch-literarischer Abend mit KS
+  Anke Berndt und Toni Burghard Friedrich
 LOCATION:Operncafé
 DESCRIPTION:Musikalisch-literarischer Abend der Oper Halle (Operncafé).\nE
  nde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): h
  ttps://www.buehnen-halle.de/de/program
 URL:https://www.buehnen-halle.de/de/program
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Töne & Texte: Ein musikalisch-literarischer Abend mi
+ t KS Anke Berndt und Toni Burghard Friedrich am 9.12.2026 (laut Veranstalt
+ er)
+TRIGGER;VALUE=DATE-TIME:20261209T160000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,6 +89,30 @@ LOCATION:Objekt 5\, Seebener Straße 5\, 06114 Halle (Saale)
 DESCRIPTION:Ausverkauft\nQuelle (bitte vor dem Besuch prüfen): https://www
  .objekt5.com/events-tickets
 URL:https://www.objekt5.com/events-tickets
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261210-christmas-in-l-a-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261210T200000
+DTEND;TZID=Europe/Berlin:20261210T220000
+SUMMARY:Christmas in L.A. (Konzert\, Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261211-volkseigenton-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T210000
+DTEND;TZID=Europe/Berlin:20261211T230000
+SUMMARY:VolkseigenTon (Konzert\, Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -160,6 +178,18 @@ DESCRIPTION:Kurze Orgelmusik am Dienstagnachmittag in der Marktkirche.\nEnd
 URL:https://www.marktkirche-halle.de/index.php?modul=kkal&modus=termine&lan
  guage=de&menu_id=122111&start=20&key=&zz=&rubrik_id=&einzelrubrik=0&langua
  ge=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261215-christmas-in-l-a-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T200000
+DTEND;TZID=Europe/Berlin:20261215T220000
+SUMMARY:Christmas in L.A. (Konzert\, Operncafé)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -233,6 +263,18 @@ DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:2. Kaffeekonzert (Staatskapelle)
+LOCATION:Operncafé
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-oper-20261220-christmas-in-l-a-konzert-operncafe@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T200000
+DTEND;TZID=Europe/Berlin:20261220T220000
+SUMMARY:Christmas in L.A. (Konzert\, Operncafé)
 LOCATION:Operncafé
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.buehnen-halle.de/de/program
@@ -686,6 +728,32 @@ DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.steintor-variete.de/veranstaltungsort/steintor-vari
  ete-2/
 URL:https://www.steintor-variete.de/veranstaltungsort/steintor-variete-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-haendel-halle-20270214-5-sinfoniekonzert-berlioz-la-damnation-de-fa
+ ust@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T110000
+DTEND;TZID=Europe/Berlin:20270214T130000
+SUMMARY:5. Sinfoniekonzert (Berlioz: La damnation de Faust)
+LOCATION:Händel HALLE\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hal-haendel-halle-20270215-5-sinfoniekonzert-berlioz-la-damnation-de-fa
+ ust@myeventhub.de
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Berlin:20270215T193000
+DTEND;TZID=Europe/Berlin:20270215T213000
+SUMMARY:5. Sinfoniekonzert (Berlioz: La damnation de Faust)
+LOCATION:Händel HALLE\, Halle (Saale)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.buehnen-halle.de/de/program
+URL:https://www.buehnen-halle.de/de/program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
