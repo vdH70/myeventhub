@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:sn-schleifmuehle-20261102-alle-wetter-naturstudien-im-jahreslauf-ende@m
  yeventhub.de
@@ -39,21 +22,6 @@ LOCATION:Technisches Denkmal Schleifmühle Schwerin\, Schleifmühlenweg 1\,
 DESCRIPTION:Sonderausstellung in der Schleifmühle Schwerin.\nLaufzeit: 2.1
  1.2026 bis 23.5.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.s
  chleifmuehle-schwerin.de/veranstaltungen/uebersicht
-URL:https://www.schleifmuehle-schwerin.de/veranstaltungen/uebersicht
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sn-schleifmuehle-20261208-1700-232-historischer-abend-in-der-schleifmue
- hle@myeventhub.de
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Berlin:20261208T170000
-DTEND;TZID=Europe/Berlin:20261208T190000
-SUMMARY:232. Historischer Abend in der Schleifmühle
-LOCATION:Technisches Denkmal Schleifmühle Schwerin\, Schleifmühlenweg 1\,
-  19061 Schwerin
-DESCRIPTION:Historischer Abend im Technischen Denkmal Schleifmühle.\nEnde:
-  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
- ://www.schleifmuehle-schwerin.de/veranstaltungen/uebersicht
 URL:https://www.schleifmuehle-schwerin.de/veranstaltungen/uebersicht
 TRANSP:TRANSPARENT
 END:VEVENT
