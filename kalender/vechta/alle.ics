@@ -30,7 +30,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:vec-gulfhaus-20261211-3-floeten-fuer-ein-hallelujah-die-verrueckte-weih
  n@myeventhub.de
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:3 Flöten für ein Hallelujah – Die verrückte Weihnachtsshow
@@ -42,16 +42,49 @@ URL:https://jugendkulturverein-om.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:vec-museum-im-zeughaus-20261211-von-saxen-perlen-und-pferden-das-fruehm
+ ittelalterl-beginn@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Beginn: Von Saxen\, Perlen und Pferden. Das frühmittelalterliche G
+ räberfeld von Visbek-Uhlenkamp II – Historischer Kontext
+LOCATION:Museum im Zeughaus\, Zitadelle 15\, 49377 Vechta
+DESCRIPTION:Laufzeit: 11.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.museum-vechta.de/veranstaltungen
+URL:https://www.museum-vechta.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vec-museum-im-zeughaus-20261211-von-saxen-perlen-und-pferden-das-fruehm
+ ittelalterl-ende@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Letzter Tag: Von Saxen\, Perlen und Pferden. Das frühmittelalterli
+ che Gräberfeld von Visbek-Uhlenkamp II – Historischer Kontext
+LOCATION:Museum im Zeughaus\, Zitadelle 15\, 49377 Vechta
+DESCRIPTION:Laufzeit: 11.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.museum-vechta.de/veranstaltungen
+URL:https://www.museum-vechta.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:vec-gulfhaus-20261212-duplex-theorie-live@myeventhub.de
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Duplex Theorie live
+SUMMARY:ABGESAGT: Duplex Theorie live
 LOCATION:Gulfhaus Vechta – Jugend- und Kulturzentrum\, Zitadelle 13\, 493
  77 Vechta
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://jugendkulturvere
  in-om.de/veranstaltungen/
 URL:https://jugendkulturverein-om.de/veranstaltungen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Duplex Theorie live am 12.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261212T070000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -70,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vec-gulfhaus-20261218-horntime@myeventhub.de
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Horntime
@@ -79,6 +112,19 @@ LOCATION:Gulfhaus Vechta – Jugend- und Kulturzentrum\, Zitadelle 13\, 493
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://jugendkulturvere
  in-om.de/veranstaltungen/
 URL:https://jugendkulturverein-om.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vec-rasta-dome-20261223-rasta-vechta-spartak-office-shoes-basketball-ch
+ amp@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261223T200000
+DTEND;TZID=Europe/Berlin:20261223T220000
+SUMMARY:RASTA Vechta – Spartak Office Shoes (Basketball Champions League)
+LOCATION:RASTA Dome\, Vechta
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.rasta-vechta.de/bbl/spielplan
+URL:https://www.rasta-vechta.de/bbl/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

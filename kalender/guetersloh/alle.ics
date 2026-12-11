@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:gt-theater-guetersloh-20261210-2000-the-airlettes@myeventhub.de
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T200000
 DTEND;TZID=Europe/Berlin:20261210T220000
 SUMMARY:The Airlettes
@@ -43,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gt-theater-guetersloh-20261212-1930-islaendische-weihnachten-mit-svavar
  -knutur@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261212T213000
 SUMMARY:Isländische Weihnachten mit Svavar Knútur
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gt-theater-guetersloh-20261213-1130-dies-ist-ein-lied-fuer-dich-allein@
  myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T113000
 DTEND;TZID=Europe/Berlin:20261213T133000
 SUMMARY:„Dies ist ein Lied für dich allein …“
@@ -100,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gt-stadthalle-guetersloh-20261213-music-is-coming-lords-of-the-sound@my
  eventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261213T180000
 SUMMARY:Music is coming – Lords of the Sound
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt-theater-guetersloh-20261213-1600-der-weihnachtsroboter@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261213T180000
 SUMMARY:Der Weihnachtsroboter
@@ -126,20 +126,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gt-stadthalle-guetersloh-20261213-adele-sympho-show-lords-of-the-sound@
  myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T200000
 DTEND;TZID=Europe/Berlin:20261213T220000
-SUMMARY:Adele Sympho Show – Lords of the Sound
+SUMMARY:ABGESAGT: Adele Sympho Show – Lords of the Sound
 LOCATION:Stadthalle Gütersloh\, Friedrichstraße 10\, 33330 Gütersloh
 DESCRIPTION:Großer Saal.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte
   vor dem Besuch prüfen): https://www.stadthalle-gt.de/erleben/programm/
 URL:https://www.stadthalle-gt.de/erleben/programm/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Adele Sympho Show – Lords of the Sound am 13.12.202
+ 6 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261212T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt-stadthalle-guetersloh-20261217-jan-philipp-zymny-illegale-strassenth
  erapie@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T220000
 SUMMARY:Jan Philipp Zymny – „Illegale Straßentherapie“
@@ -152,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gt-stadthalle-guetersloh-20261218-lydie-roemisch-harfinesse-air@myevent
  hub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Lydie Römisch – Harfinesse-Air
@@ -164,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt-theater-guetersloh-20261219-2000-jin-jim@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Jin Jim
@@ -189,7 +195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt-theater-guetersloh-20261220-1600-der-vogelhaendler@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Der Vogelhändler

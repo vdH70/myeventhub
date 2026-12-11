@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:n-hauptmarkt-christkindlesmarkt-20261127-nuernberger-christkindlesmarkt
  -2026-beginn@myeventhub.de
@@ -40,6 +57,43 @@ DESCRIPTION:Weihnachtsmarkt mit Holzbuden auf Hauptmarkt und Rathausplatz.\
   22 Uhr)\; 24.12. 10–14 Uhr\nQuelle (bitte vor dem Besuch prüfen): http
  s://www.christkindlesmarkt.de/
 URL:https://www.christkindlesmarkt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:n-z-bau-20261216-wochenmarkt-am-z-bau@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T160000
+DTEND;TZID=Europe/Berlin:20261216T180000
+SUMMARY:Wochenmarkt am Z-Bau
+LOCATION:Parkplatz
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://z-bau.com/
+URL:https://z-bau.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:n-z-bau-20261216-bazar-goes-winterbiergarten@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T170000
+DTEND;TZID=Europe/Berlin:20261216T190000
+SUMMARY:bazar goes Winterbiergarten
+LOCATION:Roter Salon\, Galerie
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://z-bau.com/
+URL:https://z-bau.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:n-z-bau-20261216-winterbiergarten-w-feierabendmarkt-gelato-fm@myeventhu
+ b.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T170000
+DTEND;TZID=Europe/Berlin:20261216T190000
+SUMMARY:Winterbiergarten w/ Feierabendmarkt + Gelato FM
+LOCATION:Biergarten
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://z-bau.com/
+URL:https://z-bau.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

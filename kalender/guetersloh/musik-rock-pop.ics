@@ -30,14 +30,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:gt-stadthalle-guetersloh-20261213-adele-sympho-show-lords-of-the-sound@
  myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T200000
 DTEND;TZID=Europe/Berlin:20261213T220000
-SUMMARY:Adele Sympho Show – Lords of the Sound
+SUMMARY:ABGESAGT: Adele Sympho Show – Lords of the Sound
 LOCATION:Stadthalle Gütersloh\, Friedrichstraße 10\, 33330 Gütersloh
 DESCRIPTION:Großer Saal.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte
   vor dem Besuch prüfen): https://www.stadthalle-gt.de/erleben/programm/
 URL:https://www.stadthalle-gt.de/erleben/programm/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Adele Sympho Show – Lords of the Sound am 13.12.202
+ 6 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261212T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

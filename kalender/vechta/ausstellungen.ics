@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ausstellungen in Vechta · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:vec-museum-im-zeughaus-20261211-von-saxen-perlen-und-pferden-das-fruehm
+ ittelalterl-beginn@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Beginn: Von Saxen\, Perlen und Pferden. Das frühmittelalterliche G
+ räberfeld von Visbek-Uhlenkamp II – Historischer Kontext
+LOCATION:Museum im Zeughaus\, Zitadelle 15\, 49377 Vechta
+DESCRIPTION:Laufzeit: 11.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.museum-vechta.de/veranstaltungen
+URL:https://www.museum-vechta.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vec-museum-im-zeughaus-20261211-von-saxen-perlen-und-pferden-das-fruehm
+ ittelalterl-ende@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Letzter Tag: Von Saxen\, Perlen und Pferden. Das frühmittelalterli
+ che Gräberfeld von Visbek-Uhlenkamp II – Historischer Kontext
+LOCATION:Museum im Zeughaus\, Zitadelle 15\, 49377 Vechta
+DESCRIPTION:Laufzeit: 11.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.museum-vechta.de/veranstaltungen
+URL:https://www.museum-vechta.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

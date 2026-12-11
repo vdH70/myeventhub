@@ -321,7 +321,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261211-godewind@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Godewind
@@ -347,7 +347,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vec-gulfhaus-20261211-3-floeten-fuer-ein-hallelujah-die-verrueckte-weih
  n@myeventhub.de
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:3 Flöten für ein Hallelujah – Die verrückte Weihnachtsshow
@@ -359,9 +359,37 @@ URL:https://jugendkulturverein-om.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:vec-museum-im-zeughaus-20261211-von-saxen-perlen-und-pferden-das-fruehm
+ ittelalterl-beginn@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Beginn: Von Saxen\, Perlen und Pferden. Das frühmittelalterliche G
+ räberfeld von Visbek-Uhlenkamp II – Historischer Kontext
+LOCATION:Museum im Zeughaus\, Zitadelle 15\, 49377 Vechta
+DESCRIPTION:Laufzeit: 11.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.museum-vechta.de/veranstaltungen
+URL:https://www.museum-vechta.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vec-museum-im-zeughaus-20261211-von-saxen-perlen-und-pferden-das-fruehm
+ ittelalterl-ende@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Letzter Tag: Von Saxen\, Perlen und Pferden. Das frühmittelalterli
+ che Gräberfeld von Visbek-Uhlenkamp II – Historischer Kontext
+LOCATION:Museum im Zeughaus\, Zitadelle 15\, 49377 Vechta
+DESCRIPTION:Laufzeit: 11.12.2026 bis 28.2.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.museum-vechta.de/veranstaltungen
+URL:https://www.museum-vechta.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:meppen-theater-20261212-1700-weihnachtskonzert-der-musikschule@myeventh
  ub.de
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261212T170000
 DTEND;TZID=Europe/Berlin:20261212T190000
 SUMMARY:Weihnachtskonzert der Musikschule
@@ -487,7 +515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261212-the-livelines@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:The Livelines
@@ -512,15 +540,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vec-gulfhaus-20261212-duplex-theorie-live@myeventhub.de
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Duplex Theorie live
+SUMMARY:ABGESAGT: Duplex Theorie live
 LOCATION:Gulfhaus Vechta – Jugend- und Kulturzentrum\, Zitadelle 13\, 493
  77 Vechta
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://jugendkulturvere
  in-om.de/veranstaltungen/
 URL:https://jugendkulturverein-om.de/veranstaltungen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Duplex Theorie live am 12.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261212T070000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -542,7 +575,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:meppen-theater-20261213-1600-weihnachtskonzert-der-musikschule@myeventh
  ub.de
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261213T180000
 SUMMARY:Weihnachtskonzert der Musikschule
@@ -630,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-lagerhalle-20261213-herr-jan-seine-superbaend@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T150000
 DTEND;TZID=Europe/Berlin:20261213T170000
 SUMMARY:Herr Jan & seine Superbänd
@@ -673,7 +706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261213-gregor-gysi@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gregor Gysi (ausverkauft)
@@ -817,7 +850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:meppen-theater-20261216-2000-eure-muetter@myeventhub.de
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261216T200000
 DTEND;TZID=Europe/Berlin:20261216T220000
 SUMMARY:Eure Mütter
@@ -951,7 +984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261217-11-freunde-live@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:11 Freunde Live
@@ -991,7 +1024,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261218-hi-spencer-immernie-releaseshow@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Hi! Spencer – „Immernie“ Releaseshow
@@ -1017,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vec-gulfhaus-20261218-horntime@myeventhub.de
-DTSTAMP:20261106T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Horntime
@@ -1139,7 +1172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261219-hi-spencer@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Hi! Spencer (ausverkauft)
@@ -1192,7 +1225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:os-lagerhalle-20261220-kinderkonzert-mit-jerome-morris@myeventhub.de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T170000
 SUMMARY:Kinderkonzert mit Jerome Morris
@@ -1272,7 +1305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261220-die-singende-botschaft-weihnachtskonzert@myeventh
  ub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Die singende Botschaft – Weihnachtskonzert
@@ -1365,7 +1398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20261223-frank-und-seine-freunde-weihnachtskonzert@myevent
  hub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Frank und seine Freunde – Weihnachtskonzert
@@ -1377,7 +1410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vis-emmaus-kirche-20261224-krippenspiel@myeventhub.de
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Berlin:20261224T160000
 DTEND;TZID=Europe/Berlin:20261224T180000
 SUMMARY:Gottesdienst mit Krippenspiel
