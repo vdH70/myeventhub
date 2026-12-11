@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ba-villa-dessauer-20261002-lichtakkord-andreas-herzau-fotografiert-die-
  bamber-ende@myeventhub.de
@@ -42,22 +25,6 @@ DESCRIPTION:Fotoausstellung über das Orchester.\nLaufzeit: 2.10.2026 bis 2
  /news/lichtakkord-andreas-herzau-fotografiert-die-bamberger-symphoniker/
 URL:https://museum.bamberg.de/news/lichtakkord-andreas-herzau-fotografiert-
  die-bamberger-symphoniker/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ba-villa-dessauer-20261210-von-der-idee-zur-ausstellung-oeffentliche-fu
- ehrung@myeventhub.de
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Berlin:20261210T160000
-DTEND;TZID=Europe/Berlin:20261210T180000
-SUMMARY:Von der Idee zur Ausstellung – Öffentliche Führung mit Kuratori
- n Dr. Eleonora Cagol („Lichtakkord“)
-LOCATION:Villa Dessauer (Stadtgalerie Bamberg)\, Hainstraße 4a\, 96047 Bam
- berg
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://museum.bamberg.de/allgemeine-informationen/aktuelle-ter
- mine/
-URL:https://museum.bamberg.de/allgemeine-informationen/aktuelle-termine/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

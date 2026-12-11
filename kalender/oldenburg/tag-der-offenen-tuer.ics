@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ol-computermuseum-20261006-oeffnungszeit-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -41,20 +24,6 @@ DESCRIPTION:Reguläre Öffnung des Mitmach-Museums mit funktionsfähigen He
  –17 Uhr (geschlossen 24.12.–01.01.\, außer 29.12.)\nPreis: 2 €\nQue
  lle (bitte vor dem Besuch prüfen): https://www.computermuseum-oldenburg.d
  e/OCM_Folder_Q4_2026.pdf
-URL:https://www.computermuseum-oldenburg.de/OCM_Folder_Q4_2026.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ol-computermuseum-20261210-linux-werkstatt@myeventhub.de
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Berlin:20261210T180000
-DTEND;TZID=Europe/Berlin:20261210T200000
-SUMMARY:Linux Werkstatt Oldenburg
-LOCATION:Oldenburger Computer-Museum\, Bahnhofsplatz 10\, 26122 Oldenburg
-DESCRIPTION:Offenes Treffen der Linux Werkstatt Oldenburg mit Hilfe rund um
-  Linux (18–21 Uhr).\nEnde: laut Quelle nicht angegeben\nPreis: Eintritt 
- frei\, um Spenden wird gebeten\nQuelle (bitte vor dem Besuch prüfen): htt
- ps://www.computermuseum-oldenburg.de/OCM_Folder_Q4_2026.pdf
 URL:https://www.computermuseum-oldenburg.de/OCM_Folder_Q4_2026.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
