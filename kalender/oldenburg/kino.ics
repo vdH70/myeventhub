@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kino in Oldenburg · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-auf-der-suche-nach-der-weihnachtswerkstatt@myeve
+ nthub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T124500
+DTEND;TZID=Europe/Berlin:20261212T144500
+SUMMARY:Auf der Suche nach der Weihnachtswerkstatt
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-ein-junge-namens-weihnacht@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T130000
+DTEND;TZID=Europe/Berlin:20261212T150000
+SUMMARY:Ein Junge namens Weihnacht
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-morgen-findus-wird-s-was-geben@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T130000
+DTEND;TZID=Europe/Berlin:20261212T150000
+SUMMARY:Morgen\, Findus\, wird`s was geben
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-asterix-und-das-koenigreich-nubien@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T144500
+DTEND;TZID=Europe/Berlin:20261212T164500
+SUMMARY:Asterix und das Königreich Nubien
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-der-kater-mit-hut@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T151500
+DTEND;TZID=Europe/Berlin:20261212T171500
+SUMMARY:Der Kater mit Hut
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-die-heilung-eine-geschichte-vom-weitermachen@mye
+ venthub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T170000
+DTEND;TZID=Europe/Berlin:20261212T190000
+SUMMARY:Die Heilung - Eine Geschichte vom Weitermachen
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-der-festlaender@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T183000
+DTEND;TZID=Europe/Berlin:20261212T203000
+SUMMARY:Der Festländer
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261212-i-play-rocky@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T203000
+DTEND;TZID=Europe/Berlin:20261212T223000
+SUMMARY:I Play Rocky
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261213-carmen@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T110000
+DTEND;TZID=Europe/Berlin:20261213T130000
+SUMMARY:Carmen
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261213-behemoth-stuecke-eines-lebens@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T111500
+DTEND;TZID=Europe/Berlin:20261213T131500
+SUMMARY:Behemoth! Stücke eines Lebens
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261213-from-inside-out-die-architektur-von-peter-zumtho
+ r@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T113000
+DTEND;TZID=Europe/Berlin:20261213T133000
+SUMMARY:From Inside Out - Die Architektur von Peter Zumthor
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:3D\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Be
+ such prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261213-der-perfekte-urlaub@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T134000
+DTEND;TZID=Europe/Berlin:20261213T154000
+SUMMARY:Der perfekte Urlaub
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261213-la-bola-negra@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T193000
+DTEND;TZID=Europe/Berlin:20261213T213000
+SUMMARY:La Bola negra
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:OmU\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261214-inglourious-basterds@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261214T193000
+DTEND;TZID=Europe/Berlin:20261214T213000
+SUMMARY:Inglourious Basterds
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261215-heimsuchung-eine-jahrhundertgeschichte@myeventhu
+ b.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T160000
+DTEND;TZID=Europe/Berlin:20261215T180000
+SUMMARY:Heimsuchung - Eine Jahrhundertgeschichte
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261215-hannah-arendt@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T193000
+DTEND;TZID=Europe/Berlin:20261215T213000
+SUMMARY:Hannah Arendt
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261215-nur-getraeumt@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T200000
+DTEND;TZID=Europe/Berlin:20261215T220000
+SUMMARY:Nur geträumt
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261216-best-exotic-marigold-hotel@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T143000
+DTEND;TZID=Europe/Berlin:20261216T163000
+SUMMARY:Best Exotic Marigold Hotel
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261216-julie-julia@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T180000
+DTEND;TZID=Europe/Berlin:20261216T200000
+SUMMARY:Julie & Julia
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261216-dune-part-three@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T200000
+DTEND;TZID=Europe/Berlin:20261216T220000
+SUMMARY:Dune: Part Three
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:OmU\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261217-the-miracle-club@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T174500
+DTEND;TZID=Europe/Berlin:20261217T194500
+SUMMARY:The Miracle Club
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261219-weihnachten-im-zaubereulenwald@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T113000
+DTEND;TZID=Europe/Berlin:20261219T133000
+SUMMARY:Weihnachten im Zaubereulenwald
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261220-drei-haselnuesse-fuer-aschenbroedel@myeventhub.d
+ e
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T110000
+DTEND;TZID=Europe/Berlin:20261220T130000
+SUMMARY:Drei Haselnüsse für Aschenbrödel
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261221-bunt-benefizvorstellung@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261221T180000
+DTEND;TZID=Europe/Berlin:20261221T200000
+SUMMARY:BUNT (Benefizvorstellung)
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261222-sneak-preview@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261222T200000
+DTEND;TZID=Europe/Berlin:20261222T220000
+SUMMARY:Sneak Preview
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-casablanca-20261224-morgen-findus-wird-s-was-geben@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261224T110000
+DTEND;TZID=Europe/Berlin:20261224T130000
+SUMMARY:Morgen\, Findus\, wird`s was geben
+LOCATION:Casablanca-Kino\, Johannisstraße 17\, 26121 Oldenburg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.casablanca-kino.de/
+URL:https://www.casablanca-kino.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kino in Bielefeld · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-lieblingsmenschen@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T123000
+DTEND;TZID=Europe/Berlin:20261212T143000
+SUMMARY:Lieblingsmenschen
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-behemoth-stuecke-eines-lebens@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T130000
+DTEND;TZID=Europe/Berlin:20261212T150000
+SUMMARY:Behemoth! Stücke eines Lebens
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-der-festlaender@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T140000
+DTEND;TZID=Europe/Berlin:20261212T160000
+SUMMARY:Der Festländer
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-der-regenbogenfisch@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T153000
+DTEND;TZID=Europe/Berlin:20261212T173000
+SUMMARY:Der Regenbogenfisch
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-emil-und-die-detektive@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T160000
+DTEND;TZID=Europe/Berlin:20261212T180000
+SUMMARY:Emil und die Detektive
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-heimsuchung-eine-jahrhundertgeschichte@myeventhub
+ .de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T163000
+DTEND;TZID=Europe/Berlin:20261212T183000
+SUMMARY:Heimsuchung - Eine Jahrhundertgeschichte
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-ein-bus-voller-leben@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T173000
+DTEND;TZID=Europe/Berlin:20261212T193000
+SUMMARY:Ein Bus voller Leben
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-from-inside-out-die-architektur-von-peter-zumthor
+ @myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T181500
+DTEND;TZID=Europe/Berlin:20261212T201500
+SUMMARY:FROM INSIDE OUT - Die Architektur von Peter Zumthor
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261212-i-play-rocky@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T210000
+DTEND;TZID=Europe/Berlin:20261212T230000
+SUMMARY:I Play Rocky
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:OmU\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261213-barbara-buser-pionierin-der-nachhaltigkeit@myeven
+ thub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T133000
+DTEND;TZID=Europe/Berlin:20261213T153000
+SUMMARY:Barbara Buser - Pionierin der Nachhaltigkeit
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261213-hallo-kino-filmabenteuer-fuer-die-kleinsten@myeve
+ nthub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T150000
+DTEND;TZID=Europe/Berlin:20261213T170000
+SUMMARY:Hallo Kino! Filmabenteuer für die Kleinsten
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261213-la-bola-negra@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T184500
+DTEND;TZID=Europe/Berlin:20261213T204500
+SUMMARY:La Bola negra
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261214-la-bola-negra@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261214T181500
+DTEND;TZID=Europe/Berlin:20261214T201500
+SUMMARY:La Bola negra
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:OmU\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261214-la-femme-la-plus-riche-du-monde-die-reichste-frau
+ @myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261214T190000
+DTEND;TZID=Europe/Berlin:20261214T210000
+SUMMARY:La femme la plus riche du monde - Die reichste Frau der Welt
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:OmU\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261216-helene-weigel-revolutionaerin-im-rampenlicht@myev
+ enthub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T134500
+DTEND;TZID=Europe/Berlin:20261216T154500
+SUMMARY:Helene Weigel - Revolutionärin im Rampenlicht
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261218-die-fabelmans-2022@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T183000
+DTEND;TZID=Europe/Berlin:20261218T203000
+SUMMARY:Die Fabelmans (2022)
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261224-die-muppets-weihnachtsgeschichte@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261224T144500
+DTEND;TZID=Europe/Berlin:20261224T164500
+SUMMARY:Die Muppets Weihnachtsgeschichte
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-lichtwerk-20261224-comedie-francaise@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261224T150000
+DTEND;TZID=Europe/Berlin:20261224T170000
+SUMMARY:Comédie Française
+LOCATION:Lichtwerk\, Ravensberger Park 7\, 33607 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.arthousekinos-bielefeld.de/programm/
+URL:https://www.arthousekinos-bielefeld.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
