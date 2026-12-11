@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:k-museum-schnuetgen-20250403-licht-in-dunklen-zeiten-ende@myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -187,19 +170,6 @@ LOCATION:Käthe Kollwitz Museum Köln\, Neumarkt 18-24\, 50667 Köln
 DESCRIPTION:Laufzeit: 27.11.2026 bis 20.2.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.kollwitz.de/default.aspx?s=3129
 URL:https://www.kollwitz.de/default.aspx?s=3129
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:k-koelnischer-kunstverein-20261209-eroeffnung-jahresgaben-2026@myeventh
- ub.de
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Berlin:20261209T170000
-DTEND;TZID=Europe/Berlin:20261209T190000
-SUMMARY:Eröffnung Jahresgaben 2026
-LOCATION:Kölnischer Kunstverein\, Hahnenstraße 6\, 50667 Köln
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://koelnischerkunstverein.de/
-URL:https://koelnischerkunstverein.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
