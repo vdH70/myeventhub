@@ -1,0 +1,335 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kino in Karlsruhe · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ka-kinemathek-20261211-dr-brumm-feiert-weihnachten@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T160000
+DTEND;TZID=Europe/Berlin:20261211T180000
+SUMMARY:Dr. Brumm feiert Weihnachten
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261211-la-graciosa-kanarische-traeume@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+DTEND;TZID=Europe/Berlin:20261211T210000
+SUMMARY:La Graciosa - Kanarische Träume
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261211-karaoke@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261211T210000
+DTEND;TZID=Europe/Berlin:20261211T230000
+SUMMARY:Karaoke
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261212-music-is-a-frame@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T150000
+DTEND;TZID=Europe/Berlin:20261212T170000
+SUMMARY:Music is a Frame
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261212-einar-schleef-ich-habe-kein-deutschland-gefunden
+ @myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T164500
+DTEND;TZID=Europe/Berlin:20261212T184500
+SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261212-im-umkreis-des-paradieses@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T170000
+DTEND;TZID=Europe/Berlin:20261212T190000
+SUMMARY:Im Umkreis des Paradieses
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261212-jeder-acker-jede-fabrik@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261212T190000
+DTEND;TZID=Europe/Berlin:20261212T210000
+SUMMARY:Jeder Acker\, jede Fabrik
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261213-tatatam-weihnachtliches-stummfilm-special@myeven
+ thub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T150000
+DTEND;TZID=Europe/Berlin:20261213T170000
+SUMMARY:Tatatam! Weihnachtliches Stummfilm-Special
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261213-the-gringa-the-musician@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T170000
+DTEND;TZID=Europe/Berlin:20261213T190000
+SUMMARY:The Gringa & the Musician
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261213-zusammen-ist-man-weniger-getrennt@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T173000
+DTEND;TZID=Europe/Berlin:20261213T193000
+SUMMARY:zusammen ist man weniger getrennt.
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261214-speakeasy-cinema@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261214T193000
+DTEND;TZID=Europe/Berlin:20261214T213000
+SUMMARY:Speakeasy Cinema
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261215-eternal-sunshine-of-the-spotless-mind@myeventhub
+ .de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T183000
+DTEND;TZID=Europe/Berlin:20261215T203000
+SUMMARY:Eternal Sunshine of the Spotless Mind
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261215-triangel-everything-everywhere-all-at-once@myeve
+ nthub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T190000
+DTEND;TZID=Europe/Berlin:20261215T210000
+SUMMARY:Triangel / Everything Everywhere All At Once
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261217-ein-einfacher-unfall@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T150000
+DTEND;TZID=Europe/Berlin:20261217T170000
+SUMMARY:Ein einfacher Unfall
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261217-minotaurus@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T183000
+DTEND;TZID=Europe/Berlin:20261217T203000
+SUMMARY:Minotaurus
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261217-triangel-our-quantum-future@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T190000
+DTEND;TZID=Europe/Berlin:20261217T210000
+SUMMARY:Triangel / Our Quantum Future
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261217-grimmige-gesellschaft@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T210000
+DTEND;TZID=Europe/Berlin:20261217T230000
+SUMMARY:Grimmige Gesellschaft
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261218-der-lehrer-der-uns-das-meer-versprach@myeventhub
+ .de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T190000
+DTEND;TZID=Europe/Berlin:20261218T210000
+SUMMARY:Der Lehrer\, der uns das Meer versprach
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261219-lebewohl-meine-konkubine@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T133000
+DTEND;TZID=Europe/Berlin:20261219T153000
+SUMMARY:Lebewohl\, meine Konkubine
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261219-maschenkino@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T170000
+DTEND;TZID=Europe/Berlin:20261219T190000
+SUMMARY:MaschenKino 
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION: Jenseits der Stille\nEnde: laut Quelle nicht angegeben\nQuelle
+  (bitte vor dem Besuch prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261220-ein-helles-funkeln@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+DTEND;TZID=Europe/Berlin:20261220T170000
+SUMMARY:Ein helles Funkeln
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261220-una-giornata-particolare@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+DTEND;TZID=Europe/Berlin:20261220T170000
+SUMMARY:Una Giornata Particolare
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261220-orna-and-ella@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T170000
+DTEND;TZID=Europe/Berlin:20261220T190000
+SUMMARY:Orna and Ella
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261220-letzte-vorstellung@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261220T173000
+DTEND;TZID=Europe/Berlin:20261220T193000
+SUMMARY:Letzte Vorstellung
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-kinemathek-20261221-speakeasy-cinema@myeventhub.de
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Berlin:20261221T193000
+DTEND;TZID=Europe/Berlin:20261221T213000
+SUMMARY:Speakeasy Cinema
+LOCATION:Kinemathek Karlsruhe\, Kaiserpassage 6\, 76133 Karlsruhe
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kinemathek-karlsruhe.de/
+URL:https://www.kinemathek-karlsruhe.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
