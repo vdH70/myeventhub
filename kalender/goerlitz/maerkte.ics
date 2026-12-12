@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:gr-theater-20261209-kleiner-theater-weihnachtsmarkt-beginn@myeventhub.d
  e
@@ -35,6 +52,31 @@ DESCRIPTION:Weihnachtsmarkt auf dem Theatervorplatz an ausgewählten Tagen
  (Zeiten laut Spielplan).\nLaufzeit: 9.12.2026 bis 23.12.2026\nQuelle (bitt
  e vor dem Besuch prüfen): https://www.g-h-t.de/de/spielplan/-/2026-12/
 URL:https://www.g-h-t.de/de/spielplan/-/2026-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gr-rabryka-20270117-popkulturflohmarkt@myeventhub.de
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T130000
+DTEND;TZID=Europe/Berlin:20270117T150000
+SUMMARY:Popkulturflohmarkt
+LOCATION:Rabryka\, Conrad-Schiedt-Straße 23\, 02826 Görlitz
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.rabryka.eu/veranstaltungen/
+URL:https://www.rabryka.eu/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gr-rabryka-20270227-saatgut-und-pflanzen-tauschboerse-2027@myeventhub.d
+ e
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T140000
+DTEND;TZID=Europe/Berlin:20270227T160000
+SUMMARY:Saatgut- und Pflanzen-Tauschbörse 2027
+LOCATION:Rabryka\, Conrad-Schiedt-Straße 23\, 02826 Görlitz
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.rabryka.eu/veranstaltungen/
+URL:https://www.rabryka.eu/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

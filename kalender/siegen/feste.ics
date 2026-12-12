@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feste in Siegen · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:si-haus-der-musik-20270703-sommerfest@myeventhub.de
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Sommerfest
+LOCATION:Haus der Musik Siegen\, Siegen
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.philsw.de/ko
+ nzerte/
+URL:https://www.philsw.de/konzerte/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

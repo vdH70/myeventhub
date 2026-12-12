@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:h-ernst-august-platz-20261123-roncalli-weihnachtsdorf-hannover-ende@mye
  venthub.de
@@ -23,6 +40,30 @@ DESCRIPTION:Weihnachtsmarkt am Hauptbahnhof\, täglich 11–21 Uhr\, 24.12.
  elle (bitte vor dem Besuch prüfen): https://www.weihnachtsdorf-hannover.d
  e/
 URL:https://www.weihnachtsdorf-hannover.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-dublin-inn-20270121-pub-quiz@myeventhub.de
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+DTEND;TZID=Europe/Berlin:20270121T220000
+SUMMARY:Pub Quiz
+LOCATION:Dublin Inn\, Am Markte 13\, 30159 Hannover
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://dublininn-hannover.de/
+URL:https://dublininn-hannover.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:h-dublin-inn-20270128-pub-quiz@myeventhub.de
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Berlin:20270128T200000
+DTEND;TZID=Europe/Berlin:20270128T220000
+SUMMARY:Pub Quiz
+LOCATION:Dublin Inn\, Am Markte 13\, 30159 Hannover
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://dublininn-hannover.de/
+URL:https://dublininn-hannover.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

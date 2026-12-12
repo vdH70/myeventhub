@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:sn-altstadt-weihnachtsmarkt-20261123-schweriner-weihnachtsmarkt-2026-en
  de@myeventhub.de
@@ -39,18 +22,6 @@ DESCRIPTION:Weihnachtsmarkt in der Altstadt mit Eisbahn am Pfaffenteich.\nL
  aufzeit: 23.11.2026 bis 30.12.2026\nQuelle (bitte vor dem Besuch prüfen):
   https://www.weihnachtsmarkt-schwerin.de/
 URL:https://www.weihnachtsmarkt-schwerin.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sn-komplex-20261211-flinta-tresen-endlich-wieder-wichteln@myeventhub.de
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Berlin:20261211T193000
-DTEND;TZID=Europe/Berlin:20261211T213000
-SUMMARY:FLINTA* Tresen // Endlich wieder wichteln
-LOCATION:Komplex\, Pfaffenstraße 4\, 19055 Schwerin
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://komplex-schwerin.de/veranstaltungen/
-URL:https://komplex-schwerin.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

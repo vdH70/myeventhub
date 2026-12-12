@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:gerhard-marcks-haus-20250101-marcks-meets-buergerschaft-ende@myeventhub
  .de
@@ -543,24 +526,6 @@ URL:https://www.dsm.museum/kalender
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hb-qbz-morgenland-20261120-hood-stories-groepelingen-unser-viertel-unse
- r-blic-ende@myeventhub.de
-DTSTAMP:20261103T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Letzter Tag: HOOD STORIES. Gröpelingen. Unser Viertel. Unser Blick
- .
-LOCATION:QBZ Morgenland\, Morgenlandstraße 43\, 28237 Bremen
-DESCRIPTION:Ausstellung mit Blicken auf Gröpelingen\, Eröffnung am 20.11.
-  um 18 Uhr\; geöffnet Mo–Fr 9–16 Uhr\, Eintritt frei.\nLaufzeit: 20.1
- 1.2026 bis 11.12.2026\nPreis: Eintritt frei\nQuelle (bitte vor dem Besuch 
- prüfen): https://kultur-vor-ort.com/veranstaltungen/vernissage-hood-stori
- es-groepelingen-unser-viertel-unser-blick/
-URL:https://kultur-vor-ort.com/veranstaltungen/vernissage-hood-stories-groe
- pelingen-unser-viertel-unser-blick/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:overbeck-museum-20261129-birken-beginn@myeventhub.de
 DTSTAMP:20261026T000000Z
 DTSTART;VALUE=DATE:20261129
@@ -698,20 +663,6 @@ LOCATION:Deutsches Schifffahrtsmuseum\, Hans-Scharoun-Platz 1\, 27568 Breme
 DESCRIPTION:Laufzeit: 2.12.2026 bis 17.5.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.dsm.museum/kalender
 URL:https://www.dsm.museum/kalender
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hb-galerie-des-westens-20261211-did-you-know-that-rabbits-are-the-futur
- e-food-eroe@myeventhub.de
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Berlin:20261211T200000
-DTEND;TZID=Europe/Berlin:20261211T220000
-SUMMARY:Did you know that rabbits are the future food? (Eröffnung)
-LOCATION:Galerie des Westens (GaDeWe)\, Reuterstraße 9-17\, 28217 Bremen
-DESCRIPTION:Projekt der Hochschule für Künste Bremen\, Klasse Korpys/Löf
- fler\; Eröffnung 11.12.2026 20 Uhr.\nEnde: laut Quelle nicht angegeben\nQ
- uelle (bitte vor dem Besuch prüfen): https://www.gadewe.de
-URL:https://www.gadewe.de
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -116,16 +116,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hh-kunstklinik-20261224-weihnachts-bingo@myeventhub.de
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Berlin:20261224T180000
 DTEND;TZID=Europe/Berlin:20261224T200000
-SUMMARY:Weihnachts-Bingo
+SUMMARY:ABGESAGT: Weihnachts-Bingo
 LOCATION:Kunstklinik Kulturzentrum Eppendorf\, Martinistraße 44a\, 20251 H
  amburg
 DESCRIPTION:Einlass 17:30\, Beginn 18:00 Uhr\nEnde: laut Quelle nicht angeg
  eben\nQuelle (bitte vor dem Besuch prüfen): https://kunstklinik.hamburg/v
  eranstaltungen/
 URL:https://kunstklinik.hamburg/veranstaltungen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Weihnachts-Bingo am 24.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261213T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
