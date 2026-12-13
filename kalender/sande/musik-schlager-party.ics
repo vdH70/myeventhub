@@ -10,54 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:sande-twister-dance-20261212-mama-geht-tanzen-jahresabschlussparty@myev
- enthub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T200000
-DTEND;TZID=Europe/Berlin:20261212T220000
-SUMMARY:Mama geht tanzen – Jahresabschlussparty
-LOCATION:Twister-Dance\, Weserstraße 20\, 26452 Sande
-DESCRIPTION:Party nur für Frauen mit DJ PD und DJ Horney\, Einlass 19:30 U
- hr.\nEinlass 19:30\, Beginn 20:00 Uhr\nEnde: laut Quelle nicht angegeben\n
- Quelle (bitte vor dem Besuch prüfen): https://www.twister-dance.de/event/
- 2026-12-12-mama-geht-tanzen-jahresabschlussparty.html
-URL:https://www.twister-dance.de/event/2026-12-12-mama-geht-tanzen-jahresab
- schlussparty.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sande-twister-dance-20261212-white-girl-music-night@myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T230000
-DTEND;TZID=Europe/Berlin:20261213T010000
-SUMMARY:White Girl Music Night
-LOCATION:Twister-Dance\, Weserstraße 20\, 26452 Sande
-DESCRIPTION:Partynacht mit Pop der 2010er\, Black Music und Fetenhits\, daz
- u Taylor-Swift-Special.\nEnde: laut Quelle nicht angegeben\nPreis: Für Fr
- auen bis 22:30 Uhr frei\nQuelle (bitte vor dem Besuch prüfen): https://ww
- w.twister-dance.de/event/2026-12-12-white-girl-music-night.html
-URL:https://www.twister-dance.de/event/2026-12-12-white-girl-music-night.ht
- ml
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:sande-twister-dance-20261219-kassensturz@myeventhub.de
 DTSTAMP:20261205T000000Z

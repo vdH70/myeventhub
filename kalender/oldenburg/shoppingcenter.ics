@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:ol-schlosshoefe-20261007-spiel-am-goldenen-piano-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -82,6 +99,100 @@ SUMMARY:Letzter Tag: Weihnachtszeit mit Programm
 LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
 DESCRIPTION:Laufzeit: 29.11.2026 bis 24.12.2026\nQuelle (bitte vor dem Besu
  ch prüfen): https://www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261213-das-goldene-piano-spiel-am-goldenen-piano-begi
+ nn@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Beginn: Das goldene Piano – Spiel am goldenen Piano
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Laufende Aktion im Center vom 7.10.2026 bis 31.3.2027.\nLaufzei
+ t: 13.12.2026 bis 31.3.2027\nQuelle (bitte vor dem Besuch prüfen): https:
+ //www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261213-das-goldene-piano-spiel-am-goldenen-piano-ende
+ @myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Letzter Tag: Das goldene Piano – Spiel am goldenen Piano
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Laufende Aktion im Center vom 7.10.2026 bis 31.3.2027.\nLaufzei
+ t: 13.12.2026 bis 31.3.2027\nQuelle (bitte vor dem Besuch prüfen): https:
+ //www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261213-weihnachtszeit-mit-programm-beginn@myeventhub.
+ de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Beginn: Weihnachtszeit mit Programm
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Weihnachtsprogramm des Centers vom 23.11. bis 24.12.2026.\nLauf
+ zeit: 13.12.2026 bis 24.12.2026\nQuelle (bitte vor dem Besuch prüfen): ht
+ tps://www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261213-weihnachtszeit-mit-programm-ende@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Letzter Tag: Weihnachtszeit mit Programm
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Weihnachtsprogramm des Centers vom 23.11. bis 24.12.2026.\nLauf
+ zeit: 13.12.2026 bis 24.12.2026\nQuelle (bitte vor dem Besuch prüfen): ht
+ tps://www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261219-der-weihnachtsmann-ist-zu-besuch@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T150000
+DTEND;TZID=Europe/Berlin:20261219T170000
+SUMMARY:Der Weihnachtsmann ist zu Besuch
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Besuch des Weihnachtsmanns von 15:00 bis 18:00 Uhr.\nEnde: laut
+  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
+ w.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261222-der-weihnachtsmann-ist-zu-besuch@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Berlin:20261222T150000
+DTEND;TZID=Europe/Berlin:20261222T170000
+SUMMARY:Der Weihnachtsmann ist zu Besuch
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Besuch des Weihnachtsmanns von 15:00 bis 18:00 Uhr.\nEnde: laut
+  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
+ w.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261223-der-weihnachtsmann-ist-zu-besuch@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Berlin:20261223T150000
+DTEND;TZID=Europe/Berlin:20261223T170000
+SUMMARY:Der Weihnachtsmann ist zu Besuch
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Besuch des Weihnachtsmanns von 15:00 bis 18:00 Uhr.\nEnde: laut
+  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
+ w.schlosshoefe-oldenburg.de/events/
 URL:https://www.schlosshoefe-oldenburg.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT

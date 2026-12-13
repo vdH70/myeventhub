@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:f-jahrhunderthalle-20270526-karrieretag-frankfurt@myeventhub.de
 DTSTAMP:20261102T000000Z
@@ -40,6 +57,20 @@ DESCRIPTION:Jobmesse für Fachkräfte\, Führungskräfte\, Absolvent:innen\
  –17 Uhr).\nPreis: Eintritt frei\nQuelle (bitte vor dem Besuch prüfen): 
  https://www.karrieretag.org/frankfurt/
 URL:https://www.karrieretag.org/frankfurt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-casino-campus-westend-20271127-azubi2b-messe-frankfurt@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Berlin:20271127T100000
+DTEND;TZID=Europe/Berlin:20271127T120000
+SUMMARY:Azubi2B Messe Frankfurt
+LOCATION:Casinogebäude Campus Westend (Goethe-Universität)\, Nina-Rubinst
+ ein-Weg 1\, 60323 Frankfurt am Main
+DESCRIPTION:Ausbildungsmesse\, 10:00-16:00 Uhr.\nEnde: laut Quelle nicht an
+ gegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.azubi2b.de/fra
+ nkfurt
+URL:https://www.azubi2b.de/frankfurt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

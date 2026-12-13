@@ -28,74 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:os-dom-20261212-oekumenische-marktmusik@myeventhub.de
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T121500
-DTEND;TZID=Europe/Berlin:20261212T141500
-SUMMARY:Ökumenische Marktmusik
-LOCATION:Dom St. Peter Osnabrück\, Domhof 12\, 49074 Osnabrück
-DESCRIPTION:Orgelmusik zur Marktzeit (12:15–12:45).\nEnde: laut Quelle ni
- cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://kirchenmusik
- -im-bistum-osnabrueck.de/veranstaltungen/konzerte/
-URL:https://kirchenmusik-im-bistum-osnabrueck.de/veranstaltungen/konzerte/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:os-bastard-club-20261212-vlad-in-tears@myeventhub.de
-DTSTAMP:20261107T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T200000
-DTEND;TZID=Europe/Berlin:20261212T220000
-SUMMARY:VLAD IN TEARS
-LOCATION:Bastard Club\, An der Rosenburg 6\, 49084 Osnabrück
-DESCRIPTION:Gothic Metal\; mit TerrortwinZ und Distorted Heaven.\nEinlass 1
- 8:00\, Beginn 20:00 Uhr\nEnde: laut Quelle nicht angegeben\nTickets: https
- ://www.eventim.de/noapp/event/vlad-in-tears-undead-tour-2026-bastard-club-
- 21603880/\nQuelle (bitte vor dem Besuch prüfen): https://bastardclub.de/1
- 2-12-vlad-in-tears/
-URL:https://bastardclub.de/12-12-vlad-in-tears/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:os-rosenhof-20261212-torfrock-35-jahre-bagaluten-wiehnacht@myeventhub.d
- e
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T200000
-DTEND;TZID=Europe/Berlin:20261212T220000
-SUMMARY:Torfrock - 35 Jahre Bagaluten-Wiehnacht
-LOCATION:Rosenhof Osnabrück\, Rosenplatz 23\, 49074 Osnabrück
-DESCRIPTION:20:00 Uhr (die Quelle sagt nicht\, ob Einlass oder Beginn)\nEnd
- e: laut Quelle nicht angegeben\nTickets: https://www.eventim.de/noapp/even
- t/21241824/\nQuelle (bitte vor dem Besuch prüfen): https://www.rosenhof-o
- s.de/
-URL:https://www.rosenhof-os.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:os-botschaft-20261212-the-livelines@myeventhub.de
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:The Livelines
-LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
-DESCRIPTION:Konzert in der Botschaft am Hauptbahnhof.\nQuelle (bitte vor de
- m Besuch prüfen): https://botschaft-os.de/events
-URL:https://botschaft-os.de/events
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:os-bruecks-20261212-dopamine-mixed-music-kubik-techno-zelt-glitter-par@
- myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:DOPAMINE (Mixed Music) - Kubik: Techno - Zelt: Glitter & Partyhits
-LOCATION:Brücks\, Frankenstraße 25\, 49082 Osnabrück
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.bruecks.club
- /events
-URL:https://www.bruecks.club/events
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:os-marienkirche-20261213-festlicher-advent-3@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;VALUE=DATE:20261213
@@ -518,14 +450,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:os-botschaft-20270108-reverend-hardy-hardon-the-church-of-elvis@myevent
  hub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Reverend Hardy Hardon & The Church of Elvis
+SUMMARY:ABGESAGT: Reverend Hardy Hardon & The Church of Elvis
 LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
 DESCRIPTION:Konzert in der Botschaft am Hauptbahnhof.\nQuelle (bitte vor de
  m Besuch prüfen): https://botschaft-os.de/events
 URL:https://botschaft-os.de/events
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Reverend Hardy Hardon & The Church of Elvis am 8.1.20
+ 27 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261214T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1070,6 +1008,18 @@ URL:https://bastardclub.de/13-03-27-brett-fest-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:os-botschaft-20270319-old-but-gold-ue30-hip-hop-party@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Old but Gold: Ü30 Hip-Hop-Party
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:os-schlossaula-20270320-1-schlosskonzert-26-27@myeventhub.de
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Berlin:20270320T180000
@@ -1201,6 +1151,31 @@ URL:https://botschaft-os.de/events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:os-botschaft-20270415-band-of-skulls-uk-popsalon15-konzert@myeventhub.d
+ e
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Band of Skulls (UK) – Popsalon15 Konzert
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:os-botschaft-20270416-marlo-grosshardt-popsalon15-konzert@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Marlo Grosshardt – Popsalon15 Konzert
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:os-botschaft-20270417-the-slow-show-uk-popsalon15-konzert@myeventhub.de
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270417
@@ -1271,6 +1246,18 @@ LOCATION:Oberes Foyer
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.theater-osnabrueck.de/kalender/
 URL:https://www.theater-osnabrueck.de/kalender/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:os-botschaft-20270528-crippled-black-phoenix-uk@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Crippled Black Phoenix (UK)
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1386,6 +1373,30 @@ URL:https://botschaft-os.de/events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:os-botschaft-20271012-alin-coen@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Alin Coen
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:os-botschaft-20271105-lara-hulo@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Lara Hulo
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:os-botschaft-20271118-thorbjrn-risager-the-black-tornado@myeventhub.de
 DTSTAMP:20261114T000000Z
 DTSTART;VALUE=DATE:20271118
@@ -1403,6 +1414,18 @@ DTSTAMP:20261107T000000Z
 DTSTART;VALUE=DATE:20271127
 DTEND;VALUE=DATE:20271128
 SUMMARY:Dr. Pop: Musikcomedy
+LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
+ events
+URL:https://botschaft-os.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:os-botschaft-20271216-stoppok@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Stoppok
 LOCATION:BOTSCHAFT Osnabrück\, Frankenstraße 21\, 49082 Osnabrück
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://botschaft-os.de/
  events

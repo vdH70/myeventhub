@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ik-schlossmuseum-arnstadt-20260913-natur-auf-der-haut-die-kunst-des-bod
  ypaintings-ende@myeventhub.de
@@ -39,20 +22,6 @@ DESCRIPTION:Laufzeit: 13.9.2026 bis 21.2.2027\nQuelle (bitte vor dem Besuch
   prüfen): http://www.bachstadt-arnstadt.de/w/sonderausstellung-schlossmus
  eum
 URL:http://www.bachstadt-arnstadt.de/w/sonderausstellung-schlossmuseum
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ik-theater-arnstadt-20261212-kabarett-fettnaeppchen@myeventhub.de
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Berlin:20261212T193000
-DTEND;TZID=Europe/Berlin:20261212T213000
-SUMMARY:Kabarett Fettnäppchen
-LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
- 310 Arnstadt
-DESCRIPTION:Kabarett.\nEnde: laut Quelle nicht angegeben\nTickets: https://
- theater-arnstadt.eventim-inhouse.de/webshop/webticket/shop?event=1598\nQue
- lle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/programm/
-URL:https://theater-arnstadt.de/programm/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
