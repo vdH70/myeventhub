@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-katakomben-theater-20270128-ii-flamencofestival-flamencosas-beginn@my
  eventhub.de
@@ -62,6 +79,32 @@ LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
 DESCRIPTION:Laufzeit: 25.2.2027 bis 27.2.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.zechecarl.de/carlsprogramm
 URL:https://www.zechecarl.de/carlsprogramm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-zeche-carl-20270226-joe-festival-2027-tag-2@myeventhub.de
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Berlin:20270226T200000
+DTEND;TZID=Europe/Berlin:20270226T220000
+SUMMARY:JOE Festival 2027 (Tag 2)
+LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
+DESCRIPTION:Einlass 19:30\, Beginn 20:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.zechecarl.de/prog
+ ramm
+URL:https://www.zechecarl.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-zeche-carl-20270227-joe-festival-2027-tag-3@myeventhub.de
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T200000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:JOE Festival 2027 (Tag 3)
+LOCATION:Zeche Carl\, Wilhelm-Nieswandt-Allee 100\, 45326 Essen
+DESCRIPTION:Einlass 19:30\, Beginn 20:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.zechecarl.de/prog
+ ramm
+URL:https://www.zechecarl.de/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
