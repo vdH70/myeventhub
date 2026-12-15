@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//my Event Hub//Erinnert werden//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Führungen in Oldenburg · my Event Hub
+X-WR-CALNAME:Lesungen in Dortmund · my Event Hub
 X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
  der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
  esuch die verlinkte Quelle prüfen.
@@ -28,17 +28,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ol-ols-brauwerkstatt-20261214-brauereifuehrung-bier-tasting@myeventhub.
- de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261214T183000
-DTEND;TZID=Europe/Berlin:20261214T203000
-SUMMARY:Brauereiführung & Bier Tasting
-LOCATION:Ols Brauwerkstatt\, Rosenstraße 52\, 26122 Oldenburg
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nTickets: https://ols.reservi
- x.de/events\nQuelle (bitte vor dem Besuch prüfen): https://ols-brauerei.d
- e/ols-events-veranstaltungen-in-oldenburg/
-URL:https://ols-brauerei.de/ols-events-veranstaltungen-in-oldenburg/
+UID:do-domicil-20261215-wortklub-demokratie-labor-6-ahmad-mansour-und-anet@
+ myeventhub.de
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Berlin:20261215T193000
+DTEND;TZID=Europe/Berlin:20261215T213000
+SUMMARY:Wortklub: Demokratie-Labor 6 – Ahmad Mansour und Anette Dowideit
+LOCATION:domicil\, Hansastr. 7-11\, 44137 Dortmund
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.domicil-dortmund.de/alle-veranstaltungen.html
+URL:https://www.domicil-dortmund.de/alle-veranstaltungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

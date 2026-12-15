@@ -170,19 +170,6 @@ URL:https://suedufer-freiburg.de/gesamt-programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fr-koki-20261214-kassav-le-doc@myeventhub.de
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Berlin:20261214T190000
-DTEND;TZID=Europe/Berlin:20261214T210000
-SUMMARY:KASSAV'\, LE DOC
-LOCATION:Kommunales Kino Freiburg\, Urachstr. 40\, 79102 Freiburg im Breisg
- au
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.koki-freiburg.de/spielplan/
-URL:https://www.koki-freiburg.de/spielplan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-koki-20261215-elephants-in-the-fog@myeventhub.de
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Berlin:20261215T190000
@@ -193,6 +180,32 @@ LOCATION:Kommunales Kino Freiburg\, Urachstr. 40\, 79102 Freiburg im Breisg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.koki-freiburg.de/spielplan/
 URL:https://www.koki-freiburg.de/spielplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-swamp-20261215-ausstellung-mo-von-zaehringen-beginn@myeventhub.de
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Beginn: Ausstellung – Mo von Zähringen
+LOCATION:Swamp\, Talstraße 90\, 79102 Freiburg im Breisgau
+DESCRIPTION:Laufende Ausstellung\, Eintritt frei\nLaufzeit: 15.12.2026 bis 
+ 31.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sumpfkultur.
+ org/veranstaltungen/
+URL:https://www.sumpfkultur.org/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-swamp-20261215-ausstellung-mo-von-zaehringen-ende@myeventhub.de
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Letzter Tag: Ausstellung – Mo von Zähringen
+LOCATION:Swamp\, Talstraße 90\, 79102 Freiburg im Breisgau
+DESCRIPTION:Laufende Ausstellung\, Eintritt frei\nLaufzeit: 15.12.2026 bis 
+ 31.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.sumpfkultur.
+ org/veranstaltungen/
+URL:https://www.sumpfkultur.org/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:em-schlosskeller-20261217-fred-freunde-eierkuchen@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Berlin:20261217T183000
 DTEND;TZID=Europe/Berlin:20261217T203000
 SUMMARY:Fred.Freunde.Eierkuchen
@@ -417,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:em-schlosskeller-20261218-stargazer@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T203000
 DTEND;TZID=Europe/Berlin:20261218T223000
 SUMMARY:Stargazer
@@ -483,7 +496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:em-schlosskeller-20261219-x-mas-special-mit-the-acoustiques-friends@mye
  venthub.de
-DTSTAMP:20261024T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Berlin:20261219T203000
 DTEND;TZID=Europe/Berlin:20261219T223000
 SUMMARY:X-mas special mit the Acoustiques & Friends
@@ -702,7 +715,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:em-schlosskeller-20261225-make-em-move@myeventhub.de
-DTSTAMP:20261024T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Berlin:20261225T210000
 DTEND;TZID=Europe/Berlin:20261225T230000
 SUMMARY:Make Em Move
@@ -822,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:em-schlosskeller-20261229-goschehobel-zum-ersten@myeventhub.de
-DTSTAMP:20261024T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Berlin:20261229T203000
 DTEND;TZID=Europe/Berlin:20261229T223000
 SUMMARY:Goschehobel – zum Ersten
@@ -1737,14 +1750,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fr-swamp-20270130-highest-primzahl-on-mars@myeventhub.de
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:HIGHEST PRIMZAHL ON MARS
+SUMMARY:ABGESAGT: HIGHEST PRIMZAHL ON MARS
 LOCATION:Swamp\, Talstraße 90\, 79102 Freiburg im Breisgau
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.sumpfkultur.
  org/veranstaltungen/
 URL:https://www.sumpfkultur.org/veranstaltungen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: HIGHEST PRIMZAHL ON MARS am 30.1.2027 (laut Veranstal
+ ter)
+TRIGGER;VALUE=DATE-TIME:20261216T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2047,6 +2066,18 @@ LOCATION:Vorderhaus (FABRIK Freiburg)\, Habsburgerstraße 9\, 79104 Freibur
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.vorderhaus.de/programm
 URL:https://www.vorderhaus.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-swamp-20270220-schoefisch-ruess@myeventhub.de
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:SCHÖFISCH & RUEß
+LOCATION:Swamp\, Talstraße 90\, 79102 Freiburg im Breisgau
+DESCRIPTION:Preis: 10 €\nQuelle (bitte vor dem Besuch prüfen): https://w
+ ww.sumpfkultur.org/veranstaltungen/
+URL:https://www.sumpfkultur.org/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
