@@ -29,15 +29,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:hh-bim-meiendorf-20261218-dr-nos-blueskapelle@myeventhub.de
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
-SUMMARY:Dr. No’s Blueskapelle
+SUMMARY:ABGESAGT: Dr. No’s Blueskapelle
 LOCATION:Kulturzentrum BiM (Bürgerhaus in Meiendorf)\, Saseler Straße 21\
  , 22145 Hamburg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://bim-hamburg.de/calendar/
 URL:https://bim-hamburg.de/calendar/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Dr. No’s Blueskapelle am 18.12.2026 (laut Veranstal
+ ter)
+TRIGGER;VALUE=DATE-TIME:20261217T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

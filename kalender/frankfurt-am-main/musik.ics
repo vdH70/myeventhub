@@ -28,31 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f-zoom-20261215-2000-10-jahre-welthits-auf-hessisch@myeventhub.de
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Berlin:20261215T200000
-DTEND;TZID=Europe/Berlin:20261215T220000
-SUMMARY:10 Jahre Welthits auf Hessisch
-LOCATION:ZOOM Frankfurt\, Carl-Benz-Straße 21\, 60386 Frankfurt am Main
-DESCRIPTION:Konzert im ZOOM Frankfurt.\nEnde: laut Quelle nicht angegeben\n
- Quelle (bitte vor dem Besuch prüfen): https://zoomfrankfurt.com/programm/
- page:2
-URL:https://zoomfrankfurt.com/programm/page:2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f-bett-20261215-jamin@myeventhub.de
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Jamin
-LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
-DESCRIPTION:Konzert von Jamin im bett im Gallus.\nQuelle (bitte vor dem Bes
- uch prüfen): https://bett-frankfurt.de/
-URL:https://bett-frankfurt.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f-zoom-20261216-2000-inna@myeventhub.de
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Berlin:20261216T200000
@@ -143,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f-die-tanzschule-hoechst-20261218-die-tangobar-milonga@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T210000
 DTEND;TZID=Europe/Berlin:20261218T230000
 SUMMARY:die TangoBar – Milonga
@@ -325,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f-neues-theater-hoechst-20261220-1900-les-bruenettes-our-little-christm
  as@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T190000
 DTEND;TZID=Europe/Berlin:20261220T210000
 SUMMARY:Les Brünettes: Our little Christmas
@@ -571,7 +546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f-stalburg-20261228-lise-cristiani-mit-dem-cello-nach-sibirien@myeventh
  ub.de
-DTSTAMP:20261114T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261228T200000
 DTEND;TZID=Europe/Berlin:20261228T220000
 SUMMARY:Lise Cristiani – Mit dem Cello nach Sibirien
@@ -2912,11 +2887,6 @@ LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
  e/
 URL:https://bett-frankfurt.de/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ABGESAGT: Thorsteinn Einarsson am 23.4.2027 (laut Veranstalter)
-TRIGGER;VALUE=DATE-TIME:20261215T170000Z
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

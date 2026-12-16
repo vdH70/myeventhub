@@ -28,20 +28,34 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:m-gasteig-hp8-20261218-loud-open@myeventhub.de
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T190000
+DTEND;TZID=Europe/Berlin:20261218T210000
+SUMMARY:Loud & Open
+LOCATION:Saal X
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.gasteig.de/wp-json/api/events/upcoming?from=2026-12
+ -16&to=2026-12-19
+URL:https://www.gasteig.de/wp-json/api/events/upcoming?from=2026-12-16&to=2
+ 026-12-19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:m-feierwerk-20261218-break-it-down@myeventhub.de
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Break It Down
+SUMMARY:Break It Down (ausverkauft)
 LOCATION:Sunny Red
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.feierwerk.de
- /konzert-kulturprogramm/kkp
+DESCRIPTION:Ausverkauft\nQuelle (bitte vor dem Besuch prüfen): https://www
+ .feierwerk.de/konzert-kulturprogramm/kkp
 URL:https://www.feierwerk.de/konzert-kulturprogramm/kkp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m-feierwerk-20261219-i-set-fire-chromantic-flash@myeventhub.de
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:I Set Fire\, Chromantic Flash
@@ -53,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m-feierwerk-20261219-schlecht-schwindlig-concerts@myeventhub.de
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Schlecht & Schwindlig Concerts
@@ -65,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m-gasteig-hp8-20261224-weihnachten-im-gasteig@myeventhub.de
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261224T140000
 DTEND;TZID=Europe/Berlin:20261224T160000
 SUMMARY:Weihnachten im Gasteig
@@ -80,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m-gasteig-hp8-20261228-das-muenchner-rudelsingen@myeventhub.de
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Berlin:20261228T193000
 DTEND;TZID=Europe/Berlin:20261228T213000
 SUMMARY:Das Münchner Rudelsingen
