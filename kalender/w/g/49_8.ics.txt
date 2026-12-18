@@ -775,14 +775,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ma-schatzkistl-20261218-2000-korff-ludewig-weihnachtsprogramm@myeventhu
  b.de
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
-SUMMARY:Korff & Ludewig: Weihnachtsprogramm
+SUMMARY:ABGESAGT: Korff & Ludewig: Weihnachtsprogramm
 LOCATION:Schatzkistl\, Mannheim
 DESCRIPTION:Kabarett im Schatzkistl.\nEnde: laut Quelle nicht angegeben\nQu
  elle (bitte vor dem Besuch prüfen): https://www.schatzkistl.de/spielplan
 URL:https://www.schatzkistl.de/spielplan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Korff & Ludewig: Weihnachtsprogramm am 18.12.2026 (la
+ ut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261218T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
