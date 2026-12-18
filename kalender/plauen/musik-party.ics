@@ -10,6 +10,36 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pl-alte-kaffeeroesterei-20261219-gluehwein-klatsch@myeventhub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T220000
+DTEND;TZID=Europe/Berlin:20261220T000000
+SUMMARY:Glühwein Klatsch
+LOCATION:Alte Kaffeerösterei Plauen\, Hans-Sachs-Straße 49a\, 08525 Plaue
+ n
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.altekaffeeroesterei.de/
+URL:https://www.altekaffeeroesterei.de/
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:pl-illusion-club-20261219-santa-s-homecoming-p16@myeventhub.de
 DTSTAMP:20261213T000000Z
@@ -47,6 +77,32 @@ LOCATION:Alte Kaffeerösterei Plauen\, Hans-Sachs-Straße 49a\, 08525 Plaue
  n
 DESCRIPTION:Laufzeit: 24.12.2026 bis 25.12.2026\nEinlass 22:00 Uhr\nQuelle 
  (bitte vor dem Besuch prüfen): https://www.altekaffeeroesterei.de/
+URL:https://www.altekaffeeroesterei.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-alte-kaffeeroesterei-20261226-ygtl-you-ve-got-the-love@myeventhub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20261226T220000
+DTEND;TZID=Europe/Berlin:20261227T000000
+SUMMARY:YGTL (You've Got The Love)
+LOCATION:Alte Kaffeerösterei Plauen\, Hans-Sachs-Straße 49a\, 08525 Plaue
+ n
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.altekaffeeroesterei.de/
+URL:https://www.altekaffeeroesterei.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-alte-kaffeeroesterei-20270109-no-signal-kaltstrom@myeventhub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20270109T220000
+DTEND;TZID=Europe/Berlin:20270110T000000
+SUMMARY:No Signal Kaltstrom
+LOCATION:Alte Kaffeerösterei Plauen\, Hans-Sachs-Straße 49a\, 08525 Plaue
+ n
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.altekaffeeroesterei.de/
 URL:https://www.altekaffeeroesterei.de/
 TRANSP:TRANSPARENT
 END:VEVENT

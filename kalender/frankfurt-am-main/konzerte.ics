@@ -28,18 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f-brotfabrik-20261217-jam-session-im-miteinander@myeventhub.de
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Berlin:20261217T193000
-DTEND;TZID=Europe/Berlin:20261217T213000
-SUMMARY:Jam Session im Miteinander
-LOCATION:Brotfabrik\, Bachmannstraße 2-4\, 60488 Frankfurt am Main
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.brotfabrik.de/programm/
-URL:https://www.brotfabrik.de/programm/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f-die-fabrik-20261218-2000-soil-presents-the-music-of-robert-glasper@my
  eventhub.de
 DTSTAMP:20261213T000000Z
@@ -149,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f-zoom-20261225-2000-gastone-friends@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Berlin:20261225T200000
 DTEND;TZID=Europe/Berlin:20261225T220000
 SUMMARY:Gastone & Friends
@@ -178,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f-zoom-20261227-2000-light-it-up-winterjam@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Berlin:20261227T200000
 DTEND;TZID=Europe/Berlin:20261227T220000
 SUMMARY:Light it up! – Winterjam
@@ -260,6 +248,19 @@ DESCRIPTION:Musikabend mit Denis Wittberg und seine Schellack-Solisten im N
  r dem Besuch prüfen): https://www.neues-theater.de/tickets/alle-veranstal
  tungen
 URL:https://www.neues-theater.de/tickets/alle-veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-kulturhaus-20270103-piano-buddies@myeventhub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20270103T200000
+DTEND;TZID=Europe/Berlin:20270103T220000
+SUMMARY:Piano Buddies
+LOCATION:Kulturhaus Frankfurt – Die Katakombe\, Pfingstweidstraße 2\, 60
+ 316 Frankfurt am Main
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kulturhaus-frankfurt.de/spielplan/monat/01-2027
+URL:https://www.kulturhaus-frankfurt.de/spielplan/monat/01-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -618,6 +619,19 @@ URL:https://zoomfrankfurt.com/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-gallus-theater-20270129-ensemble-die-blaue-blume-neujahrskonzert@myev
+ enthub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T190000
+DTEND;TZID=Europe/Berlin:20270129T210000
+SUMMARY:Ensemble Die Blaue Blume – Neujahrskonzert
+LOCATION:Gallus Theater\, Kleyerstraße 15\, 60326 Frankfurt am Main
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.gallustheater.de/prog/prog.php
+URL:https://www.gallustheater.de/prog/prog.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-zoom-20270129-tricky@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270129T200000
@@ -942,12 +956,6 @@ LOCATION:ZOOM Frankfurt\, Carl-Benz-Straße 21\, 60386 Frankfurt am Main
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://zoomfrankfurt.com/programm
 URL:https://zoomfrankfurt.com/programm
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ABGESAGT: BAC: Meine Stadt Tour 2027 am 15.2.2027 (laut Veranst
- alter)
-TRIGGER;VALUE=DATE-TIME:20261218T170000Z
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
