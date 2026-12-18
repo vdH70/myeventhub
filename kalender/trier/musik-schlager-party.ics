@@ -10,6 +10,35 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tr-metropolis-20261218-mama-mia-abba-party@myeventhub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20261218T200000
+DTEND;TZID=Europe/Berlin:20261218T220000
+SUMMARY:Mama Mia – ABBA Party
+LOCATION:Metropolis\, Gerty-Spies-Straße 4\, 54290 Trier
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://metropolis-club.de/
+URL:https://metropolis-club.de/
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:tr-metropolis-20261218-2000s-vs-2010s-party-mit-dj-matto@myeventhub.de
 DTSTAMP:20261208T000000Z
@@ -19,6 +48,18 @@ SUMMARY:2000s vs. 2010s Party mit dj matto
 LOCATION:Metropolis\, Gerty-Spies-Straße 4\, 54290 Trier
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://metropolis-club.
  de/
+URL:https://metropolis-club.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-metropolis-20261219-60er-party@myeventhub.de
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Berlin:20261219T190000
+DTEND;TZID=Europe/Berlin:20261219T210000
+SUMMARY:60er Party
+LOCATION:Metropolis\, Gerty-Spies-Straße 4\, 54290 Trier
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://metropolis-club.de/
 URL:https://metropolis-club.de/
 TRANSP:TRANSPARENT
 END:VEVENT
