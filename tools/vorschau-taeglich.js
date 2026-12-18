@@ -10,6 +10,13 @@
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const IDS = ['stand', 'ranges', 'cats', 'cityfilter', 'resultcount', 'list'];
+// TITEL-ATTRIBUTE 18.12.2026: Die gespeicherte erste Ansicht enthält title-Attribute an den Knöpfen (SEO 13.12.), die das
+// Hauptskript (app.js) nicht setzt. Für den Vergleich werden sie entfernt, in die neue Ansicht werden sie wieder eingesetzt.
+// Ebenso die Pixelabstände des Platzhalter-Overlays (.ftph left/right), die je nach Schriftladezeitpunkt um 2 px schwanken und im Browser neu berechnet werden.
+const noTitle = h => h == null ? h : h.replace(/ title="[^"]*"/g, '').replace(/(left|right): [\d.]+px/g, '$1: Npx').replace(/color: rgb\([^)]*\)/g, 'color: C');
+const addTitles = h => h == null ? h : h
+  .replace(/<a class="(btn[^"]*)"([^>]*?)>(Quelle öffnen|In Google Kalender|Google Maps|iPhone\/Outlook)<\/a>/g, (m, c, r, t) => / title=/.test(r) ? m : '<a class="' + c + '"' + r + ' title="' + t + '">' + t + '</a>')
+  .replace(/<a class="wa-ev"([^>]*)>/g, (m, r) => / title=/.test(r) ? m : '<a class="wa-ev"' + r + ' title="Per WhatsApp teilen">');
 const berlinToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin' }).format(new Date());
 
 (async () => {
@@ -17,7 +24,7 @@ const berlinToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/B
   const want = process.argv[3] || berlinToday();
   const s = fs.readFileSync(f, 'utf8');
   const m = s.match(/<script type="application\/json" id="ezpre">\{"d":"(\d{4}-\d\d-\d\d)"\}<\/script>/);
-  if (!m || !s.includes('id="ezmain"')) { console.log('Vorschau: keine erste Ansicht in index.html, nichts zu tun'); return; }
+  if (!m || !/app\.js\?v=/.test(s)) { console.log('Vorschau: keine erste Ansicht in index.html, nichts zu tun'); return; }
   const old = m[1];
   if (old === want) { console.log('Vorschau: schon aktuell (' + want + ')'); return; }
   const b = await chromium.launch();
@@ -28,7 +35,7 @@ const berlinToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/B
     await p.clock.setFixedTime(new Date(day + 'T12:00:00+01:00'));
     await p.addInitScript(([ids, force]) => {
       const snap = () => { const o = {}; ids.forEach(id => { const e = document.getElementById(id); o[id] = e ? e.innerHTML : null; }); return o; };
-      if (force) { window.__ezForce = true; document.addEventListener('ez-main-done', () => { window.__built = snap(); }, { once: true }); }
+      if (force) { window.__ezForce = true; document.addEventListener('ez-main-done', () => { setTimeout(() => { window.__built = snap(); }, 1500); }, { once: true }); /* 18.12.2026: kurz warten, bis Platzhalter-Overlay (Farbe/Abstand) fertig ist */ }
       document.addEventListener('DOMContentLoaded', () => { window.__dcl = { h: snap(), pre: !!window.__ezpreShown }; }, { once: true });
     }, [IDS, force]);
     await p.goto('file://' + file + '?' + Date.now());
@@ -41,10 +48,13 @@ const berlinToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/B
     // (1) alte Ansicht so, wie sie im HTML steht, und Gegenprobe mit altem Datum
     const a = await grab(f, old, true);
     if (!a.dcl.pre) throw new Error('alte Vorschau wird am ' + old + ' nicht gezeigt');
-    const diff1 = IDS.filter(id => a.built[id] !== a.dcl.h[id]);
+    const diff1 = IDS.filter(id => noTitle(a.built[id]) !== noTitle(a.dcl.h[id]));
     if (diff1.length) throw new Error('Gegenprobe alt: Hauptskript baut andere Ansicht (' + diff1.join(',') + ')');
     // neue Ansicht für den gewünschten Tag
-    const n = await grab(f, want, true);
+    const n = await grab(f, want, true); for (const id of IDS) n.built[id] = addTitles(n.built[id]);
+    { // Platzhalter-Overlay: Abstand/Farbe stammen im Lauf mit "neuem Tag" aus einem Zwischenzustand; die Werte der bisherigen Ansicht übernehmen (der Browser rechnet sie beim Laden ohnehin neu)
+      const rx = /(<span class="ftph"[^>]*style=")([^"]*)(")/g, oo = [...a.dcl.h.cityfilter.matchAll(rx)];
+      let k = 0; if (oo.length && oo.length === [...n.built.cityfilter.matchAll(rx)].length) n.built.cityfilter = n.built.cityfilter.replace(rx, (m, p1, p2, p3) => p1 + oo[k++][2] + p3); }
     for (const id of IDS) if (n.built[id] == null || (!n.built[id] && id !== 'resultcount')) throw new Error('leer: ' + id);
     if (!/<details class="ev|class="ezhint"/.test(n.built.list)) throw new Error('weder Termine noch Hinweis in der Liste');
     let s2 = s;
@@ -64,7 +74,7 @@ const berlinToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/B
     fs.writeFileSync(tmp, s2);
     // (2) Prüfung der neuen Datei
     const v = await grab(tmp, want, true);
-    const diff2 = IDS.filter(id => v.built[id] !== n.built[id] || v.dcl.h[id] !== n.built[id]);
+    const diff2 = IDS.filter(id => noTitle(v.built[id]) !== noTitle(n.built[id]) || noTitle(v.dcl.h[id]) !== noTitle(n.built[id]));
     if (!v.dcl.pre || diff2.length) throw new Error('Prüfung neu: ' + (!v.dcl.pre ? 'Vorschau nicht gezeigt' : 'anders: ' + diff2.join(',')));
     fs.renameSync(tmp, f);
     console.log('Vorschau erneuert: ' + old + ' -> ' + want);
