@@ -10,6 +10,36 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wob-esplanade-20261222-school-s-out@myeventhub.de
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Berlin:20261222T220000
+DTEND;TZID=Europe/Berlin:20261223T000000
+SUMMARY:School's Out
+LOCATION:Esplanade Wolfsburg\, Wielandstraße 3\, 38440 Wolfsburg
+DESCRIPTION:Beginn 22 Uhr laut Beschreibung\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://www.esplanadewolfsburg
+ .com/tickets
+URL:https://www.esplanadewolfsburg.com/tickets
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:wob-esplanade-20261226-pressurebox-pres-chrissyjeey@myeventhub.de
 DTSTAMP:20261114T000000Z
@@ -22,6 +52,19 @@ DESCRIPTION:Clubnacht der Reihe Pressurebox mit Chrissyjeey\, ab 18 Jahren.
  m/event-details/18-pressurebox-pres-chrissyjeey
 URL:https://www.esplanadewolfsburg.com/event-details/18-pressurebox-pres-ch
  rissyjeey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wob-esplanade-20261231-abi-silvester-16@myeventhub.de
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T160000
+DTEND;TZID=Europe/Berlin:20261231T180000
+SUMMARY:ABI SILVESTER | 16+
+LOCATION:Esplanade Wolfsburg\, Wielandstraße 3\, 38440 Wolfsburg
+DESCRIPTION:Einlass 16:00\, Beginn 16:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.esplanadewolfsbur
+ g.com/tickets
+URL:https://www.esplanadewolfsburg.com/tickets
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -48,6 +91,18 @@ DESCRIPTION:Silvesterparty der Tanzschule Giebel.\nLaufzeit: 31.12.2026 bis
   1.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.tanzschule-g
  iebel.de/veranstaltungen/
 URL:https://www.tanzschule-giebel.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wob-esplanade-20270327-pressurebox-easter-edition-18@myeventhub.de
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:PRESSUREBOX Easter Edition | 18+
+LOCATION:Esplanade Wolfsburg\, Wielandstraße 3\, 38440 Wolfsburg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.esplanadewol
+ fsburg.com/tickets
+URL:https://www.esplanadewolfsburg.com/tickets
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,36 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:da-centralstation-20261218-lichterschlacht-darmstadts-slam-talente-im-s
- potlig@myeventhub.de
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Berlin:20261218T183000
-DTEND;TZID=Europe/Berlin:20261218T203000
-SUMMARY:Lichterschlacht: Darmstadts Slam-Talente im Spotlight
-LOCATION:Centralstation Darmstadt\, Im Carree\, 64283 Darmstadt
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.centralstation-darmstadt.de/
-URL:https://www.centralstation-darmstadt.de/
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:da-centralstation-20270108-ahne-ist-das-noch-jazz@myeventhub.de
 DTSTAMP:20261124T000000Z
