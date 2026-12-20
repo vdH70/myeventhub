@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:hsk-sauerland-museum-20260619-macherland-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -38,24 +21,6 @@ DESCRIPTION:Sonderausstellung zur Industrie- und Gewerbegeschichte der Regi
  on.\nLaufzeit: 19.6.2026 bis 4.4.2027\nQuelle (bitte vor dem Besuch prüfe
  n): https://www.sauerland-museum.de/
 URL:https://www.sauerland-museum.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hsk-verkehrsverein-arnsberg-20261219-rundgang-mit-dem-arnsberger-nachtw
- aechter@myeventhub.de
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Berlin:20261219T200000
-DTEND;TZID=Europe/Berlin:20261219T220000
-SUMMARY:Rundgang mit dem Arnsberger Nachtwächter
-LOCATION:Verkehrsverein Arnsberg (Arnsberg-Info)\, Neumarkt 6\, 59821 Arnsb
- erg
-DESCRIPTION:Kostümführung\, Anmeldung erforderlich\; Treffpunkt Alter Mar
- kt/Maximilianbrunnen.\nEnde: laut Quelle nicht angegeben\nPreis: 10\,00 
- € p. P.\nQuelle (bitte vor dem Besuch prüfen): https://arnsberg-info.de
- /geschichte-entdecken/thematische-stadtfuehrungen/rundgang-mit-dem-arnsber
- ger-nachtwaechter/
-URL:https://arnsberg-info.de/geschichte-entdecken/thematische-stadtfuehrung
- en/rundgang-mit-dem-arnsberger-nachtwaechter/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

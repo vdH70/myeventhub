@@ -28,19 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hal-oper-20261219-1100-festliches-adventskonzert@myeventhub.de
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Berlin:20261219T110000
-DTEND;TZID=Europe/Berlin:20261219T130000
-SUMMARY:Festliches Adventskonzert (ausverkauft)
-LOCATION:Oper Halle\, Halle (Saale)
-DESCRIPTION:Adventskonzert der Staatskapelle Halle (Oper Halle).\nEnde: lau
- t Quelle nicht angegeben\nAusverkauft\nQuelle (bitte vor dem Besuch prüfe
- n): https://www.buehnen-halle.de/de/program
-URL:https://www.buehnen-halle.de/de/program
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hal-oper-20261220-2-kaffeekonzert-staatskapelle@myeventhub.de
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
@@ -278,15 +265,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hal-oper-20270325-toene-texte-ein-musikalisch-literarischer-abend-mi@my
  eventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Berlin:20270325T193000
 DTEND;TZID=Europe/Berlin:20270325T213000
-SUMMARY:Töne & Texte: Ein musikalisch-literarischer Abend mit KS Anke Bern
- dt und Toni Burghard Friedrich
+SUMMARY:ABGESAGT: Töne & Texte: Ein musikalisch-literarischer Abend mit KS
+  Anke Berndt und Toni Burghard Friedrich
 LOCATION:Operncafé
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.buehnen-halle.de/de/program
 URL:https://www.buehnen-halle.de/de/program
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Töne & Texte: Ein musikalisch-literarischer Abend mi
+ t KS Anke Berndt und Toni Burghard Friedrich am 25.3.2027 (laut Veranstalt
+ er)
+TRIGGER;VALUE=DATE-TIME:20261221T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:lip-lippisches-landesmuseum-20260926-ueberleben-walheimat-urmeer-ende@m
  yeventhub.de
@@ -36,6 +53,163 @@ DESCRIPTION:Sonderausstellung zu Baumaterialien.\nLaufzeit: 2.10.2026 bis 4
  .4.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.lwl-museum-hel
  lerlecht.de/de/
 URL:https://www.lwl-museum-hellerlecht.de/de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270221-happy-birthday-fuerstin-pauline@my
+ eventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T150000
+DTEND;TZID=Europe/Berlin:20270221T170000
+SUMMARY:Happy Birthday\, Fürstin Pauline!
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270227-taschenlampenfuehrung-tiere-im-dun
+ keln@myeventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T163000
+DTEND;TZID=Europe/Berlin:20270227T183000
+SUMMARY:Taschenlampenführung Tiere im Dunkeln!
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270228-fuehrung-walheimat-urmeer@myeventh
+ ub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270228T150000
+DTEND;TZID=Europe/Berlin:20270228T170000
+SUMMARY:Führung Walheimat Urmeer
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270304-walheimat-urmeer-vortrag-jurassic-
+ world-fakt-oder@myeventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270304T190000
+DTEND;TZID=Europe/Berlin:20270304T210000
+SUMMARY:„Walheimat Urmeer“ Vortrag: Jurassic World – Fakt oder Fake? 
+ Geht ein Paläontologe ins Kino…
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270307-hexenwahn-aberglaube@myeventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T150000
+DTEND;TZID=Europe/Berlin:20270307T170000
+SUMMARY:Hexenwahn & Aberglaube
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270313-licht-aus-expedition-museum@myeven
+ thub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T163000
+DTEND;TZID=Europe/Berlin:20270313T183000
+SUMMARY:Licht aus! Expedition Museum
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270314-fuehrung-walheimat-urmeer@myeventh
+ ub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270314T150000
+DTEND;TZID=Europe/Berlin:20270314T170000
+SUMMARY:Führung Walheimat Urmeer
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270318-dr-h-c-grummel-lieblingsstuecke@my
+ eventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270318T173000
+DTEND;TZID=Europe/Berlin:20270318T193000
+SUMMARY:Dr. h. c. Grummel Lieblingsstücke
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270321-mitmachfuehrung-abenteuer-steinzei
+ t@myeventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T150000
+DTEND;TZID=Europe/Berlin:20270321T170000
+SUMMARY:Mitmachführung Abenteuer Steinzeit
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270325-walheimat-urmeer-vortrag-fetzige-s
+ chaedel-und-schl@myeventhub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270325T190000
+DTEND;TZID=Europe/Berlin:20270325T210000
+SUMMARY:„Walheimat Urmeer“ Vortrag: Fetzige Schädel und schlichte Gem
+ üter – was Fossilien uns verraten können
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270328-fuehrung-walheimat-urmeer@myeventh
+ ub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270328T150000
+DTEND;TZID=Europe/Berlin:20270328T170000
+SUMMARY:Führung Walheimat Urmeer
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lip-lippisches-landesmuseum-20270404-fuehrung-walheimat-urmeer@myeventh
+ ub.de
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Berlin:20270404T150000
+DTEND;TZID=Europe/Berlin:20270404T170000
+SUMMARY:Führung Walheimat Urmeer
+LOCATION:Lippisches Landesmuseum\, Detmold
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://lippisches-landesmuseum.de/veranstaltungen/
+URL:https://lippisches-landesmuseum.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

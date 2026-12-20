@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:wob-city-galerie-20261201-einmal-zum-nordpol-und-zurueck-ende@myeventhu
  b.de
@@ -108,19 +91,6 @@ DESCRIPTION:Laut Seite 01.12. bis 24.12.2026\nLaufzeit: 15.12.2026 bis 24.1
  2.2026\nQuelle (bitte vor dem Besuch prüfen): https://www.city-galerie-wo
  lfsburg.de/events/
 URL:https://www.city-galerie-wolfsburg.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wob-designer-outlets-20261219-late-night-shopping@myeventhub.de
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Berlin:20261219T100000
-DTEND;TZID=Europe/Berlin:20261219T120000
-SUMMARY:Late Night Shopping
-LOCATION:Designer Outlets Wolfsburg\, Wolfsburg
-DESCRIPTION:Geöffnet 10 bis 21 Uhr.\nEnde: laut Quelle nicht angegeben\nQu
- elle (bitte vor dem Besuch prüfen): https://www.designeroutlets-wolfsburg
- .de/aktuelles/
-URL:https://www.designeroutlets-wolfsburg.de/aktuelles/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
