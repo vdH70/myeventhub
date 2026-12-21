@@ -349,16 +349,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fg-tivoli-20270225-2000-jan-hofer-guten-abend-meine-damen-und-herren@my
  eventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Berlin:20270225T200000
 DTEND;TZID=Europe/Berlin:20270225T220000
-SUMMARY:Jan Hofer – Guten Abend\, meine Damen und Herren!
+SUMMARY:ABGESAGT: Jan Hofer – Guten Abend\, meine Damen und Herren!
 LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
  9 Freiberg
 DESCRIPTION:Lesung im Tivoli Freiberg.\nEnde: laut Quelle nicht angegeben\n
  Quelle (bitte vor dem Besuch prüfen): https://tivoli-freiberg.de/veransta
  ltung/jan-hofer/
 URL:https://tivoli-freiberg.de/veranstaltung/jan-hofer/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Jan Hofer – Guten Abend\, meine Damen und Herren! a
+ m 25.2.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261222T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -393,15 +399,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fg-tivoli-20270305-toni-krahl-die-kinx-vom-prenzlauer-berg@myeventhub.d
  e
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Berlin:20270305T200000
 DTEND;TZID=Europe/Berlin:20270305T220000
-SUMMARY:Toni Krahl & die KINX vom Prenzlauer Berg
+SUMMARY:ABGESAGT: Toni Krahl & die KINX vom Prenzlauer Berg
 LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
  9 Freiberg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/
 URL:https://tivoli-freiberg.de/veranstaltungen/liste/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Toni Krahl & die KINX vom Prenzlauer Berg am 5.3.2027
+  (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261222T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -429,6 +441,20 @@ LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/
 URL:https://tivoli-freiberg.de/veranstaltungen/liste/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fg-tivoli-20270312-anthony-weihs-tina-tandler-und-grosse-antenne-sach@m
+ yeventhub.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+DTEND;TZID=Europe/Berlin:20270312T220000
+SUMMARY:Anthony Weihs & Tina Tandler und große Antenne Sachsen Disco-Party
+LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
+ 9 Freiberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
+URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -484,6 +510,19 @@ URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fg-tivoli-20270325-tanz-im-ballsaal-walzer-fox-mehr@myeventhub.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20270325T193000
+DTEND;TZID=Europe/Berlin:20270325T213000
+SUMMARY:Tanz im Ballsaal – Walzer\, Fox & mehr
+LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
+ 9 Freiberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
+URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fg-dom-st-marien-20270329-best-of-bach-cd-praesentation@myeventhub.de
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Berlin:20270329T160000
@@ -506,6 +545,19 @@ LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/
 URL:https://tivoli-freiberg.de/veranstaltungen/liste/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fg-tivoli-20270403-sarah-lesch-poesie-widerstand@myeventhub.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20270403T200000
+DTEND;TZID=Europe/Berlin:20270403T220000
+SUMMARY:Sarah Lesch – Poesie & Widerstand
+LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
+ 9 Freiberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
+URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/3/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -628,11 +680,38 @@ URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/4/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fg-tivoli-20270603-stefan-schwarz-das-raecht-sich-mit-sechzig@myeventhu
+ b.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20270603T200000
+DTEND;TZID=Europe/Berlin:20270603T220000
+SUMMARY:Stefan Schwarz: Das rächt sich mit Sechzig
+LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
+ 9 Freiberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/seite/4/
+URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fg-tivoli-20271001-die-ossis-ost-rock-klassik-2027@myeventhub.de
 DTSTAMP:20261125T000000Z
 DTSTART;TZID=Europe/Berlin:20271001T200000
 DTEND;TZID=Europe/Berlin:20271001T220000
 SUMMARY:Die Ossis (Ost Rock Klassik 2027)
+LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
+ 9 Freiberg
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://tivoli-freiberg.de/veranstaltungen/liste/seite/4/
+URL:https://tivoli-freiberg.de/veranstaltungen/liste/seite/4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fg-tivoli-20271016-tanz-im-ballsaal-walzer-fox-mehr@myeventhub.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20271016T200000
+DTEND;TZID=Europe/Berlin:20271016T220000
+SUMMARY:Tanz im Ballsaal – Walzer\, Fox & mehr
 LOCATION:Konzert- und Ballhaus Tivoli Freiberg\, Dr.-Külz-Straße 3\, 0959
  9 Freiberg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch

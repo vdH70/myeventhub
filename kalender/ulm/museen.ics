@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ul-museum-brot-und-kunst-20261009-vera-mercer-ende@myeventhub.de
 DTSTAMP:20261030T000000Z
@@ -81,19 +64,6 @@ DESCRIPTION:Sonderausstellung.\nLaufzeit: 27.11.2026 bis 30.5.2027\nQuelle
  (bitte vor dem Besuch prüfen): https://www.dzm-museum.de/sonderausstellun
  gen/
 URL:https://www.dzm-museum.de/sonderausstellungen/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ul-donauschwaebisches-zentralmuseum-20261220-frauen-geben-den-ton-an@my
- eventhub.de
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T140000
-DTEND;TZID=Europe/Berlin:20261220T160000
-SUMMARY:Frauen geben den Ton an
-LOCATION:Donauschwäbisches Zentralmuseum\, Schillerstraße 1\, 89077 Ulm
-DESCRIPTION:Themenführung.\nEnde: laut Quelle nicht angegeben\nQuelle (bit
- te vor dem Besuch prüfen): https://www.dzm-museum.de/veranstaltungen/
-URL:https://www.dzm-museum.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

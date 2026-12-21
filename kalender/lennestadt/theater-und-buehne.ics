@@ -10,38 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VEVENT
-UID:le-elspe-festival-20261220-dinnershow-2026-das-gold-der-weihnacht@myeve
- nthub.de
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T170000
-DTEND;TZID=Europe/Berlin:20261220T190000
-SUMMARY:Dinnershow 2026: Das Gold der Weihnacht
-LOCATION:Elspe Festival (Naturbühne)\, Zur Naturbühne 1\, 57368 Lennestad
- t
-DESCRIPTION:Weihnachtliche Dinnershow in der Elspe-Festival-Halle.\nEnde: l
- aut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https:/
- /www.elspe.de/events/dinnershow-2026-das-gold-der-weihnacht
-URL:https://www.elspe.de/events/dinnershow-2026-das-gold-der-weihnacht
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:le-elspe-festival-20270626-karl-may-festspiele-2027-der-oelprinz-beginn
  @myeventhub.de

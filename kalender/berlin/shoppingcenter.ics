@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:b-linden-center-20261128-weihnachtszauber-im-linden-center-ende@myevent
  hub.de
@@ -162,77 +145,6 @@ DESCRIPTION:Geschenkeinpack-Aktion im Center.\nLaufzeit: 17.12.2026 bis 24.
  12.2026\nQuelle (bitte vor dem Besuch prüfen): https://www.linden-center-
  berlin.de/news-und-events/
 URL:https://www.linden-center-berlin.de/news-und-events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b-gesundbrunnen-center-20261220-verkaufsoffener-sonntag@myeventhub.de
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T130000
-DTEND;TZID=Europe/Berlin:20261220T150000
-SUMMARY:Verkaufsoffener Sonntag
-LOCATION:Gesundbrunnen-Center\, Badstraße 4\, 13357 Berlin
-DESCRIPTION:Shopping-Sonntag mit Aktionen im Gesundbrunnen-Center\, 13–18
-  Uhr.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch pr
- üfen): https://www.gesundbrunnen-center.de/events/eure-shopping-sonntage-
- 2026-e54776/
-URL:https://www.gesundbrunnen-center.de/events/eure-shopping-sonntage-2026-
- e54776/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b-linden-center-20261220-shoppen-am-sonntag@myeventhub.de
-DTSTAMP:20261216T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T130000
-DTEND;TZID=Europe/Berlin:20261220T150000
-SUMMARY:Shoppen am Sonntag
-LOCATION:Linden-Center\, Prerower Platz 1\, 13051 Berlin
-DESCRIPTION:Geöffnet 13 bis 18 Uhr.\nEnde: laut Quelle nicht angegeben\nQu
- elle (bitte vor dem Besuch prüfen): https://www.linden-center-berlin.de/n
- ews-und-events/
-URL:https://www.linden-center-berlin.de/news-und-events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b-mall-of-berlin-20261220-verkaufsoffener-sonntag@myeventhub.de
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T130000
-DTEND;TZID=Europe/Berlin:20261220T150000
-SUMMARY:Verkaufsoffener Sonntag
-LOCATION:Mall of Berlin\, Leipziger Platz 12\, 10117 Berlin
-DESCRIPTION:Laut Seite 13 bis 19 Uhr.\nEnde: laut Quelle nicht angegeben\nQ
- uelle (bitte vor dem Besuch prüfen): https://www.mallofberlin.de/events
-URL:https://www.mallofberlin.de/events
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b-ring-center-20261220-spanische-klaenge-vom-gitarrenduo@myeventhub.de
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T130000
-DTEND;TZID=Europe/Berlin:20261220T150000
-SUMMARY:Spanische Klänge vom Gitarrenduo
-LOCATION:Ring-Center\, Frankfurter Allee 113-117\, 10365 Berlin
-DESCRIPTION:Gitarrenduo spielt spanische Musik\, 13–17 Uhr.\nEnde: laut Q
- uelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.
- ring-center.de/events/entspanntes-sonntags-shopping-und-weihnachtszauber-e
- 57314/
-URL:https://www.ring-center.de/events/entspanntes-sonntags-shopping-und-wei
- hnachtszauber-e57314/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b-ring-center-20261220-verkaufsoffener-sonntag-mit-besuch-vom-weihnacht
- sm@myeventhub.de
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T130000
-DTEND;TZID=Europe/Berlin:20261220T150000
-SUMMARY:Verkaufsoffener Sonntag mit Besuch vom Weihnachtsmann
-LOCATION:Ring-Center\, Frankfurter Allee 113-117\, 10365 Berlin
-DESCRIPTION:Geschäfte sonntags geöffnet\, der Weihnachtsmann kommt\, 13
- –18 Uhr.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuc
- h prüfen): https://www.ring-center.de/events/entspanntes-sonntags-shoppin
- g-und-weihnachtszauber-e57314/
-URL:https://www.ring-center.de/events/entspanntes-sonntags-shopping-und-wei
- hnachtszauber-e57314/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

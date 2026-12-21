@@ -10,30 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:tr-mergener-hof-20261219-lust-beginn@myeventhub.de
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Beginn: Lust
-LOCATION:Mergener Hof\, Rindertanzstraße 4\, 54290 Trier
-DESCRIPTION:Laufzeit: 19.12.2026 bis 20.12.2026\nQuelle (bitte vor dem Besu
- ch prüfen): https://mjctrier.de/events/liste/seite/2/
-URL:https://mjctrier.de/events/liste/seite/2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-mergener-hof-20261219-lust-ende@myeventhub.de
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Letzter Tag: Lust
-LOCATION:Mergener Hof\, Rindertanzstraße 4\, 54290 Trier
-DESCRIPTION:Laufzeit: 19.12.2026 bis 20.12.2026\nQuelle (bitte vor dem Besu
- ch prüfen): https://mjctrier.de/events/liste/seite/2/
-URL:https://mjctrier.de/events/liste/seite/2/
-TRANSP:TRANSPARENT
-END:VEVENT
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:tr-metropolis-20261223-christmas-party-coming-home-mit-dj-hamid@myevent
  hub.de
@@ -81,6 +74,30 @@ LOCATION:Metropolis\, Gerty-Spies-Straße 4\, 54290 Trier
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://metropolis-club.
  de/
 URL:https://metropolis-club.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-mergener-hof-20270115-porta-pulse@myeventhub.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T223000
+DTEND;TZID=Europe/Berlin:20270116T003000
+SUMMARY:Porta Pulse
+LOCATION:Mergener Hof\, Rindertanzstraße 4\, 54290 Trier
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://mjctrier.de/events/
+URL:https://mjctrier.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-mergener-hof-20270116-trash-pop-party@myeventhub.de
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Berlin:20270116T230000
+DTEND;TZID=Europe/Berlin:20270117T010000
+SUMMARY:Trash Pop Party
+LOCATION:Mergener Hof\, Rindertanzstraße 4\, 54290 Trier
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://mjctrier.de/events/
+URL:https://mjctrier.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

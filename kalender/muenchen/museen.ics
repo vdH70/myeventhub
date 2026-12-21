@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:m-sammlung-schack-20211020-spitzentreffen-werke-der-neuen-pinakothek-in
  -der-s-ende@myeventhub.de
@@ -408,20 +391,6 @@ DESCRIPTION:Sonderausstellung\; laut Seite Mo–Fr 10–20 Uhr.\nLaufzeit:
  2.12.2026 bis 30.4.2027\nQuelle (bitte vor dem Besuch prüfen): https://ww
  w.abgussmuseum.de/
 URL:https://www.abgussmuseum.de/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:m-alte-pinakothek-20261220-30-minuten-1-werk@myeventhub.de
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Berlin:20261220T133000
-DTEND;TZID=Europe/Berlin:20261220T153000
-SUMMARY:30 Minuten | 1 Werk
-LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
-DESCRIPTION:Kurzführung zu einem Werk in der Ausstellung.\nEnde: laut Quel
- le nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.pin
- akothek.de/de/ausstellung/das-schlaraffenland-und-seine-erwerbsgeschichte
-URL:https://www.pinakothek.de/de/ausstellung/das-schlaraffenland-und-seine-
- erwerbsgeschichte
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
