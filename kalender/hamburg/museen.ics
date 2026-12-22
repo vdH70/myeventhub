@@ -10,6 +10,55 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hh-markk-20211217-benin-geraubte-geschichte-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Letzter Tag: Benin. Geraubte Geschichte
+LOCATION:MARKK – Museum am Rothenbaum. Kulturen und Künste der Welt\, Ro
+ thenbaumchaussee 64\, 20148 Hamburg
+DESCRIPTION:Die Benin-Sammlung des MARKK und die Folgen der britischen Bese
+ tzung des Königreichs Benin 1897.\nLaufzeit: 17.12.2021 bis 27.6.2027\nQu
+ elle (bitte vor dem Besuch prüfen): https://markk-hamburg.de/ausstellunge
+ n/benin-geraubte-geschichte/
+URL:https://markk-hamburg.de/ausstellungen/benin-geraubte-geschichte/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-markk-20240906-pippis-papa-und-eine-wirklich-wahre-geschichte-aus-de
+ m-pazif-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Letzter Tag: Pippis Papa und eine wirklich wahre Geschichte aus dem
+  Pazifik
+LOCATION:MARKK – Museum am Rothenbaum. Kulturen und Künste der Welt\, Ro
+ thenbaumchaussee 64\, 20148 Hamburg
+DESCRIPTION:Die wahre Geschichte hinter Pippi Langstrumpfs Vater und der de
+ utsche Kolonialismus im Pazifik.\nLaufzeit: 6.9.2024 bis 27.6.2027\nQuelle
+  (bitte vor dem Besuch prüfen): https://markk-hamburg.de/ausstellungen/pi
+ ppis-papa/
+URL:https://markk-hamburg.de/ausstellungen/pippis-papa/
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:hh-mkg-20250801-xuly-bet-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -52,6 +101,21 @@ URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/skulptural
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hh-markk-20260605-bilderechos-aus-peru-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Letzter Tag: Bilderechos aus Peru
+LOCATION:MARKK – Museum am Rothenbaum. Kulturen und Künste der Welt\, Ro
+ thenbaumchaussee 64\, 20148 Hamburg
+DESCRIPTION:Historische Fotografien und Tonaufnahmen von Hans Heinrich Brü
+ ning mit zeitgenössischen peruanischen Perspektiven.\nLaufzeit: 5.6.2026 
+ bis 27.6.2027\nQuelle (bitte vor dem Besuch prüfen): https://markk-hambur
+ g.de/ausstellungen/bilderechos-aus-peru/
+URL:https://markk-hamburg.de/ausstellungen/bilderechos-aus-peru/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hh-mkg-20260605-sara-sallam-fuersorge-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -62,6 +126,23 @@ LOCATION:Museum für Kunst und Gewerbe Hamburg (MK&G)\, Steintorplatz\, 200
 DESCRIPTION:Laufzeit: 5.6.2026 bis 10.1.2027\nQuelle (bitte vor dem Besuch 
  prüfen): https://www.mkg-hamburg.de/ausstellungen
 URL:https://www.mkg-hamburg.de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-imm-20260806-heroes-of-the-sea-die-meere-schuetzen-ende@myeventhub.d
+ e
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Letzter Tag: Heroes of the Sea – die Meere schützen
+LOCATION:Internationales Maritimes Museum Hamburg\, Kaispeicher B\, Koreast
+ raße 1\, 20457 Hamburg
+DESCRIPTION:Sonderausstellung auf Deck 7 mit Fotografien von York Hovest zu
+ m Meeresschutz.\nLaufzeit: 6.8.2026 bis 31.12.2026\nQuelle (bitte vor dem 
+ Besuch prüfen): https://imm-hamburg.de/sonderausstellung/heroes-of-the-se
+ a-die-meere-schuetzen/
+URL:https://imm-hamburg.de/sonderausstellung/heroes-of-the-sea-die-meere-sc
+ huetzen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -77,6 +158,24 @@ DESCRIPTION:Erste Einzelausstellung der US-amerikanischen Künstlerin in De
  10.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.hamburger-ku
  nsthalle.de/de/ausstellungen/carrie-yamaoka
 URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/carrie-yamaoka
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-markk-20260828-zuschreibung-juedisch-fragen-an-die-geschichte-des-ma
+ rkk-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Letzter Tag: Zuschreibung: Jüdisch – Fragen an die Geschichte de
+ s MARKK
+LOCATION:MARKK – Museum am Rothenbaum. Kulturen und Künste der Welt\, Ro
+ thenbaumchaussee 64\, 20148 Hamburg
+DESCRIPTION:Jüdische Kulturgüter in den Sammlungen des MARKK und ihre Sam
+ mlungsgeschichten.\nLaufzeit: 28.8.2026 bis 27.6.2027\nQuelle (bitte vor d
+ em Besuch prüfen): https://markk-hamburg.de/ausstellungen/zuschreibung-ju
+ edisch-fragen-an-die-geschichte-des-markk/
+URL:https://markk-hamburg.de/ausstellungen/zuschreibung-juedisch-fragen-an-
+ die-geschichte-des-markk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -111,6 +210,24 @@ DESCRIPTION:Sonderausstellung im Galerieraum des Brahms-Museums.\nLaufzeit:
  usstellung.php
 URL:https://www.komponistenquartier.de/de/ausstellungen/2026_Luise_Reichard
  t_Sonderausstellung.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20260927-speicherstadtrundgang-1100-ende@myevent
+ hub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Letzter Tag: Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt\, ca. 90 Minuten\, Treffpunkt 
+ im Museum\; Anmeldung empfohlen.\nLaufzeit: 27.9.2026 bis 31.12.2026\nTerm
+ ine laut Veranstalter: sonntags 11 Uhr (ganzjährig)\nPreis: 15\,- Euro / 
+ erm. 12\,- Euro / Kinder 8\,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem Be
+ such prüfen): https://speicherstadtmuseum.de/oeffentliche-fuehrungen/spei
+ cherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -316,6 +433,21 @@ URL:https://www.mkg-hamburg.de/ausstellungen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hh-ernst-barlach-haus-20261025-joachim-ringelnatz-es-hat-sich-selbst-au
+ s-mir-gema-ende@myeventhub.de
+DTSTAMP:20261025T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Letzter Tag: Joachim Ringelnatz »Es hat sich selbst aus mir gemalt
+ «
+LOCATION:Ernst Barlach Haus\, Baron-Voght-Straße 50a (Jenischpark)\, 22609
+  Hamburg
+DESCRIPTION:Laufzeit: 25.10.2026 bis 7.2.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.barlach-haus.de/ausstellungen/joachim-ringelnatz/
+URL:https://www.barlach-haus.de/ausstellungen/joachim-ringelnatz/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hh-waelderhaus-20261028-naturraeume-bilder-und-objekte-von-manuela-mord
  hor-ende@myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -422,6 +554,138 @@ DESCRIPTION:Laufzeit: 30.11.2026 bis 8.1.2027\nPreis: Der Eintritt ist frei
  .\nQuelle (bitte vor dem Besuch prüfen): https://stadthaus.gedenkstaetten
  -hamburg.de/de/veranstaltungen
 URL:https://stadthaus.gedenkstaetten-hamburg.de/de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20261226-speicherstadtrundgang-1500@myeventhub.d
+ e
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261226T150000
+DTEND;TZID=Europe/Berlin:20261226T170000
+SUMMARY:Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt mit Museumsführung\, ca. 90 M
+ inuten\; Anmeldung empfohlen (Zusatztermin zwischen den Jahren).\nEnde: la
+ ut Quelle nicht angegeben\nPreis: 15\,- Euro / erm. 12\,- Euro / Kinder 8\
+ ,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem Besuch prüfen): https://spei
+ cherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20261230-speicherstadtrundgang-1500@myeventhub.d
+ e
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261230T150000
+DTEND;TZID=Europe/Berlin:20261230T170000
+SUMMARY:Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt mit Museumsführung\, ca. 90 M
+ inuten\; Anmeldung empfohlen (Zusatztermin zwischen den Jahren).\nEnde: la
+ ut Quelle nicht angegeben\nPreis: 15\,- Euro / erm. 12\,- Euro / Kinder 8\
+ ,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem Besuch prüfen): https://spei
+ cherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20261231-speicherstadtrundgang-1300@myeventhub.d
+ e
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T130000
+DTEND;TZID=Europe/Berlin:20261231T150000
+SUMMARY:Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt mit Museumsführung\, ca. 90 M
+ inuten\; Anmeldung empfohlen (Zusatztermin zwischen den Jahren).\nEnde: la
+ ut Quelle nicht angegeben\nPreis: 15\,- Euro / erm. 12\,- Euro / Kinder 8\
+ ,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem Besuch prüfen): https://spei
+ cherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20270102-speicherstadtrundgang-1500@myeventhub.d
+ e
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270102T150000
+DTEND;TZID=Europe/Berlin:20270102T170000
+SUMMARY:Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt mit Museumsführung\, ca. 90 M
+ inuten\; Anmeldung empfohlen (Zusatztermin zwischen den Jahren).\nEnde: la
+ ut Quelle nicht angegeben\nPreis: 15\,- Euro / erm. 12\,- Euro / Kinder 8\
+ ,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem Besuch prüfen): https://spei
+ cherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20270103-speicherstadtrundgang-1100-beginn@myeve
+ nthub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Beginn: Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt\, ca. 90 Minuten\, Treffpunkt 
+ im Museum\; Anmeldung empfohlen. Fortsetzung für Jan.–März 2027 (endDa
+ te = Ende des Erfassungszeitraums).\nLaufzeit: 3.1.2027 bis 31.3.2027\nTer
+ mine laut Veranstalter: sonntags 11 Uhr (ganzjährig)\nPreis: 15\,- Euro /
+  erm. 12\,- Euro / Kinder 8\,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem B
+ esuch prüfen): https://speicherstadtmuseum.de/oeffentliche-fuehrungen/spe
+ icherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-speicherstadtmuseum-20270103-speicherstadtrundgang-1100-ende@myevent
+ hub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Letzter Tag: Speicherstadtrundgang
+LOCATION:Speicherstadtmuseum\, Am Sandtorkai 36\, 20457 Hamburg
+DESCRIPTION:Rundgang durch die Speicherstadt\, ca. 90 Minuten\, Treffpunkt 
+ im Museum\; Anmeldung empfohlen. Fortsetzung für Jan.–März 2027 (endDa
+ te = Ende des Erfassungszeitraums).\nLaufzeit: 3.1.2027 bis 31.3.2027\nTer
+ mine laut Veranstalter: sonntags 11 Uhr (ganzjährig)\nPreis: 15\,- Euro /
+  erm. 12\,- Euro / Kinder 8\,50 Euro (6-13 Jahre)\nQuelle (bitte vor dem B
+ esuch prüfen): https://speicherstadtmuseum.de/oeffentliche-fuehrungen/spe
+ icherstadtrundgaenge.html
+URL:https://speicherstadtmuseum.de/oeffentliche-fuehrungen/speicherstadtrun
+ dgaenge.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-ernst-barlach-haus-20270221-weltumarmung-beginn@myeventhub.de
+DTSTAMP:20261025T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Beginn: Weltumarmung
+LOCATION:Ernst Barlach Haus\, Baron-Voght-Straße 50a (Jenischpark)\, 22609
+  Hamburg
+DESCRIPTION:Laufzeit: 21.2.2027 bis 6.6.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.barlach-haus.de/
+URL:https://www.barlach-haus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-ernst-barlach-haus-20270221-weltumarmung-ende@myeventhub.de
+DTSTAMP:20261025T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Letzter Tag: Weltumarmung
+LOCATION:Ernst Barlach Haus\, Baron-Voght-Straße 50a (Jenischpark)\, 22609
+  Hamburg
+DESCRIPTION:Laufzeit: 21.2.2027 bis 6.6.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.barlach-haus.de/
+URL:https://www.barlach-haus.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

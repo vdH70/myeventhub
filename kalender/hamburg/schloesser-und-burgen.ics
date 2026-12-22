@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:hh-schloss-bergedorf-20261014-zwischen-zeiten-dongmei-lisowski-ende@mye
  venthub.de
@@ -23,6 +40,135 @@ DESCRIPTION:Kunstausstellung im Schloss Bergedorf.\nLaufzeit: 14.10.2026 bi
  r-museumslandschaft.de/ausstellungen/zwischen-zeiten
 URL:https://www.bergedorfer-museumslandschaft.de/ausstellungen/zwischen-zei
  ten
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20261223-ken-norris-ulf-meyer-conversations@myeventhub.de
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Berlin:20261223T203000
+DTEND;TZID=Europe/Berlin:20261223T223000
+SUMMARY:Ken Norris & Ulf Meyer »Conversations«
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Sonderausgabe als Quartett.\nEinlass 19:00\, Beginn 20:30 Uhr\n
+ Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): 
+ https://www.birdlandhamburg.de/dezember/
+URL:https://www.birdlandhamburg.de/dezember/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20261228-matti-klein-soul-trio@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20261228T203000
+DTEND;TZID=Europe/Berlin:20261228T223000
+SUMMARY:Matti Klein Soul Trio
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Soul-Jazz\, Album »Bouncin' In Bubbleverse«.\nEinlass 19:00\,
+  Beginn 20:30 Uhr\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor de
+ m Besuch prüfen): https://www.birdlandhamburg.de/dezember/
+URL:https://www.birdlandhamburg.de/dezember/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20261230-the-rockhouse-brothers@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20261230T203000
+DTEND;TZID=Europe/Berlin:20261230T223000
+SUMMARY:The Rockhouse Brothers
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Rockabilly Special.\nEinlass 19:00\, Beginn 20:30 Uhr\nEnde: la
+ ut Quelle nicht angegeben\nTickets: https://www.tixforgigs.com/Event/76123
+ ?af=po4qmxb9e7bs&saf=0thp91i\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.birdlandhamburg.de/dezember/
+URL:https://www.birdlandhamburg.de/dezember/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20270108-jann-klose-the-future-trap-album-release-show@myev
+ enthub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T203000
+DTEND;TZID=Europe/Berlin:20270108T223000
+SUMMARY:Jann Klose – »The Future Trap« Album Release Show
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Einlass 19:00\, Beginn 20:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nTickets: https://www.tixforgigs.com/Event/75418?af=po4qmxb9e7bs&saf=
+ s9w5k88\nQuelle (bitte vor dem Besuch prüfen): https://www.birdlandhambur
+ g.de/januar/
+URL:https://www.birdlandhamburg.de/januar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20270115-antoine-villoutreix-radio-liberte@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T203000
+DTEND;TZID=Europe/Berlin:20270115T223000
+SUMMARY:Antoine Villoutreix – »Radio Liberté«
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Französischer Singer-Songwriter zwischen Chanson\, Pop\, Jazz 
+ und Folk.\nEinlass 19:00\, Beginn 20:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nTickets: https://www.tixforgigs.com/Event/75367?af=po4qmxb9e7bs&saf=
+ h1cg9na\nQuelle (bitte vor dem Besuch prüfen): https://www.birdlandhambur
+ g.de/januar/
+URL:https://www.birdlandhamburg.de/januar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20270129-caro-trischler-trio@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T203000
+DTEND;TZID=Europe/Berlin:20270129T223000
+SUMMARY:Caro Trischler Trio
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Jazz\, Bossa Nova und Folk auf Englisch und Portugiesisch.\nEin
+ lass 19:00\, Beginn 20:30 Uhr\nEnde: laut Quelle nicht angegeben\nTickets:
+  https://www.tixforgigs.com/Event/76386?af=po4qmxb9e7bs&saf=0ja5a0c\nQuell
+ e (bitte vor dem Besuch prüfen): https://www.birdlandhamburg.de/januar/
+URL:https://www.birdlandhamburg.de/januar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-haw-berliner-tor-20270223-open-campus@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270223T090000
+DTEND;TZID=Europe/Berlin:20270223T110000
+SUMMARY:Open Campus
+LOCATION:HAW Hamburg\, Campus Berliner Tor\, Berliner Tor 5\, 20099 Hamburg
+DESCRIPTION:Studieninformationstag der HAW Hamburg\, 9–15 Uhr\, am Campus
+  Berliner Tor (Gebäude BT5)\; keine Anmeldung erforderlich.\nEnde: laut Q
+ uelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.
+ haw-hamburg.de/open-campus/
+URL:https://www.haw-hamburg.de/open-campus/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-universitaet-hamburg-20270223-unitag@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Unitag der Universität Hamburg
+LOCATION:Universität Hamburg (Hauptgebäude/Campus)\, Edmund-Siemers-Allee
+  1\, 20146 Hamburg
+DESCRIPTION:Studieninformationstag der Universität Hamburg mit Infostände
+ n\, Vorträgen und Workshops zu den Studiengängen für Studieninteressier
+ te (u. a. Schülerinnen und Schüler der Klassen 11–13).\nQuelle (bitte 
+ vor dem Besuch prüfen): https://www.unitag.uni-hamburg.de/
+URL:https://www.unitag.uni-hamburg.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-birdland-20270320-kruse-brown-haberkamp-schulte-quartett@myeventhub.
+ de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T203000
+DTEND;TZID=Europe/Berlin:20270320T223000
+SUMMARY:Kruse-Brown-Haberkamp-Schulte Quartett
+LOCATION:Birdland\, Gärtnerstraße 122\, 20253 Hamburg
+DESCRIPTION:Modern Jazz (Saturday Night Live Jazz)\; erste Deutschlandtour 
+ des neuen Quartetts.\nEinlass 19:00\, Beginn 20:30 Uhr\nEnde: laut Quelle 
+ nicht angegeben\nTickets: https://www.tixforgigs.com/Event/75825?af=po4qmx
+ b9e7bs&saf=gwmyh0h\nQuelle (bitte vor dem Besuch prüfen): https://www.bir
+ dlandhamburg.de/m%C3%A4rz/
+URL:https://www.birdlandhamburg.de/m%C3%A4rz/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
