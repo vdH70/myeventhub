@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theater & Bühne in Wernigerode · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hz-kik-20270130-30th-traditional-irish-folk-night@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T200000
+DTEND;TZID=Europe/Berlin:20270130T220000
+SUMMARY:30th Traditional Irish Folk Night
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/30th-traditional-iri
+ sh-folk-night
+URL:https://www.wernigerode-tourismus.de/event/30th-traditional-irish-folk-
+ night
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20270227-ben-becker@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T200000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:Ben Becker liest T.C. Boyle: No Way Home
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/ben-becker
+URL:https://www.wernigerode-tourismus.de/event/ben-becker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20270304-tarzan-das-musical@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270304T160000
+DTEND;TZID=Europe/Berlin:20270304T180000
+SUMMARY:Tarzan – das Musical
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/tarzan-das-musical
+URL:https://www.wernigerode-tourismus.de/event/tarzan-das-musical
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20270330-adele-the-show-from-london@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270330T190000
+DTEND;TZID=Europe/Berlin:20270330T210000
+SUMMARY:ABGESAGT: Adele – The Show from London
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/adele-the-show-from-
+ london
+URL:https://www.wernigerode-tourismus.de/event/adele-the-show-from-london
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Adele – The Show from London am 30.3.2027 (laut Ver
+ anstalter)
+TRIGGER;VALUE=DATE-TIME:20261223T170000Z
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20270416-keimzeit@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270416T200000
+DTEND;TZID=Europe/Berlin:20270416T220000
+SUMMARY:Keimzeit – Ach\, die Menschen
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/keimzeit
+URL:https://www.wernigerode-tourismus.de/event/keimzeit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20270424-tabaluga-und-lilli@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270424T170000
+DTEND;TZID=Europe/Berlin:20270424T190000
+SUMMARY:Tabaluga und Lilli – Das drachenstarke Musical für die ganze Fam
+ ilie
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/tabaluga-und-lilli
+URL:https://www.wernigerode-tourismus.de/event/tabaluga-und-lilli
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20270926-bernhard-brink@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20270926T160000
+DTEND;TZID=Europe/Berlin:20270926T180000
+SUMMARY:Bernhard Brink – Danke für die Zeit!
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/bernhard-brink
+URL:https://www.wernigerode-tourismus.de/event/bernhard-brink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20271002-katrin-weber-fast-wie-im-kino@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20271002T193000
+DTEND;TZID=Europe/Berlin:20271002T213000
+SUMMARY:Katrin Weber – Fast wie im Kino
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/katrin-weber-fast-wi
+ e-im-kino
+URL:https://www.wernigerode-tourismus.de/event/katrin-weber-fast-wie-im-kin
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20271114-die-grosse-heinz-erhardt-show@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20271114T150000
+DTEND;TZID=Europe/Berlin:20271114T170000
+SUMMARY:Die große Heinz-Erhardt-Show – Das Musical über den unvergessen
+ en Schelm
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/die-grosse-heinz-erh
+ ardt-show
+URL:https://www.wernigerode-tourismus.de/event/die-grosse-heinz-erhardt-sho
+ w
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hz-kik-20271114-loriot@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Berlin:20271114T200000
+DTEND;TZID=Europe/Berlin:20271114T220000
+SUMMARY:Loriot – Weihnachten? Ach was?
+LOCATION:Harzer Kultur- und Kongresszentrum\, Albert-Bartels-Straße\, 3885
+ 5 Wernigerode
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.wernigerode-tourismus.de/event/loriot
+URL:https://www.wernigerode-tourismus.de/event/loriot
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
