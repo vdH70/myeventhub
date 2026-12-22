@@ -304,20 +304,6 @@ URL:https://www.stern-center-potsdam.de/news-und-events/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b-wuehlmaeuse-20261221-2000-ingo-appelt-maenner-nerven-stark@myeventhub
- .de
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Berlin:20261221T200000
-DTEND;TZID=Europe/Berlin:20261221T220000
-SUMMARY:ABGESAGT: Ingo Appelt: Männer nerven stark
-LOCATION:Die Wühlmäuse\, Pommernallee 2-4\, 14052 Berlin
-DESCRIPTION:Kabarett und Comedy in den Wühlmäusen am Theodor-Heuss-Platz.
- \nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen)
- : https://wuehlmaeuse.de/veranstaltungen/?month=DE26
-URL:https://wuehlmaeuse.de/veranstaltungen/?month=DE26
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b-wuehlmaeuse-20261222-1400-linus-faber-eine-magische-elfenmission@myev
  enthub.de
 DTSTAMP:20261220T000000Z
@@ -361,15 +347,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:p-hans-otto-theater-20261222-1800-serotonin@myeventhub.de
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20261222T180000
 DTEND;TZID=Europe/Berlin:20261222T200000
-SUMMARY:Serotonin
+SUMMARY:ABGESAGT: Serotonin
 LOCATION:Reithalle
 DESCRIPTION:Vorstellung im Hans Otto Theater in der Reithalle an der Schiff
  bauergasse.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
  ch prüfen): https://www.hansottotheater.de/spielplan/
 URL:https://www.hansottotheater.de/spielplan/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Serotonin am 22.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261222T150000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -139,15 +139,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:p-hans-otto-theater-20261222-1800-serotonin@myeventhub.de
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20261222T180000
 DTEND;TZID=Europe/Berlin:20261222T200000
-SUMMARY:Serotonin
+SUMMARY:ABGESAGT: Serotonin
 LOCATION:Reithalle
 DESCRIPTION:Vorstellung im Hans Otto Theater in der Reithalle an der Schiff
  bauergasse.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
  ch prüfen): https://www.hansottotheater.de/spielplan/
 URL:https://www.hansottotheater.de/spielplan/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Serotonin am 22.12.2026 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261222T150000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +434,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:p-lindenpark-20261231-2100-silvester-sause-2026@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20261231T210000
 DTEND;TZID=Europe/Berlin:20261231T230000
 SUMMARY:Silvester Sause 2026

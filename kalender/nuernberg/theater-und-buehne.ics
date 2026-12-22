@@ -350,15 +350,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:n-burgtheater-20270122-matthias-reuter-wenne-dir-nicht-sofort-ein-eis-k
  au@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20270122T200000
 DTEND;TZID=Europe/Berlin:20270122T220000
-SUMMARY:Matthias Reuter: Wenne Dir nicht sofort ein Eis kaufst\, dann kriss
- e keine Pommes!
+SUMMARY:ABGESAGT: Matthias Reuter: Wenne Dir nicht sofort ein Eis kaufst\, 
+ dann krisse keine Pommes!
 LOCATION:Nürnberger Burgtheater\, Füll 13\, 90403 Nürnberg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://burgtheater.de/spielplan
 URL:https://burgtheater.de/spielplan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Matthias Reuter: Wenne Dir nicht sofort ein Eis kaufs
+ t\, dann krisse keine Pommes! am 22.1.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261223T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -423,12 +429,6 @@ LOCATION:Theater rote Bühne\, Vordere Cramergasse 11\, 90478 Nürnberg
 DESCRIPTION:Gangster-Revue der roten Bühne.\nEnde: laut Quelle nicht angeg
  eben\nQuelle (bitte vor dem Besuch prüfen): https://www.rote-buehne.de/
 URL:https://www.rote-buehne.de/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ABGESAGT: Al Capone – Bösewicht wider Willen am 24.1.2027 (l
- aut Veranstalter)
-TRIGGER;VALUE=DATE-TIME:20261221T170000Z
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -821,6 +821,18 @@ URL:https://burgtheater.de/spielplan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:n-gutmann-dutzendteich-20270310-31-nuernberger-lachnacht@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:31. Nürnberger Lachnacht
+LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
+ utzendteich.de/news/kabarett-konzert.html
+URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:n-burgtheater-20270311-mathias-tretter-souveraen@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270311T200000
@@ -1169,6 +1181,18 @@ URL:https://www.rote-buehne.de/spielplan/m%C3%A4rz-juni-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:n-gutmann-dutzendteich-20270411-fischer-jung@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Fischer & Jung
+LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
+ utzendteich.de/news/kabarett-konzert.html
+URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:n-burgtheater-20270416-quichotte-guter-dinge@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270416T200000
@@ -1502,6 +1526,18 @@ URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:n-gutmann-dutzendteich-20271007-gruenwald-band@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Grünwald & Band
+LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
+ utzendteich.de/news/kabarett-konzert.html
+URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:n-gutmann-dutzendteich-20271017-matthias-egersdoerfer-martin-puntigam-e
  rloesung@myeventhub.de
 DTSTAMP:20261107T000000Z
@@ -1579,6 +1615,18 @@ URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:n-gutmann-dutzendteich-20271111-robert-palfrader@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Robert Palfrader
+LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
+ utzendteich.de/news/kabarett-konzert.html
+URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:n-gutmann-dutzendteich-20271116-constanze-lindner-kiosk-wahnsinn-to-go@
  myeventhub.de
 DTSTAMP:20261107T000000Z
@@ -1643,6 +1691,18 @@ URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:n-gutmann-dutzendteich-20271227-ein-abend-mit-loriot@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Ein Abend mit Loriot
+LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
+ utzendteich.de/news/kabarett-konzert.html
+URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:n-gutmann-dutzendteich-20280108-stefan-danziger@myeventhub.de
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20280108
@@ -1687,6 +1747,18 @@ DTSTAMP:20261107T000000Z
 DTSTART;VALUE=DATE:20280219
 DTEND;VALUE=DATE:20280220
 SUMMARY:Michael Altinger: Neues Programm
+LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
+ utzendteich.de/news/kabarett-konzert.html
+URL:https://www.gutmann-am-dutzendteich.de/news/kabarett-konzert.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:n-gutmann-dutzendteich-20281021-mathias-kellner@myeventhub.de
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281022
+SUMMARY:Mathias Kellner
 LOCATION:Gutmann am Dutzendteich\, Bayernstraße 150\, 90478 Nürnberg
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.gutmann-am-d
  utzendteich.de/news/kabarett-konzert.html

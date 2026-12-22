@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wob-planetarium-20270102-1900-queen-heaven-the-original@myeventhub.de
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20270102T190000
 DTEND;TZID=Europe/Berlin:20270102T210000
 SUMMARY:Queen Heaven – The Original
@@ -43,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wob-planetarium-20270103-pink-floyd-the-dark-side-of-the-moon-the-offic
  ial@myeventhub.de
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20270103T173000
 DTEND;TZID=Europe/Berlin:20270103T193000
 SUMMARY:Pink Floyd: The Dark Side Of The Moon | The Official Planetarium Ex
@@ -83,15 +83,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wob-congresspark-20270312-k-pop-showdown@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20270312T180000
 DTEND;TZID=Europe/Berlin:20270312T200000
-SUMMARY:K-POP Showdown
+SUMMARY:ABGESAGT: K-POP Showdown
 LOCATION:CongressPark Wolfsburg\, Heinrich-Heine-Straße\, 38440 Wolfsburg
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://congresspark-wolfsburg.de/fur-besucher/veranstaltungska
  lender/
 URL:https://congresspark-wolfsburg.de/fur-besucher/veranstaltungskalender/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: K-POP Showdown am 12.3.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261223T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
