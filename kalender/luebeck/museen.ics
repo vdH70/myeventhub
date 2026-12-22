@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:hl-museum-natur-umwelt-20261002-kristallmagie-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -102,6 +119,66 @@ LOCATION:Europäisches Hansemuseum\, An der Untertrave 1\, 23552 Lübeck
 DESCRIPTION:Laufzeit: 9.10.2026 bis 31.10.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.hansemuseum.eu/ausstellung/lets-play-mittelalter/
 URL:https://www.hansemuseum.eu/ausstellung/lets-play-mittelalter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hl-kolk17-20261222-1600-troll-weihnacht@myeventhub.de
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261222T160000
+DTEND;TZID=Europe/Berlin:20261222T180000
+SUMMARY:Troll-Weihnacht
+LOCATION:KOLK 17 Figurentheater & Museum\, Kolk 14\, 23552 Lübeck
+DESCRIPTION:Weihnachtliches Figurentheater des KOBALT Figurentheaters\, 4 b
+ is 8 Jahre.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
+ ch prüfen): https://kolk17.de/de/figurentheater/spielplan/spielplan-novem
+ ber-dezember-2026/troll-weihnacht
+URL:https://kolk17.de/de/figurentheater/spielplan/spielplan-november-dezemb
+ er-2026/troll-weihnacht
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hl-kolk17-20261223-1600-troll-weihnacht@myeventhub.de
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261223T160000
+DTEND;TZID=Europe/Berlin:20261223T180000
+SUMMARY:Troll-Weihnacht
+LOCATION:KOLK 17 Figurentheater & Museum\, Kolk 14\, 23552 Lübeck
+DESCRIPTION:Weihnachtliches Figurentheater des KOBALT Figurentheaters\, 4 b
+ is 8 Jahre.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
+ ch prüfen): https://kolk17.de/de/figurentheater/spielplan/spielplan-novem
+ ber-dezember-2026/troll-weihnacht
+URL:https://kolk17.de/de/figurentheater/spielplan/spielplan-november-dezemb
+ er-2026/troll-weihnacht
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hl-kolk17-20261224-1100-troll-weihnacht@myeventhub.de
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261224T110000
+DTEND;TZID=Europe/Berlin:20261224T130000
+SUMMARY:Troll-Weihnacht
+LOCATION:KOLK 17 Figurentheater & Museum\, Kolk 14\, 23552 Lübeck
+DESCRIPTION:Weihnachtliches Figurentheater des KOBALT Figurentheaters\, 4 b
+ is 8 Jahre.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
+ ch prüfen): https://kolk17.de/de/figurentheater/spielplan/spielplan-novem
+ ber-dezember-2026/troll-weihnacht
+URL:https://kolk17.de/de/figurentheater/spielplan/spielplan-november-dezemb
+ er-2026/troll-weihnacht
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hl-kolk17-20261226-1500-troll-weihnacht@myeventhub.de
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Berlin:20261226T150000
+DTEND;TZID=Europe/Berlin:20261226T170000
+SUMMARY:Troll-Weihnacht
+LOCATION:KOLK 17 Figurentheater & Museum\, Kolk 14\, 23552 Lübeck
+DESCRIPTION:Weihnachtliches Figurentheater des KOBALT Figurentheaters\, 4 b
+ is 8 Jahre.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besu
+ ch prüfen): https://kolk17.de/de/figurentheater/spielplan/spielplan-novem
+ ber-dezember-2026/troll-weihnacht
+URL:https://kolk17.de/de/figurentheater/spielplan/spielplan-november-dezemb
+ er-2026/troll-weihnacht
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

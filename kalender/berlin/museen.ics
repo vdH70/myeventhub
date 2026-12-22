@@ -10,6 +10,149 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ber-neue-nationalgalerie-20231118-zerreissprobe-kunst-zwischen-politik-
+ und-gesellschaft-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Letzter Tag: Zerreißprobe. Kunst zwischen Politik und Gesellschaft
+ . Sammlung der Nationalgalerie 1945 – 2000
+LOCATION:Neue Nationalgalerie\, Potsdamer Straße 50\, 10785 Berlin
+DESCRIPTION:Befristete Sammlungspräsentation der Nationalgalerie.\nLaufzei
+ t: 18.11.2023 bis 4.4.2027\nQuelle (bitte vor dem Besuch prüfen): https:/
+ /www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-neues-museum-20250412-dioskuren-der-geschenkte-tag-ende@myeventhub.
+ de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Letzter Tag: Dioskuren – Der geschenkte Tag
+LOCATION:Neues Museum\, Bodestraße (Eingang James-Simon-Galerie)\, 10178 B
+ erlin
+DESCRIPTION:Laufzeit: 12.4.2025 bis 14.3.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-neue-nationalgalerie-20250502-christoph-schlingensief-deutschlandsu
+ che-99-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Letzter Tag: Christoph Schlingensief. Deutschlandsuche '99
+LOCATION:Neue Nationalgalerie\, Potsdamer Straße 50\, 10785 Berlin
+DESCRIPTION:Laufzeit: 2.5.2025 bis 25.4.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-kulturforum-20250516-zeitreise-ins-alte-tiergartenviertel-ende@myev
+ enthub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:Letzter Tag: Zeitreise ins alte Tiergartenviertel
+LOCATION:Kulturforum (Gemäldegalerie\, Kunstgewerbemuseum\, Kunstbibliothe
+ k)\, Johanna-und-Eduard-Arnhold-Platz / Matthäikirchplatz\, 10785 Berlin
+DESCRIPTION:Ausstellung der Kunstbibliothek.\nLaufzeit: 16.5.2025 bis 31.12
+ .2028\nQuelle (bitte vor dem Besuch prüfen): https://www.smb.museum/ausst
+ ellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-altes-museum-20250710-grundstein-antike-berlins-erstes-museum-ende@
+ myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Letzter Tag: Grundstein Antike. Berlins erstes Museum
+LOCATION:Altes Museum\, Am Lustgarten\, 10178 Berlin
+DESCRIPTION:Laufzeit: 10.7.2025 bis 10.1.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-dhm-pei-bau-20251114-natur-und-deutsche-geschichte-glaube-biologie-
+ ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Letzter Tag: Natur und deutsche Geschichte. Glaube – Biologie –
+  Macht
+LOCATION:Deutsches Historisches Museum (Pei-Bau)\, Hinter dem Gießhaus 3\,
+  10117 Berlin
+DESCRIPTION:Laufzeit: 14.11.2025 bis 17.1.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.dhm.de/ausstellungen/
+URL:https://www.dhm.de/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-neues-museum-20260321-schicksal-in-den-sternen-die-anfaenge-ende@my
+ eventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Letzter Tag: Schicksal in den Sternen. Die Anfänge des Tierkreises
+LOCATION:Neues Museum\, Bodestraße (Eingang James-Simon-Galerie)\, 10178 B
+ erlin
+DESCRIPTION:Laufzeit: 21.3.2026 bis 10.1.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-hamburger-bahnhof-20260327-shilpa-gupta-what-still-holds-ende@myeve
+ nthub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Letzter Tag: Shilpa Gupta. What Still Holds
+LOCATION:Hamburger Bahnhof – Nationalgalerie der Gegenwart\, Invalidenstr
+ aße 50\, 10557 Berlin
+DESCRIPTION:Laufzeit: 27.3.2026 bis 3.1.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-technikmuseum-20260327-supercity-3000-unsere-stadt-der-zukunft-ende
+ @myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Letzter Tag: SuperCity 3000: Unsere Stadt der Zukunft
+LOCATION:Deutsches Technikmuseum\, Trebbiner Straße 9\, 10963 Berlin
+DESCRIPTION:Laufzeit: 27.3.2026 bis 27.6.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://technikmuseum.berlin/ausstellungen/sonderausstellungen/
+URL:https://technikmuseum.berlin/ausstellungen/sonderausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:b-kunstgewerbemuseum-schloss-koepenick-20260424-zinn-vom-mittelalter-bi
  s-zum-jugendstil-ende@myeventhub.de
@@ -41,6 +184,62 @@ URL:https://www.smb.museum/museen-einrichtungen/museum-europaeischer-kultur
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ber-museum-fuer-fotografie-20260424-intermezzo-revisiting-helmut-newton
+ -ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Letzter Tag: Intermezzo. Revisiting Helmut Newton
+LOCATION:Museum für Fotografie\, Jebensstraße 2\, 10623 Berlin
+DESCRIPTION:Laufzeit: 24.4.2026 bis 31.12.2027\nQuelle (bitte vor dem Besuc
+ h prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-neue-nationalgalerie-20260425-ruin-und-rausch-berlin-19101930-ende@
+ myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Letzter Tag: Ruin und Rausch. Berlin 1910–1930
+LOCATION:Neue Nationalgalerie\, Potsdamer Straße 50\, 10785 Berlin
+DESCRIPTION:Laufzeit: 25.4.2026 bis 3.1.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-hamburger-bahnhof-20260501-chanel-commission-lina-lapelyte-we-make-
+ ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Letzter Tag: CHANEL Commission: Lina Lapelytė. We Make Years Out o
+ f Hours
+LOCATION:Hamburger Bahnhof – Nationalgalerie der Gegenwart\, Invalidenstr
+ aße 50\, 10557 Berlin
+DESCRIPTION:Laufzeit: 1.5.2026 bis 10.1.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-dhm-pei-bau-20260508-objekte-geschichte-geschichten-blick-in-die-en
+ de@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Letzter Tag: Objekte. Geschichte. Geschichten. Blick in die Sammlun
+ g
+LOCATION:Deutsches Historisches Museum (Pei-Bau)\, Hinter dem Gießhaus 3\,
+  10117 Berlin
+DESCRIPTION:Laufzeit: 8.5.2026 bis 31.10.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.dhm.de/ausstellungen/
+URL:https://www.dhm.de/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b-medizinhistorisches-museum-charite-20260529-horizontal-das-krankenbet
  t-und-die-welt-im-liegen-ende@myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -52,6 +251,20 @@ LOCATION:Berliner Medizinhistorisches Museum der Charité\, Charitéplatz 1
 DESCRIPTION:Laufzeit: 29.5.2026 bis 2.5.2027\nQuelle (bitte vor dem Besuch 
  prüfen): https://bmm-charite.de/ausstellungen
 URL:https://bmm-charite.de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-neues-museum-20260606-100-jahre-woerterbuch-der-aegyptischen-sprach
+ e-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Letzter Tag: 100 Jahre Wörterbuch der ägyptischen Sprache
+LOCATION:Neues Museum\, Bodestraße (Eingang James-Simon-Galerie)\, 10178 B
+ erlin
+DESCRIPTION:Laufzeit: 6.6.2026 bis 31.12.2026\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -82,6 +295,47 @@ URL:https://www.broehan-museum.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ber-alte-nationalgalerie-20260618-internationalgalerie-1-nationalmuseum
+ -in-warschau-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Letzter Tag: InterNationalgalerie 1. Nationalmuseum in Warschau
+LOCATION:Alte Nationalgalerie\, Bodestraße\, 10178 Berlin
+DESCRIPTION:Laufzeit: 18.6.2026 bis 17.1.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-bode-museum-20260701-das-portraet-der-bundeskanzlerin-erstpraesenta
+ tion-des-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Letzter Tag: Das Porträt der Bundeskanzlerin. Erstpräsentation de
+ s offiziellen Porträts von Bundeskanzlerin a.D. Angela Merkel
+LOCATION:Bode-Museum\, Am Kupfergraben (Eingang über die Monbijoubrücke)\
+ , 10178 Berlin
+DESCRIPTION:Laufzeit: 1.7.2026 bis 3.1.2027\nQuelle (bitte vor dem Besuch p
+ rüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-technikmuseum-20260701-erlebnisraum-digitale-souveraenitaet-ende@my
+ eventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Letzter Tag: Erlebnisraum Digitale Souveränität
+LOCATION:Deutsches Technikmuseum\, Trebbiner Straße 9\, 10963 Berlin
+DESCRIPTION:Laufzeit: 1.7.2026 bis 31.12.2026\nQuelle (bitte vor dem Besuch
+  prüfen): https://technikmuseum.berlin/ausstellungen/sonderausstellungen/
+URL:https://technikmuseum.berlin/ausstellungen/sonderausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b-museum-neukoelln-20260703-um-benennen-neukoelln-und-seine-strassennam
  en-ende@myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -92,6 +346,50 @@ LOCATION:Museum Neukölln\, Alt-Britz 81\, 12359 Berlin
 DESCRIPTION:Laufzeit: 3.7.2026 bis 11.4.2027\nQuelle (bitte vor dem Besuch 
  prüfen): https://schloss-gutshof-britz.de/museum-neukoelln/ausstellungen
 URL:https://schloss-gutshof-britz.de/museum-neukoelln/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-hamburger-bahnhof-20260703-materialistin-matter-of-care-care-of-end
+ e@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Letzter Tag: [ materialistin ]. Matter of Care\, Care of Matter
+LOCATION:Hamburger Bahnhof – Nationalgalerie der Gegenwart\, Invalidenstr
+ aße 50\, 10557 Berlin
+DESCRIPTION:Laufzeit: 3.7.2026 bis 14.3.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-kulturforum-20260709-2101-future-ceramics-tischkultur-der-zukunft-e
+ nde@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Letzter Tag: 2101 – Future Ceramics. Tischkultur der Zukunft
+LOCATION:Kulturforum (Gemäldegalerie\, Kunstgewerbemuseum\, Kunstbibliothe
+ k)\, Johanna-und-Eduard-Arnhold-Platz / Matthäikirchplatz\, 10785 Berlin
+DESCRIPTION:Ausstellung im Kunstgewerbemuseum.\nLaufzeit: 9.7.2026 bis 28.2
+ .2027\nQuelle (bitte vor dem Besuch prüfen): https://www.smb.museum/ausst
+ ellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-kulturforum-20260717-sofie-dawo-textile-experimente-ende@myeventhub
+ .de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Letzter Tag: Sofie Dawo. Textile Experimente
+LOCATION:Kulturforum (Gemäldegalerie\, Kunstgewerbemuseum\, Kunstbibliothe
+ k)\, Johanna-und-Eduard-Arnhold-Platz / Matthäikirchplatz\, 10785 Berlin
+DESCRIPTION:Ausstellung im Kunstgewerbemuseum.\nLaufzeit: 17.7.2026 bis 17.
+ 1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.smb.museum/auss
+ tellungen/
+URL:https://www.smb.museum/ausstellungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -142,6 +440,37 @@ URL:https://www.museum-lichtenberg.de/sonderausstellungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ber-juedisches-museum-20260904-das-gegenteil-von-jetzt-ende@myeventhub.
+ de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Letzter Tag: Das Gegenteil von Jetzt
+LOCATION:Jüdisches Museum Berlin\, Lindenstraße 9–14\, 10969 Berlin
+DESCRIPTION:Künstlerische Wege zu einer anderen Gegenwart.\nLaufzeit: 4.9.
+ 2026 bis 10.1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.jmb
+ erlin.de/ausstellungen
+URL:https://www.jmberlin.de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-neue-nationalgalerie-20260910-maurizio-cattelan-night-preis-der-nat
+ ionalgalerie-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Letzter Tag: Maurizio Cattelan. NIGHT. Preis der Nationalgalerie 20
+ 26
+LOCATION:Neue Nationalgalerie\, Potsdamer Straße 50\, 10785 Berlin
+DESCRIPTION:Erste große Einzelausstellung des italienischen Künstlers in 
+ Deutschland mit historischen und neuen Werken sowie einer ortsspezifischen
+  Installation.\nLaufzeit: 10.9.2026 bis 7.3.2027\nPreis: 16 € (ermäßig
+ t 8 €)\nQuelle (bitte vor dem Besuch prüfen): https://www.smb.museum/au
+ sstellungen/detail/maurizio-cattelan-night/
+URL:https://www.smb.museum/ausstellungen/detail/maurizio-cattelan-night/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b-museum-pankow-20260911-michael-wesely-doubleday-prenzlauer-berg-18872
  026-ende@myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -155,6 +484,65 @@ URL:https://www.berlin.de/museum-pankow/aktuelles/ausstellungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ber-hamburger-bahnhof-20260911-ryuichi-sakamoto-seeing-sound-hearing-ti
+ me-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Letzter Tag: Ryuichi Sakamoto. seeing sound\, hearing time
+LOCATION:Hamburger Bahnhof – Nationalgalerie der Gegenwart\, Invalidenstr
+ aße 50\, 10557 Berlin
+DESCRIPTION:Laufzeit: 11.9.2026 bis 20.6.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.smb.museum/ausstellungen/
+URL:https://www.smb.museum/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-co-berlin-20260912-carrie-mae-weems-the-heart-of-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Letzter Tag: Carrie Mae Weems: The Heart of the Matter
+LOCATION:C/O Berlin (Amerika Haus)\, Hardenbergstraße 22–24\, 10623 Berl
+ in
+DESCRIPTION:Retrospektive mit über 100 Fotografien und Videos aus vier Jah
+ rzehnten.\nLaufzeit: 12.9.2026 bis 3.2.2027\nPreis: 15 € (ermäßigt 8 
+ €\, bis 18 Jahre frei)\nQuelle (bitte vor dem Besuch prüfen): https://c
+ o-berlin.org/de/programm/ausstellungen/carrie-mae-weems
+URL:https://co-berlin.org/de/programm/ausstellungen/carrie-mae-weems
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-co-berlin-20260912-stelios-kallinikou-cliffs-among-dreams-after-end
+ e@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Letzter Tag: Stelios Kallinikou: Cliffs Among Dreams . After Nature
+  Prize 26
+LOCATION:C/O Berlin (Amerika Haus)\, Hardenbergstraße 22–24\, 10623 Berl
+ in
+DESCRIPTION:Laufzeit: 12.9.2026 bis 20.1.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://co-berlin.org/de/programm/ausstellungen
+URL:https://co-berlin.org/de/programm/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-co-berlin-20260912-susanne-kriemann-im-fieber-der-sonne-ende@myeven
+ thub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Letzter Tag: Susanne Kriemann: Im Fieber der Sonne flattern Schmett
+ erlinge im Bauch . After Nature Prize 26
+LOCATION:C/O Berlin (Amerika Haus)\, Hardenbergstraße 22–24\, 10623 Berl
+ in
+DESCRIPTION:Laufzeit: 12.9.2026 bis 20.1.2027\nQuelle (bitte vor dem Besuch
+  prüfen): https://co-berlin.org/de/programm/ausstellungen
+URL:https://co-berlin.org/de/programm/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b-mies-van-der-rohe-haus-20260913-matt-browning-a-screen-of-trees-ende@
  myeventhub.de
 DTSTAMP:20261025T000000Z
@@ -165,6 +553,22 @@ LOCATION:Mies van der Rohe Haus\, Oberseestraße 60\, 13053 Berlin
 DESCRIPTION:Laufzeit: 13.9.2026 bis 10.1.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.miesvanderrohehaus.de/
 URL:https://www.miesvanderrohehaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-kulturforum-20260915-daniel-chodowiecki-17261801-berliner-bilder-de
+ r-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Letzter Tag: Daniel Chodowiecki 1726–1801. Berliner Bilder der Au
+ fklärung
+LOCATION:Kulturforum (Gemäldegalerie\, Kunstgewerbemuseum\, Kunstbibliothe
+ k)\, Johanna-und-Eduard-Arnhold-Platz / Matthäikirchplatz\, 10785 Berlin
+DESCRIPTION:Ausstellung in der Gemäldegalerie.\nLaufzeit: 15.9.2026 bis 10
+ .1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.smb.museum/aus
+ stellungen/
+URL:https://www.smb.museum/ausstellungen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -211,6 +615,24 @@ URL:https://www.berlin.museum/museum/nikolaikirche
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ber-dhm-pei-bau-20261004-familiensonntag-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Letzter Tag: Familiensonntag
+LOCATION:Deutsches Historisches Museum (Pei-Bau)\, Hinter dem Gießhaus 3\,
+  10117 Berlin
+DESCRIPTION:Führung für Kinder und Familien\, jeden Sonntag um 14 Uhr\; A
+ nmeldung/Infos über fuehrung@dhm.de. Während der Zeughaus-Schließung is
+ t nur der Pei-Bau geöffnet. (laufendes Angebot\, die Quelle nennt kein En
+ ddatum)\nLaufzeit: 4.10.2026 bis 31.3.2027\nTermine laut Veranstalter: son
+ ntags 14:00\nPreis: im Museumseintritt enthalten (unter 18 frei\; Familien
+ ticket 18 €)\nQuelle (bitte vor dem Besuch prüfen): https://www.dhm.de/
+ bildung/angebote-fuer-kinder-und-familien/
+URL:https://www.dhm.de/bildung/angebote-fuer-kinder-und-familien/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b-tempelhof-museum-20261009-mirjana-vrbaski-controlled-burn-ende@myeven
  thub.de
 DTSTAMP:20261025T000000Z
@@ -236,6 +658,26 @@ DESCRIPTION:Laufzeit: 15.10.2026 bis 29.3.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.broehan-museum.de/ausstellung/cesar-klein-bild-rau
  m-buehne/
 URL:https://www.broehan-museum.de/ausstellung/cesar-klein-bild-raum-buehne/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-dhm-pei-bau-20261016-umstrittene-verwandtschaft-koloniale-und-natio
+ nalsozialistische-gewalt-ende@myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Letzter Tag: Umstrittene Verwandtschaft. Koloniale und nationalsozi
+ alistische Gewalt
+LOCATION:Deutsches Historisches Museum (Pei-Bau)\, Hinter dem Gießhaus 3\,
+  10117 Berlin
+DESCRIPTION:Vergleichende Ausstellung zu zentralen Aspekten kolonialer und 
+ nationalsozialistischer Gewalt im 20. Jahrhundert im Untergeschoss des Pei
+ -Baus\; täglich 10–18 Uhr.\nLaufzeit: 16.10.2026 bis 11.4.2027\nPreis: 
+ 7 € (ermäßigt 3\,50 €\, unter 18 frei)\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.dhm.de/ausstellungen/vorschau/umstrittene-verwandts
+ chaft-koloniale-und-nationalsozialistische-gewalt/
+URL:https://www.dhm.de/ausstellungen/vorschau/umstrittene-verwandtschaft-ko
+ loniale-und-nationalsozialistische-gewalt/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -378,6 +820,60 @@ LOCATION:Schwules Museum\, Lützowstraße 73\, 10785 Berlin
 DESCRIPTION:Laufzeit: 11.12.2026 bis 22.2.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.schwulesmuseum.de/ausstellungen/
 URL:https://www.schwulesmuseum.de/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-labyrinth-kindermuseum-20270116-nachts-im-museum-leuchtende-talente
+ @myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270116T190000
+DTEND;TZID=Europe/Berlin:20270116T210000
+SUMMARY:Nachts im Museum: Leuchtende Talente
+LOCATION:Labyrinth Kindermuseum Berlin\, Osloer Straße 12\, 13359 Berlin
+DESCRIPTION:Kinder erkunden die Mitmachausstellung TALENTOPIA nach Einbruch
+  der Dunkelheit mit Stirnlampen (19–21:30 Uhr). Für 8–11 Jahre\, Anme
+ ldung erforderlich\, Kinder werden gebracht und abgeholt.\nEnde: laut Quel
+ le nicht angegeben\nPreis: 23 € (ermäßigt 19 €)\nQuelle (bitte vor d
+ em Besuch prüfen): https://www.labyrinth-kindermuseum.de/de/nachts-im-mus
+ eum-leuchtende-talente
+URL:https://www.labyrinth-kindermuseum.de/de/nachts-im-museum-leuchtende-ta
+ lente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-labyrinth-kindermuseum-20270220-nachts-im-museum-leuchtende-talente
+ @myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270220T190000
+DTEND;TZID=Europe/Berlin:20270220T210000
+SUMMARY:Nachts im Museum: Leuchtende Talente
+LOCATION:Labyrinth Kindermuseum Berlin\, Osloer Straße 12\, 13359 Berlin
+DESCRIPTION:Kinder erkunden die Mitmachausstellung TALENTOPIA nach Einbruch
+  der Dunkelheit mit Stirnlampen (19–21:30 Uhr). Für 8–11 Jahre\, Anme
+ ldung erforderlich\, Kinder werden gebracht und abgeholt.\nEnde: laut Quel
+ le nicht angegeben\nPreis: 23 € (ermäßigt 19 €)\nQuelle (bitte vor d
+ em Besuch prüfen): https://www.labyrinth-kindermuseum.de/de/nachts-im-mus
+ eum-leuchtende-talente
+URL:https://www.labyrinth-kindermuseum.de/de/nachts-im-museum-leuchtende-ta
+ lente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ber-labyrinth-kindermuseum-20270320-nachts-im-museum-leuchtende-talente
+ @myeventhub.de
+DTSTAMP:20261011T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T190000
+DTEND;TZID=Europe/Berlin:20270320T210000
+SUMMARY:Nachts im Museum: Leuchtende Talente
+LOCATION:Labyrinth Kindermuseum Berlin\, Osloer Straße 12\, 13359 Berlin
+DESCRIPTION:Kinder erkunden die Mitmachausstellung TALENTOPIA nach Einbruch
+  der Dunkelheit mit Stirnlampen (19–21:30 Uhr). Für 8–11 Jahre\, Anme
+ ldung erforderlich\, Kinder werden gebracht und abgeholt.\nEnde: laut Quel
+ le nicht angegeben\nPreis: 23 € (ermäßigt 19 €)\nQuelle (bitte vor d
+ em Besuch prüfen): https://www.labyrinth-kindermuseum.de/de/nachts-im-mus
+ eum-leuchtende-talente
+URL:https://www.labyrinth-kindermuseum.de/de/nachts-im-museum-leuchtende-ta
+ lente
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
