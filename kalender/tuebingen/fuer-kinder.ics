@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//my Event Hub//Erinnert werden//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Klassik in Buxtehude · my Event Hub
+X-WR-CALNAME:Für Kinder in Tübingen · my Event Hub
 X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
  der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
  esuch die verlinkte Quelle prüfen.
@@ -28,17 +28,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bux-halepaghen-buehne-20261222-2000-salut-salon-weihnachten-mit-salut-s
- alon@myeventhub.de
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Berlin:20261222T200000
-DTEND;TZID=Europe/Berlin:20261222T220000
-SUMMARY:Salut Salon – Weihnachten mit Salut Salon (ausverkauft)
-LOCATION:Halepaghen-Bühne\, Konopkastraße 5\, 21614 Buxtehude
-DESCRIPTION:Konzert des Buxtehuder Kleinkunst-Igels auf der Halepaghen-Büh
- ne Buxtehude.\nEnde: laut Quelle nicht angegeben\nAusverkauft\nQuelle (bit
- te vor dem Besuch prüfen): https://kleinkunst-igel.de/
-URL:https://kleinkunst-igel.de/
+UID:tue-sudhaus-20270404-alex-und-die-gelbe-maus@myeventhub.de
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Berlin:20270404T160000
+DTEND;TZID=Europe/Berlin:20270404T180000
+SUMMARY:Alex und die gelbe Maus
+LOCATION:Sudhaus Tübingen\, Hechinger Straße 203\, 72072 Tübingen
+DESCRIPTION:Kindertheater\, Gastspiel von Theater PATATI-PATATA.\nEnde: lau
+ t Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://t
+ heaterpatati.de/spielplan/
+URL:https://theaterpatati.de/spielplan/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

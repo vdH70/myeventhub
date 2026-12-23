@@ -92,6 +92,7 @@ bad-segeberg/konzerte/
 bad-segeberg/theater/
 bad-zwischenahn/
 bad-zwischenahn/ausstellungen/
+bad-zwischenahn/klassik-konzerte/
 bad-zwischenahn/konzerte/
 baden-baden/
 baden-baden/ausstellungen/
@@ -144,7 +145,6 @@ berlin/hip-hop-konzerte/
 berlin/konzerte/
 berlin/lesungen/
 berlin/messen/
-berlin/maerkte/
 berlin/shopping/
 berlin/sport/
 berlin/theater/
@@ -231,6 +231,7 @@ bremen/indie-konzerte/
 bremen/singer-songwriter-konzerte/
 bremen/blues-konzerte/
 bremen/konzerte/
+bremen/lesungen/
 bremen/messen/
 bremen/maerkte/
 bremen/shopping/
@@ -338,6 +339,7 @@ dortmund/rock-pop-konzerte/
 dortmund/jazz-konzerte/
 dortmund/blues-konzerte/
 dortmund/konzerte/
+dortmund/shopping/
 dortmund/theater/
 dortmund/kinder/
 dreieich/
@@ -409,8 +411,6 @@ emden/theater/
 emden/kinder/
 emmendingen/
 emmendingen/konzerte/
-emmerich-am-rhein/
-emmerich-am-rhein/ausstellungen/
 erding/
 erding/rock-pop-konzerte/
 erding/konzerte/
@@ -423,6 +423,7 @@ erfurt/kino/
 erfurt/klassik-konzerte/
 erfurt/rock-pop-konzerte/
 erfurt/konzerte/
+erfurt/lesungen/
 erfurt/theater/
 erfurt/kinder/
 erkelenz/
@@ -478,7 +479,6 @@ frankfurt-am-main/
 frankfurt-am-main/wochenende/
 frankfurt-am-main/ausstellungen/
 frankfurt-am-main/demonstrationen/
-frankfurt-am-main/feste/
 frankfurt-am-main/flohmaerkte/
 frankfurt-am-main/kino/
 frankfurt-am-main/kneipen/
@@ -644,7 +644,6 @@ hamburg/lesungen/
 hamburg/messen/
 hamburg/maerkte/
 hamburg/shopping/
-hamburg/sport/
 hamburg/theater/
 hamburg/kinder/
 hameln/
@@ -653,6 +652,7 @@ hameln/konzerte/
 hameln/lesungen/
 hamm/
 hamm/ausstellungen/
+hamm/feste/
 hamm/freilichtbuehnen/
 hamm/konzerte/
 hamm/messen/
@@ -690,6 +690,7 @@ heidelberg/wochenende/
 heidelberg/ausstellungen/
 heidelberg/klassik-konzerte/
 heidelberg/konzerte/
+heidelberg/sport/
 heidelberg/theater/
 heidelberg/kinder/
 heidenheim-an-der-brenz/
@@ -785,7 +786,6 @@ kassel/
 kassel/wochenende/
 kassel/ausstellungen/
 kassel/jobboersen/
-kassel/kino/
 kassel/rock-pop-konzerte/
 kassel/jazz-konzerte/
 kassel/blues-konzerte/
@@ -916,7 +916,6 @@ leverkusen/konzerte/
 leverkusen/shopping/
 leverkusen/theater/
 limburg-an-der-lahn/
-limburg-an-der-lahn/theater/
 lingen-ems/
 lingen-ems/ausstellungen/
 lingen-ems/konzerte/
@@ -1012,6 +1011,7 @@ monheim-am-rhein/jazz-konzerte/
 monheim-am-rhein/konzerte/
 monheim-am-rhein/theater/
 moenchengladbach/
+moenchengladbach/ausstellungen/
 moenchengladbach/kino/
 moenchengladbach/rock-pop-konzerte/
 moenchengladbach/konzerte/
@@ -1032,6 +1032,7 @@ muenchen/klassik-konzerte/
 muenchen/rock-pop-konzerte/
 muenchen/jazz-konzerte/
 muenchen/folk-weltmusik-konzerte/
+muenchen/singer-songwriter-konzerte/
 muenchen/hip-hop-konzerte/
 muenchen/chorkonzerte/
 muenchen/konzerte/
@@ -1137,7 +1138,6 @@ oldenburg/theater/
 oldenburg/kinder/
 osnabrueck/
 osnabrueck/wochenende/
-osnabrueck/feste/
 osnabrueck/klassik-konzerte/
 osnabrueck/rock-pop-konzerte/
 osnabrueck/punk-metal-konzerte/
@@ -1215,6 +1215,7 @@ quedlinburg/theater/
 radevormwald/
 radevormwald/theater/
 rastatt/
+rastatt/klassik-konzerte/
 rastatt/rock-pop-konzerte/
 rastatt/konzerte/
 rastatt/theater/
@@ -1513,6 +1514,7 @@ wilhelmshaven/rock-pop-konzerte/
 wilhelmshaven/konzerte/
 wilhelmshaven/kunst/
 wilhelmshaven/theater/
+winnenden/
 witten/
 witten/konzerte/
 witten/theater/
@@ -1636,13 +1638,17 @@ annweiler-am-trifels/partys/
 annweiler-am-trifels/techno-partys/
 annweiler-am-trifels/elektro-partys/
 ansbach/partys/
+ansbach/techno-partys/
+ansbach/80er-90er-partys/
 ansbach/silvester-partys/
 apolda/partys/
+apolda/techno-partys/
 apolda/schlager-partys/
 apolda/rock-partys/
 apolda/silvester-partys/
 arnsberg/partys/
 arnstadt/partys/
+arnstadt/techno-partys/
 arnstadt/schlager-partys/
 arnstadt/silvester-partys/
 arnstein/partys/
@@ -1651,7 +1657,6 @@ aschaffenburg/partys/
 aschaffenburg/techno-partys/
 aschaffenburg/80er-90er-partys/
 aschaffenburg/silvester-partys/
-aschaffenburg/latin-partys/
 aschersleben/partys/
 asendorf/partys/
 asendorf/elektro-partys/
@@ -1683,6 +1688,7 @@ bad-belzig/partys/
 bad-bentheim/partys/
 bad-bentheim/silvester-partys/
 bad-blankenburg/partys/
+bad-blankenburg/techno-partys/
 bad-blankenburg/schlager-partys/
 bad-blankenburg/silvester-partys/
 bad-bocklet/partys/
@@ -1706,7 +1712,6 @@ bad-homburg-vor-der-hoehe/partys/
 bad-homburg-vor-der-hoehe/techno-partys/
 bad-homburg-vor-der-hoehe/80er-90er-partys/
 bad-homburg-vor-der-hoehe/silvester-partys/
-bad-homburg-vor-der-hoehe/latin-partys/
 bad-honnef/partys/
 bad-honnef/techno-partys/
 bad-honnef/elektro-partys/
@@ -1758,7 +1763,6 @@ bad-schwalbach/partys/
 bad-schwalbach/techno-partys/
 bad-schwalbach/80er-90er-partys/
 bad-schwalbach/silvester-partys/
-bad-schwalbach/latin-partys/
 bad-segeberg/partys/
 bad-segeberg/techno-partys/
 bad-segeberg/elektro-partys/
@@ -1771,7 +1775,6 @@ bad-soden-am-taunus/partys/
 bad-soden-am-taunus/techno-partys/
 bad-soden-am-taunus/80er-90er-partys/
 bad-soden-am-taunus/silvester-partys/
-bad-soden-am-taunus/latin-partys/
 bad-suelze/partys/
 bad-toelz/partys/
 bad-toelz/techno-partys/
@@ -1782,10 +1785,11 @@ bad-vilbel/partys/
 bad-vilbel/techno-partys/
 bad-vilbel/80er-90er-partys/
 bad-vilbel/silvester-partys/
-bad-vilbel/latin-partys/
 bad-wildungen/partys/
 bad-wimpfen/partys/
 bad-windsheim/partys/
+bad-windsheim/techno-partys/
+bad-windsheim/80er-90er-partys/
 bad-windsheim/silvester-partys/
 bad-zwischenahn/partys/
 bad-zwischenahn/ue30-partys/
@@ -1851,7 +1855,6 @@ bensheim/partys/
 bensheim/techno-partys/
 bensheim/80er-90er-partys/
 bensheim/silvester-partys/
-bensheim/latin-partys/
 berge/partys/
 berge/techno-partys/
 berge/ue30-partys/
@@ -2026,7 +2029,6 @@ bruchkoebel/partys/
 bruchkoebel/techno-partys/
 bruchkoebel/80er-90er-partys/
 bruchkoebel/silvester-partys/
-bruchkoebel/latin-partys/
 bruchsal/partys/
 bruchsal/techno-partys/
 bruchsal/elektro-partys/
@@ -2072,7 +2074,6 @@ butzbach/partys/
 butzbach/techno-partys/
 butzbach/80er-90er-partys/
 butzbach/silvester-partys/
-butzbach/latin-partys/
 buxtehude/partys/
 buxtehude/techno-partys/
 buxtehude/elektro-partys/
@@ -2093,7 +2094,6 @@ buedingen/partys/
 buedingen/techno-partys/
 buedingen/80er-90er-partys/
 buedingen/silvester-partys/
-buedingen/latin-partys/
 buehl/partys/
 bueren/partys/
 buergel/partys/
@@ -2142,6 +2142,7 @@ cottbus/silvester-partys/
 crimmitschau/partys/
 cuxhaven/partys/
 cuxhaven/techno-partys/
+cuxhaven/ue30-partys/
 dachau/partys/
 dachau/techno-partys/
 dachau/elektro-partys/
@@ -2159,7 +2160,6 @@ darmstadt/techno-partys/
 darmstadt/rock-partys/
 darmstadt/80er-90er-partys/
 darmstadt/silvester-partys/
-darmstadt/latin-partys/
 datteln/partys/
 datteln/techno-partys/
 datteln/elektro-partys/
@@ -2250,7 +2250,6 @@ dreieich/partys/
 dreieich/techno-partys/
 dreieich/80er-90er-partys/
 dreieich/silvester-partys/
-dreieich/latin-partys/
 dresden/partys/
 dresden/techno-partys/
 dresden/rock-partys/
@@ -2370,7 +2369,6 @@ eltville-am-rhein/partys/
 eltville-am-rhein/techno-partys/
 eltville-am-rhein/80er-90er-partys/
 eltville-am-rhein/silvester-partys/
-eltville-am-rhein/latin-partys/
 emden/partys/
 emmendingen/partys/
 emmendingen/80er-90er-partys/
@@ -2433,13 +2431,13 @@ erkrath/rock-partys/
 erkrath/jazz-partys/
 erkrath/silvester-partys/
 erlangen/partys/
+erlangen/techno-partys/
 erlangen/80er-90er-partys/
 erlangen/silvester-partys/
 eschborn/partys/
 eschborn/techno-partys/
 eschborn/80er-90er-partys/
 eschborn/silvester-partys/
-eschborn/latin-partys/
 eschwege/partys/
 eschweiler/partys/
 eschweiler/techno-partys/
@@ -2500,6 +2498,7 @@ flensburg/rock-partys/
 flensburg/punk-metal-partys/
 flensburg/silvester-partys/
 forchheim/partys/
+forchheim/techno-partys/
 forchheim/80er-90er-partys/
 forchheim/silvester-partys/
 forst-lausitz/partys/
@@ -2553,13 +2552,11 @@ friedberg-hessen/partys/
 friedberg-hessen/techno-partys/
 friedberg-hessen/80er-90er-partys/
 friedberg-hessen/silvester-partys/
-friedberg-hessen/latin-partys/
 friedland-mecklenburg/partys/
 friedrichsdorf/partys/
 friedrichsdorf/techno-partys/
 friedrichsdorf/80er-90er-partys/
 friedrichsdorf/silvester-partys/
-friedrichsdorf/latin-partys/
 friesoythe/partys/
 frohburg/partys/
 frohburg/techno-partys/
@@ -2590,6 +2587,7 @@ fuerstenwalde-spree/jazz-partys/
 fuerstenwalde-spree/80er-90er-partys/
 fuerstenwalde-spree/silvester-partys/
 fuerth/partys/
+fuerth/techno-partys/
 fuerth/80er-90er-partys/
 fuerth/silvester-partys/
 fuessen/partys/
@@ -2648,7 +2646,6 @@ gelnhausen/partys/
 gelnhausen/techno-partys/
 gelnhausen/80er-90er-partys/
 gelnhausen/silvester-partys/
-gelnhausen/latin-partys/
 gelsenkirchen/partys/
 gelsenkirchen/elektro-partys/
 gelsenkirchen/schlager-partys/
@@ -2700,7 +2697,6 @@ glauburg/partys/
 glauburg/techno-partys/
 glauburg/80er-90er-partys/
 glauburg/silvester-partys/
-glauburg/latin-partys/
 glauchau/partys/
 glinde/partys/
 glinde/techno-partys/
@@ -2750,7 +2746,6 @@ gross-umstadt/partys/
 gross-umstadt/techno-partys/
 gross-umstadt/80er-90er-partys/
 gross-umstadt/silvester-partys/
-gross-umstadt/latin-partys/
 grossenkneten/partys/
 grossenkneten/rock-partys/
 grossenkneten/silvester-partys/
@@ -2878,7 +2873,6 @@ hanau/partys/
 hanau/techno-partys/
 hanau/80er-90er-partys/
 hanau/silvester-partys/
-hanau/latin-partys/
 hankensbuettel/partys/
 hann-muenden/partys/
 hannover/partys/
@@ -2914,7 +2908,6 @@ hattersheim-am-main/partys/
 hattersheim-am-main/techno-partys/
 hattersheim-am-main/80er-90er-partys/
 hattersheim-am-main/silvester-partys/
-hattersheim-am-main/latin-partys/
 hattingen/partys/
 hattingen/elektro-partys/
 hattingen/schlager-partys/
@@ -2995,6 +2988,8 @@ herne/jazz-partys/
 herne/silvester-partys/
 herrnhut/partys/
 hersbruck/partys/
+hersbruck/techno-partys/
+hersbruck/80er-90er-partys/
 hersbruck/silvester-partys/
 herten/partys/
 herten/elektro-partys/
@@ -3110,10 +3105,10 @@ idstein/partys/
 idstein/techno-partys/
 idstein/80er-90er-partys/
 idstein/silvester-partys/
-idstein/latin-partys/
 ihlow/partys/
 ihlow/ue30-partys/
 ilmenau/partys/
+ilmenau/techno-partys/
 ilmenau/schlager-partys/
 ilmenau/silvester-partys/
 ilsenburg/partys/
@@ -3125,7 +3120,6 @@ ingelheim-am-rhein/partys/
 ingelheim-am-rhein/techno-partys/
 ingelheim-am-rhein/80er-90er-partys/
 ingelheim-am-rhein/silvester-partys/
-ingelheim-am-rhein/latin-partys/
 insel-poel/partys/
 insel-poel/techno-partys/
 insel-poel/silvester-partys/
@@ -3160,6 +3154,7 @@ jade/silvester-partys/
 jemgum/partys/
 jemgum/ue30-partys/
 jena/partys/
+jena/techno-partys/
 jena/schlager-partys/
 jena/rock-partys/
 jena/silvester-partys/
@@ -3213,7 +3208,6 @@ karben/partys/
 karben/techno-partys/
 karben/80er-90er-partys/
 karben/silvester-partys/
-karben/latin-partys/
 karlsruhe/partys/
 karlsruhe/techno-partys/
 karlsruhe/elektro-partys/
@@ -3323,6 +3317,7 @@ korschenbroich/80er-90er-partys/
 korschenbroich/silvester-partys/
 krakow-am-see/partys/
 kranichfeld/partys/
+kranichfeld/techno-partys/
 kranichfeld/schlager-partys/
 kranichfeld/silvester-partys/
 krayenberggemeinde/partys/
@@ -3338,7 +3333,6 @@ kronberg-im-taunus/partys/
 kronberg-im-taunus/techno-partys/
 kronberg-im-taunus/80er-90er-partys/
 kronberg-im-taunus/silvester-partys/
-kronberg-im-taunus/latin-partys/
 kronburg/partys/
 krummhoern/partys/
 kulmbach/partys/
@@ -3358,6 +3352,7 @@ koenigs-wusterhausen/jazz-partys/
 koenigs-wusterhausen/80er-90er-partys/
 koenigs-wusterhausen/silvester-partys/
 koenigsee/partys/
+koenigsee/techno-partys/
 koenigsee/schlager-partys/
 koenigsee/silvester-partys/
 koenigslutter-am-elm/partys/
@@ -3365,7 +3360,6 @@ koenigstein/partys/
 koenigstein/techno-partys/
 koenigstein/80er-90er-partys/
 koenigstein/silvester-partys/
-koenigstein/latin-partys/
 koenigswinter/partys/
 koenigswinter/techno-partys/
 koenigswinter/elektro-partys/
@@ -3413,7 +3407,6 @@ langen-hessen/partys/
 langen-hessen/techno-partys/
 langen-hessen/80er-90er-partys/
 langen-hessen/silvester-partys/
-langen-hessen/latin-partys/
 langenfeld-rheinland/partys/
 langenfeld-rheinland/techno-partys/
 langenfeld-rheinland/elektro-partys/
@@ -3432,6 +3425,8 @@ lappersdorf/partys/
 lappersdorf/techno-partys/
 lathen/partys/
 lauf-an-der-pegnitz/partys/
+lauf-an-der-pegnitz/techno-partys/
+lauf-an-der-pegnitz/80er-90er-partys/
 lauf-an-der-pegnitz/silvester-partys/
 laupheim/partys/
 lauscha/partys/
@@ -3459,6 +3454,7 @@ leipzig/techno-partys/
 leipzig/elektro-partys/
 leipzig/schlager-partys/
 leipzig/wave-partys/
+leipzig/hip-hop-partys/
 leipzig/80er-90er-partys/
 leipzig/silvester-partys/
 leisnig/partys/
@@ -3630,7 +3626,6 @@ mainz/partys/
 mainz/techno-partys/
 mainz/80er-90er-partys/
 mainz/silvester-partys/
-mainz/latin-partys/
 malente/partys/
 malente/ue30-partys/
 malente/silvester-partys/
@@ -3695,7 +3690,6 @@ messel/partys/
 messel/techno-partys/
 messel/80er-90er-partys/
 messel/silvester-partys/
-messel/latin-partys/
 mettingen/partys/
 mettingen/techno-partys/
 mettingen/rock-partys/
@@ -3778,7 +3772,6 @@ muehlheim-am-main/partys/
 muehlheim-am-main/techno-partys/
 muehlheim-am-main/80er-90er-partys/
 muehlheim-am-main/silvester-partys/
-muehlheim-am-main/latin-partys/
 muelheim-an-der-ruhr/partys/
 muelheim-an-der-ruhr/techno-partys/
 muelheim-an-der-ruhr/elektro-partys/
@@ -3837,12 +3830,10 @@ neu-anspach/partys/
 neu-anspach/techno-partys/
 neu-anspach/80er-90er-partys/
 neu-anspach/silvester-partys/
-neu-anspach/latin-partys/
 neu-isenburg/partys/
 neu-isenburg/techno-partys/
 neu-isenburg/80er-90er-partys/
 neu-isenburg/silvester-partys/
-neu-isenburg/latin-partys/
 neu-ulm/partys/
 neubrandenburg/partys/
 neuburg-an-der-donau/partys/
@@ -3861,6 +3852,8 @@ neukirchen-vluyn/jazz-partys/
 neukirchen-vluyn/80er-90er-partys/
 neukirchen-vluyn/silvester-partys/
 neumarkt-in-der-oberpfalz/partys/
+neumarkt-in-der-oberpfalz/techno-partys/
+neumarkt-in-der-oberpfalz/80er-90er-partys/
 neumarkt-in-der-oberpfalz/silvester-partys/
 neumuenster/partys/
 neumuenster/silvester-partys/
@@ -3897,7 +3890,6 @@ nidda/partys/
 nidda/techno-partys/
 nidda/80er-90er-partys/
 nidda/silvester-partys/
-nidda/latin-partys/
 niebuell/partys/
 niebuell/techno-partys/
 niebuell/elektro-partys/
@@ -3928,7 +3920,9 @@ nossen/rock-partys/
 nossen/80er-90er-partys/
 nuernberg/partys/
 nuernberg/techno-partys/
+nuernberg/elektro-partys/
 nuernberg/rock-partys/
+nuernberg/wave-partys/
 nuernberg/hip-hop-partys/
 nuernberg/indie-partys/
 nuernberg/80er-90er-partys/
@@ -3951,18 +3945,15 @@ obernburg-a-main/partys/
 obernburg-a-main/techno-partys/
 obernburg-a-main/80er-90er-partys/
 obernburg-a-main/silvester-partys/
-obernburg-a-main/latin-partys/
 oberstdorf/partys/
 oberursel/partys/
 oberursel/techno-partys/
 oberursel/80er-90er-partys/
 oberursel/silvester-partys/
-oberursel/latin-partys/
 oberursel-taunus/partys/
 oberursel-taunus/techno-partys/
 oberursel-taunus/80er-90er-partys/
 oberursel-taunus/silvester-partys/
-oberursel-taunus/latin-partys/
 oberwesel/partys/
 ochtrup/partys/
 ochtrup/silvester-partys/
@@ -3992,7 +3983,6 @@ offenbach-am-main/partys/
 offenbach-am-main/techno-partys/
 offenbach-am-main/80er-90er-partys/
 offenbach-am-main/silvester-partys/
-offenbach-am-main/latin-partys/
 offenburg/partys/
 ohrdruf/partys/
 ohrdruf/techno-partys/
@@ -4140,6 +4130,7 @@ potsdam/jazz-partys/
 potsdam/80er-90er-partys/
 potsdam/silvester-partys/
 pottenstein/partys/
+pottenstein/techno-partys/
 pottenstein/80er-90er-partys/
 pottenstein/silvester-partys/
 preetz/partys/
@@ -4161,6 +4152,7 @@ pullach-i-isartal/elektro-partys/
 pullach-i-isartal/80er-90er-partys/
 pullach-i-isartal/silvester-partys/
 poessneck/partys/
+poessneck/schlager-partys/
 quakenbrueck/partys/
 quakenbrueck/techno-partys/
 quakenbrueck/ue30-partys/
@@ -4299,7 +4291,6 @@ riedstadt/partys/
 riedstadt/techno-partys/
 riedstadt/80er-90er-partys/
 riedstadt/silvester-partys/
-riedstadt/latin-partys/
 riegel-am-kaiserstuhl/partys/
 riegel-am-kaiserstuhl/80er-90er-partys/
 riesa/partys/
@@ -4331,7 +4322,6 @@ rodgau/partys/
 rodgau/techno-partys/
 rodgau/80er-90er-partys/
 rodgau/silvester-partys/
-rodgau/latin-partys/
 ronnenberg/partys/
 ronnenberg/techno-partys/
 ronnenberg/elektro-partys/
@@ -4353,6 +4343,8 @@ rotenburg-wuemme/wave-partys/
 rotenburg-wuemme/ue30-partys/
 rotenburg-wuemme/silvester-partys/
 roth/partys/
+roth/techno-partys/
+roth/80er-90er-partys/
 roth/silvester-partys/
 rottenburg-am-neckar/partys/
 rottenburg-am-neckar/techno-partys/
@@ -4360,6 +4352,7 @@ rosswein/partys/
 rosswein/rock-partys/
 rosswein/80er-90er-partys/
 rudolstadt/partys/
+rudolstadt/techno-partys/
 rudolstadt/schlager-partys/
 rudolstadt/silvester-partys/
 rust/partys/
@@ -4385,8 +4378,8 @@ ruesselsheim-am-main/partys/
 ruesselsheim-am-main/techno-partys/
 ruesselsheim-am-main/80er-90er-partys/
 ruesselsheim-am-main/silvester-partys/
-ruesselsheim-am-main/latin-partys/
 saalfeld/partys/
+saalfeld/techno-partys/
 saalfeld/schlager-partys/
 saalfeld/silvester-partys/
 saarburg/partys/
@@ -4487,6 +4480,8 @@ schortens/ue30-partys/
 schotten/partys/
 schwaan/partys/
 schwabach/partys/
+schwabach/techno-partys/
+schwabach/80er-90er-partys/
 schwabach/silvester-partys/
 schwaikheim/partys/
 schwaikheim/techno-partys/
@@ -4494,6 +4489,7 @@ schwalmstadt/partys/
 schwandorf/partys/
 schwandorf/techno-partys/
 schwarzburg/partys/
+schwarzburg/techno-partys/
 schwarzburg/schlager-partys/
 schwarzburg/silvester-partys/
 schweinfurt/partys/
@@ -4538,7 +4534,6 @@ seeheim-jugenheim/partys/
 seeheim-jugenheim/techno-partys/
 seeheim-jugenheim/80er-90er-partys/
 seeheim-jugenheim/silvester-partys/
-seeheim-jugenheim/latin-partys/
 seelze/partys/
 seelze/techno-partys/
 seelze/elektro-partys/
@@ -4563,6 +4558,7 @@ sehnde/ue30-partys/
 sehnde/silvester-partys/
 seiffen/partys/
 seitenroda/partys/
+seitenroda/techno-partys/
 seitenroda/schlager-partys/
 seitenroda/silvester-partys/
 selb/partys/
@@ -4570,7 +4566,6 @@ seligenstadt/partys/
 seligenstadt/techno-partys/
 seligenstadt/80er-90er-partys/
 seligenstadt/silvester-partys/
-seligenstadt/latin-partys/
 selm/partys/
 selm/techno-partys/
 selm/elektro-partys/
@@ -4707,6 +4702,7 @@ stuttgart/techno-partys/
 stuttgart/silvester-partys/
 suderburg/partys/
 suhl/partys/
+suhl/techno-partys/
 suhl/silvester-partys/
 sulingen/partys/
 sulingen/rock-partys/
@@ -4732,7 +4728,6 @@ taunusstein/partys/
 taunusstein/techno-partys/
 taunusstein/80er-90er-partys/
 taunusstein/silvester-partys/
-taunusstein/latin-partys/
 tecklenburg/partys/
 tecklenburg/techno-partys/
 tecklenburg/rock-partys/
@@ -4872,7 +4867,6 @@ villmar/partys/
 villmar/techno-partys/
 villmar/80er-90er-partys/
 villmar/silvester-partys/
-villmar/latin-partys/
 visbek/partys/
 visbek/elektro-partys/
 visbek/rock-partys/
@@ -4972,6 +4966,7 @@ weilheim-in-oberbayern/elektro-partys/
 weilheim-in-oberbayern/80er-90er-partys/
 weilheim-in-oberbayern/silvester-partys/
 weimar/partys/
+weimar/techno-partys/
 weimar/schlager-partys/
 weimar/jazz-partys/
 weimar/silvester-partys/
@@ -4982,6 +4977,8 @@ weinheim/silvester-partys/
 weinstadt/partys/
 weinstadt/techno-partys/
 weissenburg-in-bayern/partys/
+weissenburg-in-bayern/techno-partys/
+weissenburg-in-bayern/80er-90er-partys/
 weissenburg-in-bayern/silvester-partys/
 weissenfels/partys/
 weissenfels/techno-partys/
@@ -5059,7 +5056,6 @@ wiesbaden/partys/
 wiesbaden/techno-partys/
 wiesbaden/80er-90er-partys/
 wiesbaden/silvester-partys/
-wiesbaden/latin-partys/
 wiesensteig/partys/
 wiesensteig/techno-partys/
 wiesloch/partys/
@@ -5169,6 +5165,8 @@ zell-im-fichtelgebirge/partys/
 zeulenroda-triebes/partys/
 ziesar/partys/
 zirndorf/partys/
+zirndorf/techno-partys/
+zirndorf/80er-90er-partys/
 zirndorf/silvester-partys/
 zittau/partys/
 zwickau/partys/
@@ -5194,7 +5192,6 @@ chemnitz/weihnachtsmaerkte/
 dresden/weihnachtsmaerkte/
 duesseldorf/weihnachtsmaerkte/
 essen/weihnachtsmaerkte/
-frankfurt-am-main/weihnachtsmaerkte/
 freiburg-im-breisgau/weihnachtsmaerkte/
 goslar/weihnachtsmaerkte/
 goerlitz/weihnachtsmaerkte/
@@ -5205,13 +5202,11 @@ hamm/weihnachtsmaerkte/
 hannover/weihnachtsmaerkte/
 holzminden/weihnachtsmaerkte/
 husum/weihnachtsmaerkte/
-jena/weihnachtsmaerkte/
 kaiserslautern/weihnachtsmaerkte/
 karlsruhe/weihnachtsmaerkte/
 koblenz/weihnachtsmaerkte/
 koeln/weihnachtsmaerkte/
 leipzig/weihnachtsmaerkte/
-ludwigsburg/weihnachtsmaerkte/
 luebeck/weihnachtsmaerkte/
 magdeburg/weihnachtsmaerkte/
 mainz/weihnachtsmaerkte/
@@ -5219,15 +5214,10 @@ muenchen/weihnachtsmaerkte/
 muenster/weihnachtsmaerkte/
 neu-ulm/weihnachtsmaerkte/
 nuernberg/weihnachtsmaerkte/
-osnabrueck/weihnachtsmaerkte/
-pforzheim/weihnachtsmaerkte/
 potsdam/weihnachtsmaerkte/
 ravensburg/weihnachtsmaerkte/
-rostock/weihnachtsmaerkte/
 schwerin/weihnachtsmaerkte/
 stuttgart/weihnachtsmaerkte/
-unna/weihnachtsmaerkte/
-verden-aller/weihnachtsmaerkte/
 wolfsburg/weihnachtsmaerkte/
 wuppertal/weihnachtsmaerkte/
 aachen/80er-90er-partys/
@@ -5295,14 +5285,11 @@ ankara/konzerte/
 annaberg-buchholz/
 annaberg-buchholz/feste/
 annaberg-buchholz/wochenende/
-ansbach/80er-90er-partys/
 ansbach/hip-hop-partys/
 ansbach/rock-partys/
-ansbach/techno-partys/
 antwerpen/
 antwerpen/ausstellungen/
 apolda/konzerte/
-apolda/techno-partys/
 apolda/theater/
 arnsberg/
 arnsberg/fuehrungen/
@@ -5311,11 +5298,11 @@ arnsberg/techno-partys/
 arnstadt/
 arnstadt/konzerte/
 arnstadt/rock-partys/
-arnstadt/techno-partys/
 arnstadt/theater/
 arnstadt/wochenende/
 arnstein/ue30-partys/
 aschaffenburg/folk-weltmusik-konzerte/
+aschaffenburg/latin-partys/
 aschaffenburg/rock-partys/
 aschaffenburg/theater/
 aschersleben/ue30-partys/
@@ -5358,7 +5345,6 @@ bad-arolsen/hip-hop-partys/
 bad-arolsen/ue30-partys/
 bad-belzig/elektro-partys/
 bad-blankenburg/rock-partys/
-bad-blankenburg/techno-partys/
 bad-doberan/techno-partys/
 bad-frankenhausen/rock-partys/
 bad-freienwalde-oder/partys/
@@ -5378,6 +5364,7 @@ bad-hersfeld/rock-pop-konzerte/
 bad-hersfeld/theater/
 bad-homburg-vor-der-hoehe/
 bad-homburg-vor-der-hoehe/hip-hop-partys/
+bad-homburg-vor-der-hoehe/latin-partys/
 bad-homburg-vor-der-hoehe/rock-partys/
 bad-karlshafen/hip-hop-partys/
 bad-karlshafen/ue30-partys/
@@ -5405,23 +5392,23 @@ bad-sassendorf/hip-hop-partys/
 bad-sassendorf/techno-partys/
 bad-sassendorf/ue30-partys/
 bad-saulgau/partys/
+bad-schwalbach/latin-partys/
 bad-segeberg/jazz-partys/
 bad-segeberg/schlager-partys/
 bad-segeberg/wave-partys/
 bad-soden-am-taunus/
 bad-soden-am-taunus/hip-hop-partys/
+bad-soden-am-taunus/latin-partys/
 bad-soden-am-taunus/rock-partys/
 bad-suelze/techno-partys/
 bad-toelz/rock-partys/
 bad-toelz/ue30-partys/
 bad-vilbel/
 bad-vilbel/hip-hop-partys/
+bad-vilbel/latin-partys/
 bad-vilbel/rock-partys/
-bad-windsheim/80er-90er-partys/
 bad-windsheim/hip-hop-partys/
 bad-windsheim/rock-partys/
-bad-windsheim/techno-partys/
-bad-zwischenahn/klassik-konzerte/
 badbergen/elektro-partys/
 badbergen/hip-hop-partys/
 baden-baden/fuehrungen/
@@ -5485,6 +5472,7 @@ benediktbeuern/ue30-partys/
 bensheim/blues-konzerte/
 bensheim/fuehrungen/
 bensheim/hip-hop-partys/
+bensheim/latin-partys/
 bensheim/punk-metal-konzerte/
 bensheim/rock-partys/
 bensheim/schlager-partys/
@@ -5510,6 +5498,7 @@ berlin/hip-hop-partys/
 berlin/kino/
 berlin/kunst/
 berlin/latin-partys/
+berlin/maerkte/
 berlin/museen/
 berlin/singles/
 bern/
@@ -5650,7 +5639,6 @@ bremen/hip-hop-partys/
 bremen/indie-partys/
 bremen/jazz-partys/
 bremen/kunst/
-bremen/lesungen/
 bremen/museen/
 bremen/techno-partys/
 bremen/ue30-partys/
@@ -5667,6 +5655,7 @@ brilon/rock-partys/
 brilon/ue30-partys/
 bruchkoebel/
 bruchkoebel/konzerte/
+bruchkoebel/latin-partys/
 bruchkoebel/lesungen/
 bruchkoebel/rock-partys/
 bruchsal/
@@ -5693,6 +5682,7 @@ buedelsdorf/fuehrungen/
 buedelsdorf/rock-partys/
 buedelsdorf/techno-partys/
 buedelsdorf/ue30-partys/
+buedingen/latin-partys/
 buehl/kinder/
 buehl/klassik-konzerte/
 bueren/
@@ -5710,6 +5700,7 @@ burladingen/wochenende/
 busdorf/
 busdorf/rock-partys/
 busdorf/ue30-partys/
+butzbach/latin-partys/
 buxtehude/ausstellungen/
 buxtehude/jazz-partys/
 buxtehude/wave-partys/
@@ -5766,7 +5757,6 @@ cuxhaven/80er-90er-partys/
 cuxhaven/ausstellungen/
 cuxhaven/jazz-partys/
 cuxhaven/theater/
-cuxhaven/ue30-partys/
 dachau/lesungen/
 dachau/ue30-partys/
 dallas/
@@ -5780,6 +5770,7 @@ darmstadt/demonstrationen/
 darmstadt/folk-weltmusik-konzerte/
 darmstadt/fuehrungen/
 darmstadt/hip-hop-partys/
+darmstadt/latin-partys/
 darmstadt/schlager-partys/
 darmstadt/singer-songwriter-konzerte/
 datteln/
@@ -5850,6 +5841,7 @@ dossenheim/rock-partys/
 dossenheim/singles/
 dreieich/hip-hop-partys/
 dreieich/konzerte/
+dreieich/latin-partys/
 dreieich/rock-partys/
 dreieich/rock-pop-konzerte/
 dresden/blues-konzerte/
@@ -5942,12 +5934,15 @@ elstal/freizeitparks/
 elstal/rock-partys/
 elstal/ue30-partys/
 eltville-am-rhein/hip-hop-partys/
+eltville-am-rhein/latin-partys/
 eltville-am-rhein/rock-partys/
 emden/demonstrationen/
 emden/sport/
 emmendingen/jazz-konzerte/
 emmendingen/rock-pop-konzerte/
 emmendingen/theater/
+emmerich-am-rhein/
+emmerich-am-rhein/ausstellungen/
 engelskirchen/
 engelskirchen/jazz-partys/
 engelskirchen/kinder/
@@ -5968,7 +5963,6 @@ erfurt/elektro-partys/
 erfurt/hip-hop-partys/
 erfurt/indie-konzerte/
 erfurt/indie-partys/
-erfurt/lesungen/
 erfurt/singer-songwriter-konzerte/
 erfurt/weihnachtsmaerkte/
 erkelenz/hip-hop-partys/
@@ -5986,10 +5980,10 @@ erlangen/elektro-partys/
 erlangen/hip-hop-partys/
 erlangen/latin-partys/
 erlangen/rock-partys/
-erlangen/techno-partys/
 erlangen/wochenende/
 eschborn/
 eschborn/hip-hop-partys/
+eschborn/latin-partys/
 eschborn/rock-partys/
 eschwege/techno-partys/
 eschweiler/80er-90er-partys/
@@ -6032,12 +6026,12 @@ forchheim/hip-hop-partys/
 forchheim/latin-partys/
 forchheim/lesungen/
 forchheim/rock-partys/
-forchheim/techno-partys/
 forchheim/theater/
 fort-worth/
 fort-worth/konzerte/
 frankenthal-pfalz/80er-90er-partys/
 frankenthal-pfalz/rock-partys/
+frankfurt-am-main/feste/
 frankfurt-am-main/fuehrungen/
 frankfurt-am-main/indie-konzerte/
 frankfurt-am-main/indie-partys/
@@ -6048,6 +6042,7 @@ frankfurt-am-main/schlager-partys/
 frankfurt-am-main/singer-songwriter-konzerte/
 frankfurt-am-main/sport/
 frankfurt-am-main/wave-partys/
+frankfurt-am-main/weihnachtsmaerkte/
 frankfurt-oder/fuehrungen/
 frankfurt-oder/lesungen/
 frechen/
@@ -6071,8 +6066,10 @@ fresno/
 fresno/konzerte/
 freyburg-unstrut/ue30-partys/
 freyburg-unstrut/wave-partys/
+friedberg-hessen/latin-partys/
 friedrichsdorf/
 friedrichsdorf/hip-hop-partys/
+friedrichsdorf/latin-partys/
 friedrichsdorf/rock-partys/
 friedrichshafen/
 friedrichshafen/fuehrungen/
@@ -6095,7 +6092,6 @@ fuerth/hip-hop-partys/
 fuerth/latin-partys/
 fuerth/rock-partys/
 fuerth/schlager-partys/
-fuerth/techno-partys/
 fulda/indie-partys/
 fulda/konzerte/
 fulda/partys/
@@ -6126,6 +6122,7 @@ geldern/jazz-partys/
 geldern/ue30-partys/
 geldern/wave-partys/
 gelnhausen/
+gelnhausen/latin-partys/
 gelsenkirchen/80er-90er-partys/
 gelsenkirchen/feste/
 gelsenkirchen/hip-hop-partys/
@@ -6178,6 +6175,7 @@ glasgow/konzerte/
 glashuette/80er-90er-partys/
 glashuette/rock-partys/
 glauburg/
+glauburg/latin-partys/
 glauburg/museen/
 glauchau/elektro-partys/
 glinde/jazz-partys/
@@ -6235,6 +6233,7 @@ grevenbroich/weihnachtsmaerkte/
 gronau-westf/elektro-partys/
 gronau-westf/kinder/
 gronau-westf/konzerte/
+gross-umstadt/latin-partys/
 gross-umstadt/rock-partys/
 grossenkneten/80er-90er-partys/
 grossenkneten/elektro-partys/
@@ -6295,13 +6294,13 @@ hamburg/hip-hop-partys/
 hamburg/indie-partys/
 hamburg/kunst/
 hamburg/schlager-partys/
+hamburg/sport/
 hamburg/tag-der-offenen-tuer/
 hamburg/wave-partys/
 hameln/kinder/
 hameln/klassik-konzerte/
 hameln/wochenende/
 hamm/80er-90er-partys/
-hamm/feste/
 hamm/kinder/
 hamm/lesungen/
 hamm/shopping/
@@ -6311,6 +6310,7 @@ hanau/blues-konzerte/
 hanau/hip-hop-partys/
 hanau/jazz-konzerte/
 hanau/kinder/
+hanau/latin-partys/
 hanau/rock-partys/
 hann-muenden/
 hannover/blues-konzerte/
@@ -6346,6 +6346,7 @@ hatten/techno-partys/
 hatten/ue30-partys/
 hattersheim-am-main/
 hattersheim-am-main/hip-hop-partys/
+hattersheim-am-main/latin-partys/
 hattersheim-am-main/rock-partys/
 hattingen/80er-90er-partys/
 hattingen/hip-hop-partys/
@@ -6365,7 +6366,6 @@ heidelberg/kino/
 heidelberg/lesungen/
 heidelberg/rock-pop-konzerte/
 heidelberg/singer-songwriter-konzerte/
-heidelberg/sport/
 heidelberg/ue30-partys/
 heidenheim-an-der-brenz/theater/
 heikendorf/rock-partys/
@@ -6405,10 +6405,8 @@ herne/80er-90er-partys/
 herne/indie-partys/
 herne/kinder/
 herne/techno-partys/
-hersbruck/80er-90er-partys/
 hersbruck/hip-hop-partys/
 hersbruck/rock-partys/
-hersbruck/techno-partys/
 herten/80er-90er-partys/
 herten/hip-hop-partys/
 herten/indie-partys/
@@ -6491,10 +6489,10 @@ ibbenbueren/hip-hop-partys/
 idstedt/rock-partys/
 idstedt/ue30-partys/
 idstein/hip-hop-partys/
+idstein/latin-partys/
 idstein/rock-partys/
 ilmenau/lesungen/
 ilmenau/rock-partys/
-ilmenau/techno-partys/
 ilsenburg/schlager-partys/
 immenhausen/
 immenhausen/konzerte/
@@ -6502,6 +6500,7 @@ indianapolis/
 indianapolis/konzerte/
 ingelheim-am-rhein/kinder/
 ingelheim-am-rhein/klassik-konzerte/
+ingelheim-am-rhein/latin-partys/
 ingelheim-am-rhein/rock-partys/
 ingolstadt/fuehrungen/
 ingolstadt/theater/
@@ -6542,7 +6541,7 @@ jena/indie-konzerte/
 jena/jazz-konzerte/
 jena/klassik-konzerte/
 jena/punk-metal-konzerte/
-jena/techno-partys/
+jena/weihnachtsmaerkte/
 jesteburg/jazz-partys/
 jesteburg/wave-partys/
 jever/
@@ -6574,6 +6573,7 @@ kansas-city/
 kansas-city/ausstellungen/
 karben/
 karben/hip-hop-partys/
+karben/latin-partys/
 karben/rock-partys/
 karlsruhe/demonstrationen/
 karlsruhe/folk-weltmusik-konzerte/
@@ -6582,6 +6582,7 @@ karlsruhe/volksfeste/
 kassel/flohmaerkte/
 kassel/hip-hop-partys/
 kassel/kinder/
+kassel/kino/
 kassel/lesungen/
 kassel/maerkte/
 kassel/theater/
@@ -6655,9 +6656,9 @@ koenigs-wusterhausen/rock-partys/
 koenigs-wusterhausen/schlager-partys/
 koenigs-wusterhausen/ue30-partys/
 koenigsee/rock-partys/
-koenigsee/techno-partys/
 koenigslutter-am-elm/weihnachtsmaerkte/
 koenigstein/hip-hop-partys/
+koenigstein/latin-partys/
 koenigstein/rock-partys/
 koenigswinter/
 koenigswinter/lesungen/
@@ -6684,7 +6685,6 @@ krakau/punk-metal-partys/
 krakau/techno-partys/
 krakow-am-see/techno-partys/
 kranichfeld/rock-partys/
-kranichfeld/techno-partys/
 krefeld/fuehrungen/
 krefeld/hip-hop-partys/
 krefeld/jazz-konzerte/
@@ -6697,6 +6697,7 @@ kriebstein/
 kronberg-im-taunus/
 kronberg-im-taunus/fuehrungen/
 kronberg-im-taunus/hip-hop-partys/
+kronberg-im-taunus/latin-partys/
 kronberg-im-taunus/rock-partys/
 krummhoern/
 krummhoern/fuehrungen/
@@ -6733,6 +6734,7 @@ landshut/wochenende/
 langballig/
 langen-hessen/
 langen-hessen/hip-hop-partys/
+langen-hessen/latin-partys/
 langen-hessen/rock-partys/
 langenargen/partys/
 langenfeld-rheinland/80er-90er-partys/
@@ -6744,10 +6746,8 @@ langenfeld-rheinland/wochenende/
 lappersdorf/elektro-partys/
 las-vegas/
 las-vegas/konzerte/
-lauf-an-der-pegnitz/80er-90er-partys/
 lauf-an-der-pegnitz/hip-hop-partys/
 lauf-an-der-pegnitz/rock-partys/
-lauf-an-der-pegnitz/techno-partys/
 laupheim/
 laupheim/fuehrungen/
 lauterbach-hessen/partys/
@@ -6820,6 +6820,7 @@ limburg-an-der-lahn/klassik-konzerte/
 limburg-an-der-lahn/konzerte/
 limburg-an-der-lahn/lesungen/
 limburg-an-der-lahn/rock-pop-konzerte/
+limburg-an-der-lahn/theater/
 limburg-an-der-lahn/wochenende/
 lindau-bodensee/
 lindau-bodensee/fuehrungen/
@@ -6885,6 +6886,7 @@ ludwigsburg/ausstellungen/
 ludwigsburg/jazz-konzerte/
 ludwigsburg/konzerte/
 ludwigsburg/lesungen/
+ludwigsburg/weihnachtsmaerkte/
 ludwigsfelde/rock-partys/
 ludwigsfelde/schlager-partys/
 ludwigsfelde/ue30-partys/
@@ -6969,6 +6971,7 @@ mainz/hip-hop-partys/
 mainz/indie-konzerte/
 mainz/jazz-konzerte/
 mainz/kino/
+mainz/latin-partys/
 mainz/lesungen/
 mainz/rock-partys/
 mainz/schlager-partys/
@@ -7058,6 +7061,7 @@ merseburg/wave-partys/
 mesa/
 mesa/konzerte/
 messel/hip-hop-partys/
+messel/latin-partys/
 messel/rock-partys/
 messkirch/partys/
 mettingen/80er-90er-partys/
@@ -7089,7 +7093,6 @@ minden/wochenende/
 moelln/jazz-partys/
 moelln/schlager-partys/
 moelln/wave-partys/
-moenchengladbach/ausstellungen/
 moenchengladbach/hip-hop-partys/
 moenchengladbach/jazz-konzerte/
 moenchengladbach/jazz-partys/
@@ -7123,6 +7126,7 @@ mueglitztal/rock-partys/
 muehlhausen-thueringen/punk-metal-konzerte/
 muehlhausen-thueringen/rock-partys/
 muehlheim-am-main/hip-hop-partys/
+muehlheim-am-main/latin-partys/
 muehlheim-am-main/rock-partys/
 muelheim-an-der-ruhr/feste/
 muelheim-an-der-ruhr/hip-hop-partys/
@@ -7140,7 +7144,6 @@ muenchen/indie-konzerte/
 muenchen/latin-partys/
 muenchen/punk-metal-konzerte/
 muenchen/punk-metal-partys/
-muenchen/singer-songwriter-konzerte/
 muenchen/wave-partys/
 muenster/demonstrationen/
 muenster/elektro-partys/
@@ -7164,9 +7167,11 @@ neckarsulm/kino/
 nettetal/ue30-partys/
 nettetal/wave-partys/
 neu-anspach/hip-hop-partys/
+neu-anspach/latin-partys/
 neu-anspach/rock-partys/
 neu-isenburg/
 neu-isenburg/hip-hop-partys/
+neu-isenburg/latin-partys/
 neu-isenburg/rock-partys/
 neu-ulm/klassik-konzerte/
 neu-ulm/kunst/
@@ -7182,10 +7187,8 @@ neukirchen-vluyn/schlager-partys/
 neukirchen-vluyn/ue30-partys/
 neukirchen-vluyn/wave-partys/
 neukirchen/
-neumarkt-in-der-oberpfalz/80er-90er-partys/
 neumarkt-in-der-oberpfalz/hip-hop-partys/
 neumarkt-in-der-oberpfalz/rock-partys/
-neumarkt-in-der-oberpfalz/techno-partys/
 neumuenster/ausstellungen/
 neumuenster/flohmaerkte/
 neumuenster/maerkte/
@@ -7223,6 +7226,7 @@ new-york/fuehrungen/
 new-york/kinder/
 new-york/konzerte/
 new-york/messen/
+nidda/latin-partys/
 niebuell/
 niebuell/ausstellungen/
 nienburg-weser/indie-partys/
@@ -7248,12 +7252,10 @@ northeim/techno-partys/
 northeim/ue30-partys/
 nossen/techno-partys/
 nuernberg/demonstrationen/
-nuernberg/elektro-partys/
 nuernberg/festivals/
 nuernberg/hip-hop-konzerte/
 nuernberg/jazz-konzerte/
 nuernberg/maerkte/
-nuernberg/wave-partys/
 nuertingen/
 nuertingen/kinder/
 nuertingen/theater/
@@ -7267,10 +7269,13 @@ oberhausen/lesungen/
 oberhausen/punk-metal-partys/
 oberhausen/ue30-partys/
 oberhausen/wochenende/
+obernburg-a-main/latin-partys/
 obernburg-a-main/rock-partys/
 oberursel-taunus/hip-hop-partys/
+oberursel-taunus/latin-partys/
 oberursel-taunus/rock-partys/
 oberursel/hip-hop-partys/
+oberursel/latin-partys/
 oberursel/rock-partys/
 oberwesel/
 oberwesel/80er-90er-partys/
@@ -7288,6 +7293,7 @@ oerlinghausen/ue30-partys/
 oerlinghausen/wave-partys/
 offenbach-am-main/hip-hop-partys/
 offenbach-am-main/kinder/
+offenbach-am-main/latin-partys/
 offenbach-am-main/rock-partys/
 offenbach-am-main/weihnachtsmaerkte/
 offenbach-am-main/wochenende/
@@ -7316,6 +7322,7 @@ oslo/ausstellungen/
 oslo/konzerte/
 osnabrueck/blues-konzerte/
 osnabrueck/chorkonzerte/
+osnabrueck/feste/
 osnabrueck/flohmaerkte/
 osnabrueck/hip-hop-konzerte/
 osnabrueck/jazz-konzerte/
@@ -7324,6 +7331,7 @@ osnabrueck/latin-partys/
 osnabrueck/maerkte/
 osnabrueck/singer-songwriter-konzerte/
 osnabrueck/sport/
+osnabrueck/weihnachtsmaerkte/
 ostercappeln/80er-90er-partys/
 ostercappeln/elektro-partys/
 ostercappeln/hip-hop-partys/
@@ -7394,6 +7402,7 @@ pfaffenhofen-an-der-ilm/ue30-partys/
 pforzheim/demonstrationen/
 pforzheim/fuehrungen/
 pforzheim/lesungen/
+pforzheim/weihnachtsmaerkte/
 philadelphia/
 philadelphia/elektro-partys/
 philadelphia/konzerte/
@@ -7437,7 +7446,6 @@ pottenstein/elektro-partys/
 pottenstein/hip-hop-partys/
 pottenstein/latin-partys/
 pottenstein/rock-partys/
-pottenstein/techno-partys/
 prag/
 prag/ausstellungen/
 prag/klassik-konzerte/
@@ -7558,6 +7566,7 @@ riedbach/latin-partys/
 riedbach/techno-partys/
 riedstadt/
 riedstadt/hip-hop-partys/
+riedstadt/latin-partys/
 riedstadt/lesungen/
 riedstadt/rock-partys/
 riedstadt/schlager-partys/
@@ -7571,6 +7580,7 @@ ritterhude/kinder/
 ritterhude/techno-partys/
 ritterhude/ue30-partys/
 rodgau/hip-hop-partys/
+rodgau/latin-partys/
 rodgau/rock-partys/
 rodgau/wochenende/
 roedental/latin-partys/
@@ -7597,14 +7607,13 @@ rostock/lesungen/
 rostock/punk-metal-konzerte/
 rostock/techno-partys/
 rostock/wave-partys/
+rostock/weihnachtsmaerkte/
 rotenburg-wuemme/80er-90er-partys/
 rotenburg-wuemme/elektro-partys/
 rotenburg-wuemme/indie-partys/
 rotenburg-wuemme/techno-partys/
-roth/80er-90er-partys/
 roth/hip-hop-partys/
 roth/rock-partys/
-roth/techno-partys/
 rotterdam/
 rotterdam/ausstellungen/
 rotterdam/konzerte/
@@ -7612,7 +7621,6 @@ rottweil/partys/
 rudolstadt/
 rudolstadt/fuehrungen/
 rudolstadt/rock-partys/
-rudolstadt/techno-partys/
 ruedersdorf-bei-berlin/rock-partys/
 ruedersdorf-bei-berlin/schlager-partys/
 ruedersdorf-bei-berlin/ue30-partys/
@@ -7622,11 +7630,11 @@ ruesselsheim-am-main/fuehrungen/
 ruesselsheim-am-main/hip-hop-partys/
 ruesselsheim-am-main/kneipen/
 ruesselsheim-am-main/konzerte/
+ruesselsheim-am-main/latin-partys/
 ruesselsheim-am-main/rock-partys/
 ruesselsheim-am-main/rock-pop-konzerte/
 saalfeld/
 saalfeld/rock-partys/
-saalfeld/techno-partys/
 saarbruecken/demonstrationen/
 saarbruecken/fuehrungen/
 saarbruecken/partys/
@@ -7698,10 +7706,8 @@ schortens/
 schortens/weihnachtsmaerkte/
 schwaan/techno-partys/
 schwabach/
-schwabach/80er-90er-partys/
 schwabach/hip-hop-partys/
 schwabach/rock-partys/
-schwabach/techno-partys/
 schwaebisch-gmuend/elektro-partys/
 schwaebisch-hall/demonstrationen/
 schwaebisch-hall/fuehrungen/
@@ -7710,7 +7716,6 @@ schwaebisch-hall/lesungen/
 schwaebisch-hall/wochenende/
 schwandorf/elektro-partys/
 schwarzburg/rock-partys/
-schwarzburg/techno-partys/
 schwedt-oder/
 schwedt-oder/kinder/
 schwedt-oder/konzerte/
@@ -7747,6 +7752,7 @@ schwielowsee/ue30-partys/
 seattle/
 seattle/ausstellungen/
 seeheim-jugenheim/hip-hop-partys/
+seeheim-jugenheim/latin-partys/
 seeheim-jugenheim/rock-partys/
 seeheim-jugenheim/schlager-partys/
 seelze/
@@ -7762,11 +7768,11 @@ seiffen/rock-partys/
 seiffen/techno-partys/
 seitenroda/
 seitenroda/rock-partys/
-seitenroda/techno-partys/
 seitenroda/weihnachtsmaerkte/
 selb/
 selb/fuehrungen/
 seligenstadt/
+seligenstadt/latin-partys/
 seligenstadt/rock-partys/
 selm/
 selm/80er-90er-partys/
@@ -7882,7 +7888,6 @@ stuttgart/singer-songwriter-konzerte/
 suedharz/schlager-partys/
 suhl/folk-weltmusik-konzerte/
 suhl/rock-partys/
-suhl/techno-partys/
 suhl/wochenende/
 suhlendorf/partys/
 sulingen/80er-90er-partys/
@@ -7901,6 +7906,7 @@ sylt/
 tallinn/
 tallinn/ausstellungen/
 taunusstein/hip-hop-partys/
+taunusstein/latin-partys/
 taunusstein/rock-partys/
 tecklenburg/80er-90er-partys/
 tecklenburg/elektro-partys/
@@ -7972,6 +7978,7 @@ unna/kinder/
 unna/konzerte/
 unna/schlager-partys/
 unna/theater/
+unna/weihnachtsmaerkte/
 unna/wochenende/
 unterfoehring/ausstellungen/
 unterfoehring/konzerte/
@@ -8002,6 +8009,7 @@ verden-aller/elektro-partys/
 verden-aller/indie-partys/
 verden-aller/techno-partys/
 verden-aller/ue30-partys/
+verden-aller/weihnachtsmaerkte/
 verden/
 verden/80er-90er-partys/
 verden/elektro-partys/
@@ -8021,6 +8029,7 @@ villingen-schwenningen/jazz-konzerte/
 villingen-schwenningen/kino/
 villingen-schwenningen/lesungen/
 villingen-schwenningen/wochenende/
+villmar/latin-partys/
 vilnius/
 vilnius/konzerte/
 visbek/
@@ -8098,7 +8107,6 @@ weimar/klassik-konzerte/
 weimar/lesungen/
 weimar/punk-metal-konzerte/
 weimar/rock-partys/
-weimar/techno-partys/
 weimar/wochenende/
 weingarten/
 weingarten/partys/
@@ -8108,10 +8116,8 @@ weinheim/rock-partys/
 weinheim/wochenende/
 weinstadt/
 weinstadt/kino/
-weissenburg-in-bayern/80er-90er-partys/
 weissenburg-in-bayern/hip-hop-partys/
 weissenburg-in-bayern/rock-partys/
-weissenburg-in-bayern/techno-partys/
 weissenfels/rock-pop-konzerte/
 weissenfels/ue30-partys/
 weissenfels/wave-partys/
@@ -8173,6 +8179,7 @@ wiesbaden/demonstrationen/
 wiesbaden/fuehrungen/
 wiesbaden/hip-hop-partys/
 wiesbaden/kino/
+wiesbaden/latin-partys/
 wiesbaden/lesungen/
 wiesbaden/rock-partys/
 wiesbaden/singles/
@@ -8251,11 +8258,9 @@ zeil-a-main/techno-partys/
 zeitz/ue30-partys/
 zeitz/wave-partys/
 zirndorf/
-zirndorf/80er-90er-partys/
 zirndorf/freizeitparks/
 zirndorf/hip-hop-partys/
 zirndorf/rock-partys/
-zirndorf/techno-partys/
 zuelpich/hip-hop-partys/
 zuerich/partys/
 zweibruecken/kinder/
