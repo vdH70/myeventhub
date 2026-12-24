@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ol-schlosshoefe-20261007-spiel-am-goldenen-piano-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -133,15 +116,40 @@ URL:https://www.schlosshoefe-oldenburg.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ol-schlosshoefe-20261223-der-weihnachtsmann-ist-zu-besuch@myeventhub.de
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=Europe/Berlin:20261223T150000
-DTEND;TZID=Europe/Berlin:20261223T170000
-SUMMARY:Der Weihnachtsmann ist zu Besuch
+UID:ol-schlosshoefe-20261224-das-goldene-piano-beginn@myeventhub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Beginn: Das goldene Piano
 LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
-DESCRIPTION:Besuch des Weihnachtsmanns von 15:00 bis 18:00 Uhr.\nEnde: laut
-  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
- w.schlosshoefe-oldenburg.de/events/
+DESCRIPTION:Laufende Aktion im Center seit 07.10.2026 (Seite: '7.10.2026 bi
+ s 31.3.2027')\nLaufzeit: 24.12.2026 bis 31.3.2027\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261224-das-goldene-piano-ende@myeventhub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Letzter Tag: Das goldene Piano
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Laufende Aktion im Center seit 07.10.2026 (Seite: '7.10.2026 bi
+ s 31.3.2027')\nLaufzeit: 24.12.2026 bis 31.3.2027\nQuelle (bitte vor dem B
+ esuch prüfen): https://www.schlosshoefe-oldenburg.de/events/
+URL:https://www.schlosshoefe-oldenburg.de/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ol-schlosshoefe-20261224-weihnachtszeit-mit-programm@myeventhub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Weihnachtszeit mit Programm
+LOCATION:Schlosshöfe Oldenburg\, Schloßplatz 3\, 26122 Oldenburg
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.schlosshoefe
+ -oldenburg.de/events/
 URL:https://www.schlosshoefe-oldenburg.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT

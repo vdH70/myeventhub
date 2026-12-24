@@ -28,22 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mz-unterhaus-20261223-2000-stephan-bauer-weihnachten-faellt-aus-josef-g
- esteht@myeventhub.de
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Berlin:20261223T200000
-DTEND;TZID=Europe/Berlin:20261223T220000
-SUMMARY:Stephan Bauer: Weihnachten fällt aus! Josef gesteht alles! (ausver
- kauft)
-LOCATION:unterhaus – Mainzer Forum-Theater\, Münsterstraße 7\, 55116 Ma
- inz
-DESCRIPTION:Comedy im unterhaus Mainz.\nEnde: laut Quelle nicht angegeben\n
- Ausverkauft\nQuelle (bitte vor dem Besuch prüfen): https://www.unterhaus-
- mainz.de/kalender/
-URL:https://www.unterhaus-mainz.de/kalender/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mz-halle-45-20261226-zensation-chinas-grossmeister-der-balance@myeventh
  ub.de
 DTSTAMP:20261214T000000Z
@@ -2984,16 +2968,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mz-unterhaus-20261216-2000-luisa-charlotte-schulz-stabil-instabil@myeve
  nthub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Berlin:20270523T190000
 DTEND;TZID=Europe/Berlin:20270523T210000
-SUMMARY:Luisa Charlotte Schulz: Stabil instabil (ausverkauft)
+SUMMARY:ABGESAGT: Luisa Charlotte Schulz: Stabil instabil
 LOCATION:unterhaus – Mainzer Forum-Theater\, Münsterstraße 7\, 55116 Ma
  inz
 DESCRIPTION:Comedy im unterhaus Mainz.\nEnde: laut Quelle nicht angegeben\n
- Ausverkauft\nQuelle (bitte vor dem Besuch prüfen): https://www.unterhaus-
- mainz.de/kalender/
+ Quelle (bitte vor dem Besuch prüfen): https://www.unterhaus-mainz.de/kale
+ nder/
 URL:https://www.unterhaus-mainz.de/kalender/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Luisa Charlotte Schulz: Stabil instabil am 23.5.2027 
+ (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261225T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

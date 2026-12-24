@@ -28,20 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:k-sonic-ballroom-20261223-angelika-express-ploerre-trendfarbe-grau@myev
- enthub.de
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=Europe/Berlin:20261223T210000
-DTEND;TZID=Europe/Berlin:20261223T230000
-SUMMARY:Angelika Express / Plörre / Trendfarbe Grau
-LOCATION:Sonic Ballroom\, Oskar-Jäger-Straße 190\, 50825 Köln
-DESCRIPTION:Einlass 20:00\, Beginn 21:00 Uhr\nEnde: laut Quelle nicht angeg
- eben\nPreis: 18 €\nQuelle (bitte vor dem Besuch prüfen): https://www.so
- nic-ballroom.de/index.php/konzerte
-URL:https://www.sonic-ballroom.de/index.php/konzerte
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:k-helios37-20261225-nurboese@myeventhub.de
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Berlin:20261225T230000
@@ -395,6 +381,19 @@ LOCATION:Helios37\, Heliosstraße 37\, 50825 Köln
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.helios37.de/club
 URL:https://www.helios37.de/club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:k-artheater-20270109-erster-akt-our-first-rave-of-2027-by-bloom-cast-x@
+ myeventhub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ERSTER AKT – Our first Rave of 2027 by BLOOM:CAST x art of urban 
+ life
+LOCATION:Artheater\, Ehrenfeldgürtel 127\, 50823 Köln
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://artheater.de/
+URL:https://artheater.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1122,6 +1121,17 @@ URL:https://www.loftkoeln.de/en/program-en/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:k-artheater-20270129-yara-kaugummizigaretten-tour-teil-2@myeventhub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:yara | kaugummizigaretten tour – Teil 2
+LOCATION:Artheater\, Ehrenfeldgürtel 127\, 50823 Köln
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://artheater.de/
+URL:https://artheater.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:k-kulturbunker-muelheim-20270130-zelemele@myeventhub.de
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T200000
@@ -1337,6 +1347,17 @@ URL:https://www.luxor-koeln.de/programm/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:k-artheater-20270211-neth-priere-cain-europe-tour-2027@myeventhub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:NETH PRIERE CAIN – Europe Tour 2027
+LOCATION:Artheater\, Ehrenfeldgürtel 127\, 50823 Köln
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://artheater.de/
+URL:https://artheater.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:k-luxor-20270212-look-mum-no-computer@myeventhub.de
 DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Berlin:20270212T180000
@@ -1383,6 +1404,18 @@ LOCATION:Helios37\, Heliosstraße 37\, 50825 Köln
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.helios37.de/club
 URL:https://www.helios37.de/club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:k-artheater-20270212-jugo-uerdens-gehst-du-fuer-mich-dumm-tour-27@myeve
+ nthub.de
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Jugo Ürdens | Gehst du für mich DUMM? Tour 27
+LOCATION:Artheater\, Ehrenfeldgürtel 127\, 50823 Köln
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://artheater.de/
+URL:https://artheater.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2802,11 +2835,6 @@ LOCATION:Club Bahnhof Ehrenfeld (CBE) / YUCA\, Bartholomäus-Schink-Straße
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.clubbahnhofe
  hrenfeld.de/events
 URL:https://www.clubbahnhofehrenfeld.de/events
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ABGESAGT: ALLESS am 8.4.2027 (laut Veranstalter)
-TRIGGER;VALUE=DATE-TIME:20261223T170000Z
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
