@@ -28,34 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ef-engelsburg-20261224-1030-maerchentheater-haensel-gretel@myeventhub.d
- e
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Berlin:20261224T103000
-DTEND;TZID=Europe/Berlin:20261224T123000
-SUMMARY:Märchentheater: Hänsel & Gretel
-LOCATION:Café
-DESCRIPTION:Märchentheater für Kinder in der Engelsburg Erfurt.\nEnde: la
- ut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://
- engelsburg.club/programm/
-URL:https://engelsburg.club/programm/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ef-engelsburg-20261224-1400-maerchentheater-der-froschkoenig@myeventhub
- .de
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Berlin:20261224T140000
-DTEND;TZID=Europe/Berlin:20261224T160000
-SUMMARY:Märchentheater: Der Froschkönig
-LOCATION:Café
-DESCRIPTION:Märchentheater für Kinder in der Engelsburg Erfurt.\nEnde: la
- ut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://
- engelsburg.club/programm/
-URL:https://engelsburg.club/programm/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ef-alte-oper-20261227-1500-drei-haselnuesse-fuer-aschenbroedel@myeventh
  ub.de
 DTSTAMP:20261223T000000Z
@@ -111,12 +83,6 @@ DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
  ne-drache-kokosnuss.html
 URL:https://www.dasdie.de/veranstaltungen-erfurt-spielplan/der-kleine-drach
  e-kokosnuss.html
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ABGESAGT: Der kleine Drache Kokosnuss am 6.1.2027 (laut Veranst
- alter)
-TRIGGER;VALUE=DATE-TIME:20261224T170000Z
-END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -28,18 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f-gibson-club-20261224-feiertag@myeventhub.de
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Berlin:20261224T220000
-DTEND;TZID=Europe/Berlin:20261225T000000
-SUMMARY:Feiertag
-LOCATION:Gibson Club\, Zeil 85-93\, 60313 Frankfurt am Main
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://gibson-club.de/events/
-URL:https://gibson-club.de/events/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f-zoom-20261225-2000-gastone-friends@myeventhub.de
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Berlin:20261225T200000
@@ -239,7 +227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f-festhalle-20261230-unheilig-special-guests-liebe-glaube-monster-tour@
  myeventhub.de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20261230T191500
 DTEND;TZID=Europe/Berlin:20261230T211500
 SUMMARY:Unheilig & Special Guests – Liebe\, Glaube\, Monster Tour 2026/27
@@ -377,7 +365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f-festhalle-20270105-die-fantastischen-vier-der-letzte-bus-final-tour-2
  @myeventhub.de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270105T200000
 DTEND;TZID=Europe/Berlin:20270105T220000
 SUMMARY:Die Fantastischen Vier – Der letzte Bus – Final Tour 26-28 (aus
@@ -406,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f-festhalle-20270106-die-fantastischen-vier-der-letzte-bus-final-tour-2
  @myeventhub.de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270106T200000
 DTEND;TZID=Europe/Berlin:20270106T220000
 SUMMARY:Die Fantastischen Vier – Der letzte Bus – Final Tour 26-28 (aus
@@ -706,6 +694,18 @@ URL:https://gibson-club.de/events/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-bett-20270116-final-darkness@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FINAL DARKNESS
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-neues-theater-hoechst-20270117-1900-queenz-of-piano-piano-cosmos@myev
  enthub.de
 DTSTAMP:20261103T000000Z
@@ -734,25 +734,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f-bett-20270121-staubkind@myeventhub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Staubkind
+SUMMARY:VERLEGT: Staubkind
 LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
-DESCRIPTION:Konzert von Staubkind im bett im Gallus.\nQuelle (bitte vor dem
-  Besuch prüfen): https://bett-frankfurt.de/
+DESCRIPTION:Laut Veranstalterseite „WIRD VERSCHOBEN“\, neuer Termin nic
+ ht genannt.\nQuelle (bitte vor dem Besuch prüfen): https://bett-frankfurt
+ .de/
 URL:https://bett-frankfurt.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f-bett-20270121-staubkind-weil-wir-traeumer-sind-live@myeventhub.de
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:STAUBKIND Weil wir Träumer sind – Live
+SUMMARY:VERLEGT: STAUBKIND Weil wir Träumer sind – Live
 LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
- e/
+DESCRIPTION:Laut Veranstalterseite „WIRD VERSCHOBEN“\, neuer Termin nic
+ ht genannt.\nQuelle (bitte vor dem Besuch prüfen): https://bett-frankfurt
+ .de/
 URL:https://bett-frankfurt.de/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2447,6 +2449,18 @@ URL:https://zoomfrankfurt.com/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-bett-20270405-minelli-dual-tour-2027@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:MINELLI – Dual Tour 2027
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-bett-20270406-sperling@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -2524,14 +2538,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f-bett-20270409-alless@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-SUMMARY:Alless.
+SUMMARY:ABGESAGT: Alless.
 LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
  e/
 URL:https://bett-frankfurt.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Alless. am 9.4.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261226T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3175,6 +3194,18 @@ URL:https://zoomfrankfurt.com/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-bett-20270513-mesh-who-watches-over-me-tour-2027@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:MESH – Who Watches Over Me? Tour 2027
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-zoom-20270514-stereo-mcs-european-tour-2027@myeventhub.de
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Berlin:20270514T190000
@@ -3248,6 +3279,20 @@ LOCATION:ZOOM Frankfurt\, Carl-Benz-Straße 21\, 60386 Frankfurt am Main
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://zoomfrankfurt.com/programm
 URL:https://zoomfrankfurt.com/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-bett-20270516-no-cure-psycho-frame-special-guests-gates-to-hell@myeve
+ nthub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:NO CURE & PSYCHO-FRAME – Special Guests: Gates to Hell\, Boltcutt
+ er
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3460,6 +3505,18 @@ URL:https://zoomfrankfurt.com/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-bett-20270530-ibra-therapie-tour-2027@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:IBRA – Therapie Tour 2027
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-zoom-20270604-filmriss-party-festival-campingplatz-banger@myeventhub.
  de
 DTSTAMP:20261107T000000Z
@@ -3507,6 +3564,18 @@ LOCATION:ZOOM Frankfurt\, Carl-Benz-Straße 21\, 60386 Frankfurt am Main
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://zoomfrankfurt.com/programm
 URL:https://zoomfrankfurt.com/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-bett-20270618-azzis-mit-herz-20-jahre-adler-nacht-3@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Azzis mit Herz – 20 Jahre + Adler Nacht 3
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3891,6 +3960,18 @@ URL:https://zoomfrankfurt.com/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-bett-20271019-matterz-sturm-vor-der-ruhe-tour-2027@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:MATTERZ – Sturm vor der Ruhe Tour 2027
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-bett-20271021-iseo-dodosound@myeventhub.de
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271021
@@ -4000,6 +4081,19 @@ URL:https://zoomfrankfurt.com/programm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f-bett-20271117-en6o-the-official-close-friend-story-tour-2027@myeventh
+ ub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:EN6O – The Official Close Friend Story Tour 2027
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f-zoom-20271118-dub-fx@myeventhub.de
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Berlin:20271118T203000
@@ -4066,6 +4160,33 @@ DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:EISBLUME 15 Winter - Tour
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-bett-20271126-possession-mystifier-leprous-nuclear-solider-more@myeve
+ nthub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Possession\, Mystifier\, Leprous\, Nuclear Solider + more tba
+LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
+ e/
+URL:https://bett-frankfurt.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f-bett-20271127-aluk-todolo-der-blutharsch-and-the-infinite-church@myev
+ enthub.de
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Aluk Todolo\, Der Blutharsch and the Infinite Church of the Leading
+  Hand + more tba
 LOCATION:bett\, Schmidtstraße 12\, 60326 Frankfurt am Main
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://bett-frankfurt.d
  e/

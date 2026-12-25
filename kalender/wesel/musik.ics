@@ -28,17 +28,37 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:wes-scala-kulturspielhaus-20261227-karaoke-abend-die-buehne-gehoert-euc
+ h-christmas-ed@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20261227T190000
+DTEND;TZID=Europe/Berlin:20261227T210000
+SUMMARY:Karaoke Abend – Die Bühne gehört euch! Christmas Edition
+LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
+DESCRIPTION:Einlass 18:00\, Beginn 19:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.scala-kulturspiel
+ haus.de/
+URL:https://www.scala-kulturspielhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wes-scala-kulturspielhaus-20270116-1930-lanko-jahresauftakt-konzert@mye
  venthub.de
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270116T193000
 DTEND;TZID=Europe/Berlin:20270116T213000
-SUMMARY:LANKO Jahresauftakt-Konzert
+SUMMARY:ABGESAGT: LANKO Jahresauftakt-Konzert
 LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
 DESCRIPTION:Konzert im SCALA Kulturspielhaus Wesel.\nEnde: laut Quelle nich
  t angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.scala-kult
  urspielhaus.de/
 URL:https://www.scala-kulturspielhaus.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: LANKO Jahresauftakt-Konzert am 16.1.2027 (laut Verans
+ talter)
+TRIGGER;VALUE=DATE-TIME:20261226T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -52,6 +72,20 @@ LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
 DESCRIPTION:Streichquartett-Konzert.\nEinlass 18:00\, Beginn 19:00 Uhr\nEnd
  e: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): htt
  ps://www.scala-kulturspielhaus.de/
+URL:https://www.scala-kulturspielhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wes-scala-kulturspielhaus-20270121-rockballaden-bei-kerzenschein-zusatz
+ termin@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270121T210000
+DTEND;TZID=Europe/Berlin:20270121T230000
+SUMMARY:Rockballaden bei Kerzenschein – Zusatztermin
+LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
+DESCRIPTION:Einlass 20:30\, Beginn 21:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.scala-kulturspiel
+ haus.de/
 URL:https://www.scala-kulturspielhaus.de/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -555,6 +589,61 @@ SUMMARY:SCALA Jazzband & Friends
 LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.scala-kulturspielhaus.de/
+URL:https://www.scala-kulturspielhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wes-scala-kulturspielhaus-20271215-weihnachtssingen-mit-anja-lerch@myev
+ enthub.de
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20271215T193000
+DTEND;TZID=Europe/Berlin:20271215T213000
+SUMMARY:Weihnachtssingen mit Anja Lerch
+LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
+DESCRIPTION:Einlass 18:30\, Beginn 19:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.scala-kulturspiel
+ haus.de/
+URL:https://www.scala-kulturspielhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wes-scala-kulturspielhaus-20271217-listening-bar-talk-meets-music@myeve
+ nthub.de
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20271217T190000
+DTEND;TZID=Europe/Berlin:20271217T210000
+SUMMARY:Listening Bar – Talk meets Music
+LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
+DESCRIPTION:Einlass 18:45\, Beginn 19:00 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.scala-kulturspiel
+ haus.de/
+URL:https://www.scala-kulturspielhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wes-scala-kulturspielhaus-20271218-post-party-n7-das-original@myeventhu
+ b.de
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20271218T180000
+DTEND;TZID=Europe/Berlin:20271218T200000
+SUMMARY:Post Party N°7 – Das Original
+LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.scala-kulturspielhaus.de/
+URL:https://www.scala-kulturspielhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wes-scala-kulturspielhaus-20280325-udo-singt-udo-eine-musikalische-homm
+ age-an-udo-jue@myeventhub.de
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20280325T193000
+DTEND;TZID=Europe/Berlin:20280325T213000
+SUMMARY:UDO SINGT UDO – Eine musikalische Hommage an Udo Jürgens
+LOCATION:SCALA Kulturspielhaus Wesel\, Wesel
+DESCRIPTION:Einlass 18:30\, Beginn 19:30 Uhr\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.scala-kulturspiel
+ haus.de/
 URL:https://www.scala-kulturspielhaus.de/
 TRANSP:TRANSPARENT
 END:VEVENT
