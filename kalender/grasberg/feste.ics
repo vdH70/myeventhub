@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feste in Grasberg · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270123-kohlfahrt--hits-der-90er--2000er-und-2
+ 01@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T180000
+DTEND;TZID=Europe/Berlin:20270123T200000
+SUMMARY:Kohlfahrt: Hits der 90er\, 2000er und 2010er
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270130-kohlfahrt-best-of@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T180000
+DTEND;TZID=Europe/Berlin:20270130T200000
+SUMMARY:Kohlfahrt Best Of
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270205-kohlfahrt-best-of@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270205T180000
+DTEND;TZID=Europe/Berlin:20270205T200000
+SUMMARY:Kohlfahrt Best Of
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 65 € pro Person\nQuelle (b
+ itte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270206-schlagerkohlfahrt@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270206T180000
+DTEND;TZID=Europe/Berlin:20270206T200000
+SUMMARY:Schlagerkohlfahrt
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270213-kohlfahrt@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T180000
+DTEND;TZID=Europe/Berlin:20270213T200000
+SUMMARY:Kohlfahrt
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270220-ü-40-kohlfahrt@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270220T180000
+DTEND;TZID=Europe/Berlin:20270220T200000
+SUMMARY:Ü-40-Kohlfahrt
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270221-familienkohlfahrt@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T113000
+DTEND;TZID=Europe/Berlin:20270221T133000
+SUMMARY:Familienkohlfahrt
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Familienkohlfahrt mit Kohl-Buffet\, Kinderdisco und Animation\,
+  11:30 bis 17 Uhr.\nEnde: laut Quelle nicht angegeben\nPreis: Erwachsene 5
+ 3\,50 €\nQuelle (bitte vor dem Besuch prüfen): https://party-kohlfahrte
+ n.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270227-kohlfahrt@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T180000
+DTEND;TZID=Europe/Berlin:20270227T200000
+SUMMARY:Kohlfahrt
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270306-kohlfahrt--hits-der-90er--2000er-und-2
+ 01@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T180000
+DTEND;TZID=Europe/Berlin:20270306T200000
+SUMMARY:Kohlfahrt: Hits der 90er\, 2000er und 2010er
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grasberg-grasberger-hof-20270313-kohlfahrt-best-of@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T180000
+DTEND;TZID=Europe/Berlin:20270313T200000
+SUMMARY:Kohlfahrt Best Of
+LOCATION:Grasberger Hof\, Speckmannstraße 58\, 28879 Grasberg
+DESCRIPTION:Kohlfahrt mit Kohl-Menü und Party mit DJ Kai B.\, 18 bis 24 Uh
+ r.\nEnde: laut Quelle nicht angegeben\nPreis: 72\,50 € pro Person\nQuell
+ e (bitte vor dem Besuch prüfen): https://party-kohlfahrten.de/
+URL:https://party-kohlfahrten.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
