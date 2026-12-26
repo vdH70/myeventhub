@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//my Event Hub//Erinnert werden//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Jazz in Neumünster · my Event Hub
+X-WR-CALNAME:Party in Fulda · my Event Hub
 X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
  der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
  esuch die verlinkte Quelle prüfen.
@@ -28,16 +28,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nms-jazzclub-20261225-1900-weihnachtsjazz-fairy-tale-jazz@myeventhub.de
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Berlin:20261225T190000
-DTEND;TZID=Europe/Berlin:20261225T210000
-SUMMARY:Weihnachtsjazz: Fairy Tale Jazz! (ausverkauft)
-LOCATION:Musikschule\, Caspar-von-Saldern-Haus\, Haart 32
-DESCRIPTION:Weihnachtliches Jazzkonzert des Jazz-Clubs Neumünster.\nEnde: 
- laut Quelle nicht angegeben\nAusverkauft\nQuelle (bitte vor dem Besuch pr
- üfen): https://www.xn--jazzclub-neumnster-y6b.de/programm/
-URL:https://www.xn--jazzclub-neumnster-y6b.de/programm/
+UID:fd-kreuz-20261226-back-to-bad@myeventhub.de
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Berlin:20261226T210000
+DTEND;TZID=Europe/Berlin:20261226T230000
+SUMMARY:BACK TO BAD...
+LOCATION:Kulturzentrum Kreuz\, Königstraße 52-54\, 36037 Fulda
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://kreuz.com/
+URL:https://kreuz.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
