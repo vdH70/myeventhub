@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:mei-stadthalle-stern-riesa-20261222-world-of-bricks-erlebe-die-grosse-w
  elt-der-kleinen-beginn@myeventhub.de
@@ -39,6 +56,19 @@ DESCRIPTION:Laufende Ausstellung\; Öffnungszeiten laut Seite 22.12. 14-18\
  , 23.12. 10-18\, 25.12. 14-18\, 26.-30.12. 10-18\, 31.12. 10-16 Uhr\nLaufz
  eit: 22.12.2026 bis 31.12.2026\nQuelle (bitte vor dem Besuch prüfen): htt
  ps://stern-riesa.de/veranstaltungen/
+URL:https://stern-riesa.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mei-stadthalle-stern-riesa-20261231-world-of-bricks-erlebe-die-grosse-w
+ elt-der-kleinen@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T100000
+DTEND;TZID=Europe/Berlin:20261231T120000
+SUMMARY:World of Bricks – Erlebe die große Welt der kleinen Steine
+LOCATION:WT Energiesysteme Arena
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://stern-riesa.de/veranstaltungen/
 URL:https://stern-riesa.de/veranstaltungen/
 TRANSP:TRANSPARENT
 END:VEVENT
