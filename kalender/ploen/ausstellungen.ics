@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ausstellungen in Plön · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ploe-kulturforum-schwimmhalle-20270328-fruehjahrsausstellung-kunstverei
+ n-schwimmhalle-sch-beginn@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Beginn: Frühjahrsausstellung Kunstverein Schwimmhalle Schloss Plö
+ n e.V.
+LOCATION:Kulturforum Schwimmhalle Schloss Plön\, Schlossgebiet 1a\, 24306 
+ Plön
+DESCRIPTION:Frühjahrsausstellung des Kunstvereins in der Schwimmhalle Schl
+ oss Plön.\nLaufzeit: 28.3.2027 bis 25.4.2027\nPreis: Eintritt frei\nQuell
+ e (bitte vor dem Besuch prüfen): https://kulturforum-ploen.de/veranstaltu
+ ngen/liste/
+URL:https://kulturforum-ploen.de/veranstaltungen/liste/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ploe-kulturforum-schwimmhalle-20270328-fruehjahrsausstellung-kunstverei
+ n-schwimmhalle-sch-ende@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Letzter Tag: Frühjahrsausstellung Kunstverein Schwimmhalle Schloss
+  Plön e.V.
+LOCATION:Kulturforum Schwimmhalle Schloss Plön\, Schlossgebiet 1a\, 24306 
+ Plön
+DESCRIPTION:Frühjahrsausstellung des Kunstvereins in der Schwimmhalle Schl
+ oss Plön.\nLaufzeit: 28.3.2027 bis 25.4.2027\nPreis: Eintritt frei\nQuell
+ e (bitte vor dem Besuch prüfen): https://kulturforum-ploen.de/veranstaltu
+ ngen/liste/
+URL:https://kulturforum-ploen.de/veranstaltungen/liste/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

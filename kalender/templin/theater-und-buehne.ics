@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theater & Bühne in Templin · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:um-mkc-templin-20261231-1600-silvesterprogramm-glamour-und-desaster-duo
+ -diagona@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T160000
+DTEND;TZID=Europe/Berlin:20261231T180000
+SUMMARY:Silvesterprogramm: Glamour und Desaster - Duo Diagonal
+LOCATION:Multikulturelles Centrum Templin (MKC)\, Prenzlauer Allee 6\, 1726
+ 8 Templin
+DESCRIPTION:Veranstaltung im Multikulturellen Centrum Templin.\nEnde: laut 
+ Quelle nicht angegeben\nPreis: 25 €\, ermäßigt 22 €\, Kinder 12 €\
+ nQuelle (bitte vor dem Besuch prüfen): https://www.mkc-templin.de/veranst
+ altungen/
+URL:https://www.mkc-templin.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:um-mkc-templin-20270120-2000-gut-im-abgang-kabarett-theater-distel@myev
+ enthub.de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20270120T200000
+DTEND;TZID=Europe/Berlin:20270120T220000
+SUMMARY:Gut im Abgang - Kabarett-Theater Distel
+LOCATION:Multikulturelles Centrum Templin (MKC)\, Prenzlauer Allee 6\, 1726
+ 8 Templin
+DESCRIPTION:Veranstaltung im Multikulturellen Centrum Templin.\nEnde: laut 
+ Quelle nicht angegeben\nPreis: 28 €\nQuelle (bitte vor dem Besuch prüfe
+ n): https://www.mkc-templin.de/veranstaltungen/
+URL:https://www.mkc-templin.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:um-mkc-templin-20270213-2000-offene-buehne-templin@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T200000
+DTEND;TZID=Europe/Berlin:20270213T220000
+SUMMARY:Offene Bühne Templin
+LOCATION:Multikulturelles Centrum Templin (MKC)\, Prenzlauer Allee 6\, 1726
+ 8 Templin
+DESCRIPTION:Veranstaltung im Multikulturellen Centrum Templin.\nEnde: laut 
+ Quelle nicht angegeben\nPreis: Eintritt frei\, Spenden erbeten\nQuelle (bi
+ tte vor dem Besuch prüfen): https://www.mkc-templin.de/veranstaltungen/
+URL:https://www.mkc-templin.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:um-mkc-templin-20270306-2000-friedrich-ii-der-grosse-und-der-mueller-vo
+ n-sansso@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+DTEND;TZID=Europe/Berlin:20270306T220000
+SUMMARY:Friedrich II. - der Große! - und der Müller von Sanssouci - Ucker
+ märkische Bühnen Schwedt
+LOCATION:Multikulturelles Centrum Templin (MKC)\, Prenzlauer Allee 6\, 1726
+ 8 Templin
+DESCRIPTION:Veranstaltung im Multikulturellen Centrum Templin.\nEnde: laut 
+ Quelle nicht angegeben\nPreis: 18 €\, Rentner 15 €\, ermäßigt 9 €\
+ nQuelle (bitte vor dem Besuch prüfen): https://www.mkc-templin.de/veranst
+ altungen/
+URL:https://www.mkc-templin.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:um-mkc-templin-20270416-2000-kiosk-krise-kanzlerschaft-kabarett-theater
+ -distel@myeventhub.de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20270416T200000
+DTEND;TZID=Europe/Berlin:20270416T220000
+SUMMARY:Kiosk. Krise. Kanzlerschaft. - Kabarett-Theater Distel
+LOCATION:Multikulturelles Centrum Templin (MKC)\, Prenzlauer Allee 6\, 1726
+ 8 Templin
+DESCRIPTION:Veranstaltung im Multikulturellen Centrum Templin.\nEnde: laut 
+ Quelle nicht angegeben\nPreis: 25 €\nQuelle (bitte vor dem Besuch prüfe
+ n): https://www.mkc-templin.de/veranstaltungen/
+URL:https://www.mkc-templin.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:um-mkc-templin-20270430-1730-tanzbattle-conexion-umtanz-e-v@myeventhub.
+ de
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Berlin:20270430T173000
+DTEND;TZID=Europe/Berlin:20270430T193000
+SUMMARY:Tanzbattle ConeXion - UMtanz e.V.
+LOCATION:Multikulturelles Centrum Templin (MKC)\, Prenzlauer Allee 6\, 1726
+ 8 Templin
+DESCRIPTION:Veranstaltung im Multikulturellen Centrum Templin.\nEnde: laut 
+ Quelle nicht angegeben\nPreis: 12 €\, ermäßigt 10 €\, Schüler 6 €
+ \nQuelle (bitte vor dem Besuch prüfen): https://www.mkc-templin.de/verans
+ taltungen/
+URL:https://www.mkc-templin.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

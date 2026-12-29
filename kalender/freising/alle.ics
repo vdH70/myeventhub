@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alle Termine in Freising · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fs-schafhof-20261212-charly-ann-cobdak-maschinenspiel-ende@myeventhub.d
+ e
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Letzter Tag: Charly-Ann Cobdak: MaschinenSpiel
+LOCATION:Schafhof – Europäisches Kunstforum Oberbayern\, Am Schafhof 1\,
+  85354 Freising
+DESCRIPTION:Ausstellung im Schafhof Freising.\nLaufzeit: 12.12.2026 bis 28.
+ 2.2027\nQuelle (bitte vor dem Besuch prüfen): https://schafhof-kunstforum
+ .de/
+URL:https://schafhof-kunstforum.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
