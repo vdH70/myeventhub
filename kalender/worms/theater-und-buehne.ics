@@ -1,0 +1,403 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theater & Bühne in Worms · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wo-das-wormser-20270115-2000-die-vodkagespraeche@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+DTEND;TZID=Europe/Berlin:20270115T220000
+SUMMARY:Die Vodkagespräche
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-lincoln-theater-20270115-2000-poetry-slam-worms@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+DTEND;TZID=Europe/Berlin:20270115T220000
+SUMMARY:Poetry Slam Worms
+LOCATION:Lincoln Theater Worms\, Obermarkt 10\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im Lincoln Theater Worms.\nEnde: laut Quelle ni
+ cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://lincolntheat
+ er.de/programm
+URL:https://lincolntheater.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270117-1600-graefin-mariza@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T160000
+DTEND;TZID=Europe/Berlin:20270117T180000
+SUMMARY:Gräfin Mariza
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-lincoln-theater-20270122-2000-katharina-und-christian-gruber@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+DTEND;TZID=Europe/Berlin:20270122T220000
+SUMMARY:Katharina und Christian Gruber
+LOCATION:Lincoln Theater Worms\, Obermarkt 10\, 67547 Worms
+DESCRIPTION:Veranstaltung im Lincoln Theater Worms.\nEnde: laut Quelle nich
+ t angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormse
+ r.de/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270204-2000-don-quijote@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270204T200000
+DTEND;TZID=Europe/Berlin:20270204T220000
+SUMMARY:Don Quijote
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270211-2000-herzfaden@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270211T200000
+DTEND;TZID=Europe/Berlin:20270211T220000
+SUMMARY:Herzfaden
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270219-2000-michl-mueller@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270219T200000
+DTEND;TZID=Europe/Berlin:20270219T220000
+SUMMARY:Michl Müller
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270223-2000-mephisto@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270223T200000
+DTEND;TZID=Europe/Berlin:20270223T220000
+SUMMARY:Mephisto
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-lincoln-theater-20270225-2000-michael-frowin@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270225T200000
+DTEND;TZID=Europe/Berlin:20270225T220000
+SUMMARY:Michael Frowin
+LOCATION:Lincoln Theater Worms\, Obermarkt 10\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im Lincoln Theater Worms.\nEnde: laut Quelle ni
+ cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-worm
+ ser.de/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270303-2000-best-of-musicals-highlights-aus-ueber-20-m
+ usicals@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270303T200000
+DTEND;TZID=Europe/Berlin:20270303T220000
+SUMMARY:Best of Musicals – Highlights aus über 20 Musicals
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-lincoln-theater-20270304-2000-michael-altinger@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270304T200000
+DTEND;TZID=Europe/Berlin:20270304T220000
+SUMMARY:Michael Altinger
+LOCATION:Lincoln Theater Worms\, Obermarkt 10\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im Lincoln Theater Worms.\nEnde: laut Quelle ni
+ cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-worm
+ ser.de/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270305-2000-sven-hieronymus@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T200000
+DTEND;TZID=Europe/Berlin:20270305T220000
+SUMMARY:Sven Hieronymus
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270306-2000-herr-lehmann-elektrolyte-liebe-und-der-sou
+ nd-der-8@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+DTEND;TZID=Europe/Berlin:20270306T220000
+SUMMARY:Herr Lehmann - Elektrolyte\, Liebe und der Sound der 80er
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270307-2000-cum-ex-papers@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T200000
+DTEND;TZID=Europe/Berlin:20270307T220000
+SUMMARY:Cum-Ex Papers
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270310-2000-urban-priol-im-fluss-taeglich-quellfrisch-
+ immer-ak@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270310T200000
+DTEND;TZID=Europe/Berlin:20270310T220000
+SUMMARY:Urban Priol: Im Fluss. Täglich quellfrisch\, immer aktuell
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270312-2000-der-besuch-der-alten-dame@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+DTEND;TZID=Europe/Berlin:20270312T220000
+SUMMARY:Der Besuch der alten Dame
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270314-1600-sherlock-holmes-und-der-hund-der-baskervil
+ les@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270314T160000
+DTEND;TZID=Europe/Berlin:20270314T180000
+SUMMARY:Sherlock Holmes und der Hund der Baskervilles
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270319-2000-koresh-dance-company-modern-und-jazz-dance
+ @myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270319T200000
+DTEND;TZID=Europe/Berlin:20270319T220000
+SUMMARY:Koresh Dance Company: Modern und Jazz Dance
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270320-2000-daniel-luis-autotune@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T200000
+DTEND;TZID=Europe/Berlin:20270320T220000
+SUMMARY:Daniel Luis: Autotune
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270321-2000-fisch-sucht-fahrrad@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T200000
+DTEND;TZID=Europe/Berlin:20270321T220000
+SUMMARY:Fisch sucht Fahrrad
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270403-2000-shockheaded-peter-struwwelpeter@myeventhub
+ .de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270403T200000
+DTEND;TZID=Europe/Berlin:20270403T220000
+SUMMARY:Shockheaded Peter (Struwwelpeter)
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270406-2000-kardinalfehler@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270406T200000
+DTEND;TZID=Europe/Berlin:20270406T220000
+SUMMARY:Kardinalfehler
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270408-2000-begge-peder@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270408T200000
+DTEND;TZID=Europe/Berlin:20270408T220000
+SUMMARY:Begge Peder
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-lincoln-theater-20270410-2000-kay-ray-live-laut-unfassbar-lustig@mye
+ venthub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270410T200000
+DTEND;TZID=Europe/Berlin:20270410T220000
+SUMMARY:Kay Ray live: Laut & unfassbar lustig
+LOCATION:Lincoln Theater Worms\, Obermarkt 10\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im Lincoln Theater Worms.\nEnde: laut Quelle ni
+ cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-worm
+ ser.de/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270411-1800-hans-joachim-heist-darueber-kann-ich-nicht
+ -lachen@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270411T180000
+DTEND;TZID=Europe/Berlin:20270411T200000
+SUMMARY:Hans-Joachim Heist: Darüber kann ich nicht lachen!
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270417-2000-beatles-tanzabend@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270417T200000
+DTEND;TZID=Europe/Berlin:20270417T220000
+SUMMARY:Beatles Tanzabend
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-lincoln-theater-20270422-2000-sonja-pikart@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270422T200000
+DTEND;TZID=Europe/Berlin:20270422T220000
+SUMMARY:Sonja Pikart
+LOCATION:Lincoln Theater Worms\, Obermarkt 10\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im Lincoln Theater Worms.\nEnde: laut Quelle ni
+ cht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-worm
+ ser.de/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-das-wormser-20270424-2000-mundstuhl-wir-kommen@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270424T200000
+DTEND;TZID=Europe/Berlin:20270424T220000
+SUMMARY:Mundstuhl: Wir kommen!
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+DESCRIPTION:Bühnenprogramm im WORMSER in Worms.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.das-wormser.d
+ e/das-wormser/veranstaltungen/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

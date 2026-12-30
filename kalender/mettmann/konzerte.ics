@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Konzerte in Mettmann · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270117-1700-klassiker-der-romantischen-klavie
+ rliteratur@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T170000
+DTEND;TZID=Europe/Berlin:20270117T190000
+SUMMARY:Klassiker der romantischen Klavierliteratur
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270131-1900-ardu-a-cappella-magic-aus-irland@
+ myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T190000
+DTEND;TZID=Europe/Berlin:20270131T210000
+SUMMARY:Ardú A Cappella: Magic aus Irland
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270214-1900-echoes-in-blue-latin-jazz-und-cla
+ ssic-fusion@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T190000
+DTEND;TZID=Europe/Berlin:20270214T210000
+SUMMARY:Echoes in Blue: Latin Jazz und Classic Fusion
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270418-1900-trio-naturton-virtuose-kammermusi
+ k@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T190000
+DTEND;TZID=Europe/Berlin:20270418T210000
+SUMMARY:Trio Naturton: Virtuose Kammermusik
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

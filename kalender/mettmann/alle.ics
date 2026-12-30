@@ -1,0 +1,392 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alle Termine in Mettmann · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270103-1200-familienfuehrung-steinzeit@myeventh
+ ub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270103T120000
+DTEND;TZID=Europe/Berlin:20270103T140000
+SUMMARY:Familienführung - Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270103-1300-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270103T130000
+DTEND;TZID=Europe/Berlin:20270103T150000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270105-1100-familienfuehrung-steinzeit@myeventh
+ ub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T110000
+DTEND;TZID=Europe/Berlin:20270105T130000
+SUMMARY:Familienführung - Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270105-1200-familien-bogenschiessen-im-neandert
+ al@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T120000
+DTEND;TZID=Europe/Berlin:20270105T140000
+SUMMARY:Familien-Bogenschießen im Neandertal
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Bogenschießen für Familien\; weitere Startzeiten 12:45\, 13:3
+ 0\, 14:15 und 15:00 Uhr.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte
+  vor dem Besuch prüfen): https://neanderthal.de/de/dein-erlebnis/veransta
+ ltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270105-1300-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T130000
+DTEND;TZID=Europe/Berlin:20270105T150000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270106-1200-mitmach-fuehrung@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270106T120000
+DTEND;TZID=Europe/Berlin:20270106T140000
+SUMMARY:Mitmach-Führung
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270106-1400-mit-dem-wischmopp-durch-die-steinze
+ it@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270106T140000
+DTEND;TZID=Europe/Berlin:20270106T160000
+SUMMARY:Mit dem Wischmopp durch die Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270110-1320-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270110T132000
+DTEND;TZID=Europe/Berlin:20270110T152000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270110-1400-familienfuehrung-steinzeit@myeventh
+ ub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270110T140000
+DTEND;TZID=Europe/Berlin:20270110T160000
+SUMMARY:Familienführung - Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270116-1100-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270116T110000
+DTEND;TZID=Europe/Berlin:20270116T130000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270117-1400-familienfuehrung-steinzeit@myeventh
+ ub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T140000
+DTEND;TZID=Europe/Berlin:20270117T160000
+SUMMARY:Familienführung - Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270117-1700-klassiker-der-romantischen-klavie
+ rliteratur@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T170000
+DTEND;TZID=Europe/Berlin:20270117T190000
+SUMMARY:Klassiker der romantischen Klavierliteratur
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270124-1400-familienfuehrung-steinzeit@myeventh
+ ub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T140000
+DTEND;TZID=Europe/Berlin:20270124T160000
+SUMMARY:Familienführung - Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270129-1400-erinnern-im-neandertal-fuehrung-zur
+ -geschichte-der@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270129T140000
+DTEND;TZID=Europe/Berlin:20270129T160000
+SUMMARY:Erinnern im Neandertal: Führung zur Geschichte der NS-Zeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270130-1200-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T120000
+DTEND;TZID=Europe/Berlin:20270130T140000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270131-1200-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T120000
+DTEND;TZID=Europe/Berlin:20270131T140000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270131-1300-familienfuehrung-steinzeit@myeventh
+ ub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T130000
+DTEND;TZID=Europe/Berlin:20270131T150000
+SUMMARY:Familienführung - Steinzeit
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270131-1900-ardu-a-cappella-magic-aus-irland@
+ myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T190000
+DTEND;TZID=Europe/Berlin:20270131T210000
+SUMMARY:Ardú A Cappella: Magic aus Irland
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270205-1400-doggy-day@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270205T140000
+DTEND;TZID=Europe/Berlin:20270205T160000
+SUMMARY:Doggy Day
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Veranstaltung im Neanderthal Museum Mettmann.\nEnde: laut Quell
+ e nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neandert
+ hal.de/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270206-1400-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270206T140000
+DTEND;TZID=Europe/Berlin:20270206T160000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-neanderthal-museum-20270207-1200-familien-fuehrung-playmobil@myevent
+ hub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T120000
+DTEND;TZID=Europe/Berlin:20270207T140000
+SUMMARY:Familien-Führung Playmobil
+LOCATION:Neanderthal Museum\, Talstraße 300\, 40822 Mettmann
+DESCRIPTION:Führung im Neanderthal Museum Mettmann.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://neanderthal.d
+ e/de/dein-erlebnis/veranstaltungen
+URL:https://neanderthal.de/de/dein-erlebnis/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270214-1900-echoes-in-blue-latin-jazz-und-cla
+ ssic-fusion@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T190000
+DTEND;TZID=Europe/Berlin:20270214T210000
+SUMMARY:Echoes in Blue: Latin Jazz und Classic Fusion
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270307-1900-gude-leude-gude-show@myeventhub.d
+ e
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T190000
+DTEND;TZID=Europe/Berlin:20270307T210000
+SUMMARY:Gude Leude – Gude Show!
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Bühnenprogramm in der Kulturvilla Mettmann.\nEnde: laut Quelle
+  nicht angegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Bes
+ uch prüfen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270418-1900-trio-naturton-virtuose-kammermusi
+ k@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T190000
+DTEND;TZID=Europe/Berlin:20270418T210000
+SUMMARY:Trio Naturton: Virtuose Kammermusik
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Konzert in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht a
+ ngegeben\nPreis: VVK 25 €\, AK 30 €\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270425-1600-drachenblut-und-bluemchenpflaster
+ @myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270425T160000
+DTEND;TZID=Europe/Berlin:20270425T180000
+SUMMARY:Drachenblut und Blümchenpflaster
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Kinder- und Familienveranstaltung in der Kulturvilla Mettmann.\
+ nEnde: laut Quelle nicht angegeben\nPreis: VVK 10 €\, TK 12 €\nQuelle 
+ (bitte vor dem Besuch prüfen): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-kulturvilla-mettmann-20270430-1900-tanz-in-den-mai@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270430T190000
+DTEND;TZID=Europe/Berlin:20270430T210000
+SUMMARY:Tanz in den Mai
+LOCATION:Kulturvilla Mettmann\, Beckershoffstraße 20\, 40822 Mettmann
+DESCRIPTION:Party in der Kulturvilla Mettmann.\nEnde: laut Quelle nicht ang
+ egeben\nPreis: VVK 15 €\, AK 20 €\nQuelle (bitte vor dem Besuch prüfe
+ n): https://www.kulturvilla.com/programm/
+URL:https://www.kulturvilla.com/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
