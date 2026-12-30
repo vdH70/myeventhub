@@ -28,32 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ka-badisches-staatstheater-20261229-1930-die-tote-stadt@myeventhub.de
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Berlin:20261229T193000
-DTEND;TZID=Europe/Berlin:20261229T213000
-SUMMARY:Die tote Stadt
-LOCATION:Großes Haus
-DESCRIPTION:Musiktheater des Badischen Staatstheaters (Großes Haus).\nEnde
- : laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): http
- s://www.staatstheater-karlsruhe.de/spielplan/dezember/
-URL:https://www.staatstheater-karlsruhe.de/spielplan/dezember/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ka-tollhaus-20261229-gravity-other-myths-ten-thousand-hours@myeventhub.
- de
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Berlin:20261229T200000
-DTEND;TZID=Europe/Berlin:20261229T220000
-SUMMARY:Gravity & Other Myths – Ten Thousand Hours
-LOCATION:Kulturzentrum Tollhaus\, Alter Schlachthof 35\, 76131 Karlsruhe
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://tickets.tollhaus.de/catalog/articles
-URL:https://tickets.tollhaus.de/catalog/articles
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ka-badisches-staatstheater-20261230-1900-haensel-und-gretel@myeventhub.
  de
 DTSTAMP:20261223T000000Z
@@ -107,7 +81,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ka-tollhaus-20261230-gravity-other-myths-ten-thousand-hours@myeventhub.
  de
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20261230T200000
 DTEND;TZID=Europe/Berlin:20261230T220000
 SUMMARY:Gravity & Other Myths – Ten Thousand Hours
@@ -172,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ka-tollhaus-20261231-gravity-other-myths-ten-thousand-hours@myeventhub.
  de
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20261231T200000
 DTEND;TZID=Europe/Berlin:20261231T220000
 SUMMARY:Gravity & Other Myths – Ten Thousand Hours
@@ -382,7 +356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ka-tollhaus-20270108-michael-krebs-optimismus-jetzt-stark-reduziert@mye
  venthub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:Michael Krebs – Optimismus. Jetzt stark reduziert
@@ -511,14 +485,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ka-badisches-staatstheater-20270114-bu-soezler-bizim-die-worte-gehoeren
  -uns@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20270114T100000
 DTEND;TZID=Europe/Berlin:20270114T120000
-SUMMARY:Bu sözler bizim – Die Worte gehören uns
+SUMMARY:ABGESAGT: Bu sözler bizim – Die Worte gehören uns
 LOCATION:Insel
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.staatstheater-karlsruhe.de/spielplan/januar/
 URL:https://www.staatstheater-karlsruhe.de/spielplan/januar/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Bu sözler bizim – Die Worte gehören uns am 14.1.2
+ 027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261231T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

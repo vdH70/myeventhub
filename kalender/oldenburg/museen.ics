@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:ol-computermuseum-20260404-50-jahre-apple-ende@myeventhub.de
 DTSTAMP:20261031T000000Z
@@ -99,20 +82,6 @@ LOCATION:Landesmuseum Kunst & Kultur Oldenburg (Schloss)\, Damm 1\, 26135 O
 DESCRIPTION:Laufzeit: 28.11.2026 bis 7.3.2027\nQuelle (bitte vor dem Besuch
   prüfen): https://www.landesmuseum-ol.de/ausstellungen.html
 URL:https://www.landesmuseum-ol.de/ausstellungen.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ol-computermuseum-20261229-daddeln-mit-gluehwein@myeventhub.de
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Berlin:20261229T160000
-DTEND;TZID=Europe/Berlin:20261229T180000
-SUMMARY:Daddeln mit Glühwein
-LOCATION:Oldenburger Computer-Museum\, Bahnhofsplatz 10\, 26122 Oldenburg
-DESCRIPTION:Retro-Konsolen spielen für Familien\, dazu Glühwein (16–20 
- Uhr).\nEnde: laut Quelle nicht angegeben\nPreis: Eintritt: 5 €\nQuelle (
- bitte vor dem Besuch prüfen): https://www.computermuseum-oldenburg.de/OCM
- _Folder_Q4_2026.pdf
-URL:https://www.computermuseum-oldenburg.de/OCM_Folder_Q4_2026.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

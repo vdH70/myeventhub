@@ -28,19 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ka-badisches-staatstheater-20261229-1800-robin-hood@myeventhub.de
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Berlin:20261229T180000
-DTEND;TZID=Europe/Berlin:20261229T200000
-SUMMARY:Robin Hood
-LOCATION:Insel
-DESCRIPTION:Kindertheater des Badischen Staatstheaters (Insel).\nEnde: laut
-  Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://ww
- w.staatstheater-karlsruhe.de/spielplan/dezember/
-URL:https://www.staatstheater-karlsruhe.de/spielplan/dezember/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ka-badisches-staatstheater-20261230-1800-der-satanarchaeoluegenialkohoe
  llische-wunschpunsch@myeventhub.de
 DTSTAMP:20261223T000000Z
@@ -176,27 +163,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ka-badisches-staatstheater-20270111-der-zauberer-von-oz@myeventhub.de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20270111T090000
 DTEND;TZID=Europe/Berlin:20270111T110000
-SUMMARY:Der Zauberer von Oz
+SUMMARY:ABGESAGT: Der Zauberer von Oz
 LOCATION:Großes Haus
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.staatstheater-karlsruhe.de/spielplan/januar/
 URL:https://www.staatstheater-karlsruhe.de/spielplan/januar/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Der Zauberer von Oz am 11.1.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261231T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ka-badisches-staatstheater-20270111-der-zauberer-von-oz-1100@myeventhub
  .de
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20270111T110000
 DTEND;TZID=Europe/Berlin:20270111T130000
-SUMMARY:Der Zauberer von Oz
+SUMMARY:ABGESAGT: Der Zauberer von Oz
 LOCATION:Großes Haus
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.staatstheater-karlsruhe.de/spielplan/januar/
 URL:https://www.staatstheater-karlsruhe.de/spielplan/januar/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Der Zauberer von Oz am 11.1.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20261231T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -495,6 +492,19 @@ DTSTART;TZID=Europe/Berlin:20270125T110000
 DTEND;TZID=Europe/Berlin:20270125T130000
 SUMMARY:2. Konzert für die Kleinsten – Wenn die Wut trommelt
 LOCATION:Insel
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.staatstheater-karlsruhe.de/spielplan/januar/
+URL:https://www.staatstheater-karlsruhe.de/spielplan/januar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ka-badisches-staatstheater-20270130-der-satanarchaeoluegenialkohoellisc
+ he-wunschpunsch@myeventhub.de
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T160000
+DTEND;TZID=Europe/Berlin:20270130T180000
+SUMMARY:Der satanarchäolügenialkohöllische Wunschpunsch
+LOCATION:Insel\, Karlstr. 49b
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.staatstheater-karlsruhe.de/spielplan/januar/
 URL:https://www.staatstheater-karlsruhe.de/spielplan/januar/
