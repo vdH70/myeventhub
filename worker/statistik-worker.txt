@@ -199,7 +199,30 @@ async function api(request, env) {
     jeTag: Object.entries(perDay).sort(), seiten: top(seiten, 50).map(([k, n]) => [k, n, sekSeite[k] ? Math.round(sekSeite[k] / n) : null]), sekSum, sekAufrufe: du.length ? views : 0, herkunft: top(herkunft, 30), klicks: top(klicks, 60), klicksN, suchbegriffe, sucheN, google, stand: new Date(now).toISOString() } };
 }
 
+// 31.12.2026 (Thomas): täglicher Bericht per E-Mail. Cron-Trigger (z. B. 30 5 * * * = 06:30/07:30 Uhr deutsche Zeit), Versand über Resend.
+// Geheimnisse: RESEND_KEY (API-Schlüssel), MAIL_AN (deine Empfängeradresse; bei Resend ohne eigene Domain nur die Adresse des Resend-Kontos).
+// Optional: MAIL_VON (Absender, Standard onboarding@resend.dev). Berichtet werden Besuche und Seitenaufrufe, KEINE einzelnen Personen.
+const esc = t => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+async function bericht(env) {
+  if (!env.RESEND_KEY || !env.MAIL_AN) return;
+  const r = await api(new Request('https://intern/api', { method: 'POST', headers: { authorization: 'Bearer ' + env.STAT_KENNWORT }, body: JSON.stringify({ tage: 8 }) }), env);
+  const b = r.body; if (r.status !== 200) throw new Error(b.fehler || 'Auswertung fehlgeschlagen');
+  const tage = b.jeTag, gestern = tage[tage.length - 2], woche = tage.slice(0, -1);
+  const sum = (a, i) => a.reduce((n, x) => n + x[1][i], 0);
+  const zeilen = woche.slice().reverse().map(([d, [a, v]]) => '<tr><td>' + d + '</td><td align="right">' + v + '</td><td align="right">' + a + '</td></tr>').join('');
+  const html = '<div style="font-family:Arial,sans-serif;font-size:15px"><h2>my Event Hub – Besucher gestern (' + gestern[0] + ')</h2>' +
+    '<p><b>' + gestern[1][1] + '</b> Besuche, <b>' + gestern[1][0] + '</b> Seitenaufrufe</p>' +
+    '<p>Letzte 7 Tage: ' + sum(woche.slice(-7), 1) + ' Besuche, ' + sum(woche.slice(-7), 0) + ' Seitenaufrufe</p>' +
+    '<table cellpadding="4" style="border-collapse:collapse"><tr><th align="left">Tag</th><th>Besuche</th><th>Aufrufe</th></tr>' + zeilen + '</table>' +
+    '<p>Heute bis jetzt: ' + tage[tage.length - 1][1][1] + ' Besuche</p>' +
+    '<p style="color:#666;font-size:13px">Gezählt wird nur myeventhub.de, ohne Cookies und Kennungen: Besuche und Seitenaufrufe, nicht einzelne Personen. Details: myeventhub.de/statistik/</p></div>';
+  const res = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: 'Bearer ' + env.RESEND_KEY, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: 'my Event Hub <' + (env.MAIL_VON || 'onboarding@resend.dev') + '>', to: [env.MAIL_AN], subject: 'Besucher gestern: ' + gestern[1][1] + ' Besuche, ' + gestern[1][0] + ' Aufrufe', html }) });
+  if (!res.ok) throw new Error('Mailversand: ' + res.status + ' ' + (await res.text()).slice(0, 200));
+}
+
 export default {
+  async scheduled(event, env, ctx) { ctx.waitUntil(bericht(env)); },
   async fetch(request, env, ctx) {
     const url = new URL(request.url), origin = request.headers.get('origin') || '';
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
@@ -207,6 +230,18 @@ export default {
     if (url.pathname === '/h' && request.method === 'POST') {
       if (ORIGINS.has(origin)) { const body = await request.text(); ctx.waitUntil(hit(request.headers.get('user-agent') || '', body, env).catch(() => {})); }
       return new Response(null, { status: 204, headers: cors(origin) });
+    }
+    if (url.pathname === '/tagessummen' && request.method === 'POST') { // 31.12.2026: Nur-Lese-Zugang NUR für Tagessummen (Besuche/Aufrufe je Tag), eigener Schlüssel LESE_KEY
+      const pw = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+      if (!env.LESE_KEY || env.LESE_KEY.length < 20 || !pw || !sameSecret(pw, env.LESE_KEY)) { await wait(1500); return new Response('{"fehler":"Schlüssel falsch."}\n', { status: 401, headers: { 'content-type': 'application/json' } }); }
+      try { const r = await api(new Request('https://intern/api', { method: 'POST', headers: { authorization: 'Bearer ' + env.STAT_KENNWORT }, body: JSON.stringify({ tage: 7 }) }), env);
+        return new Response(JSON.stringify({ tage: r.body.jeTag.map(([d, [a, v]]) => ({ tag: d, besuche: v, aufrufe: a })), stand: r.body.stand }), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+      } catch (e) { return new Response('{"fehler":"Fehler"}\n', { status: 500 }); }
+    }
+    if (url.pathname === '/test-bericht' && request.method === 'POST') {
+      const pw = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+      if (!env.STAT_KENNWORT || !pw || !sameSecret(pw, env.STAT_KENNWORT)) return new Response('Kennwort falsch.\n', { status: 401 });
+      try { await bericht(env); return new Response('Bericht gesendet.\n'); } catch (e) { return new Response('Fehler: ' + (e && e.message || e) + '\n', { status: 500 }); }
     }
     if (url.pathname === '/api' && request.method === 'POST') {
       try { const r = await api(request, env); return json(r.body, r.status, origin); }
