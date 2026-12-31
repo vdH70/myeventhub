@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lesungen in Bielefeld · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bi-nrzp-20270122-lyrikabend@myeventhub.de
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lyrikabend
+LOCATION:Nr. z. P.\, Bielefeld
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://nrzp.de/programm
+URL:https://nrzp.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-nrzp-20270222-lesung-gemeinwohloekonomie@myeventhub.de
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Lesung Gemeinwohlökonomie
+LOCATION:Nr. z. P.\, Bielefeld
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://nrzp.de/programm
+URL:https://nrzp.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-nrzp-20270319-lesung-susanne-siegert@myeventhub.de
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Lesung Susanne Siegert
+LOCATION:Nr. z. P.\, Bielefeld
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://nrzp.de/programm
+URL:https://nrzp.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

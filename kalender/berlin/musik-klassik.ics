@@ -28,18 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b-berliner-dom-20261230-beethoven-9-sinfonie@myeventhub.de
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Beethoven: 9. Sinfonie
-LOCATION:Berliner Dom\, Am Lustgarten\, 10178 Berlin
-DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://shop.berlinerdom
- .de/Event/Kachel/konzert/54717?wert=Promotion
-URL:https://shop.berlinerdom.de/Event/Kachel/konzert/54717?wert=Promotion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ber-staatsoper-20261231-konzert-zum-jahreswechsel@myeventhub.de
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Berlin:20261231T170000
@@ -92,7 +80,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b-bka-theater-20270105-unerhoerte-musik-karine-gilanyan-ingolfur-vilhja
  lm@myeventhub.de
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Berlin:20270105T200000
 DTEND;TZID=Europe/Berlin:20270105T220000
 SUMMARY:Unerhörte Musik: Karine Gilanyan & Ingólfur Vilhjálmsson
@@ -144,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b-bka-theater-20270112-unerhoerte-musik-rachel-c-walker-antonio-gaggian
  o@myeventhub.de
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Berlin:20270112T200000
 DTEND;TZID=Europe/Berlin:20270112T220000
 SUMMARY:Unerhörte Musik: Rachel C. Walker & Antonio Gaggiano
@@ -659,6 +647,18 @@ URL:https://shop.berlinerdom.de/Event/Kachel/konzert/54717?wert=Promotion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b-bka-theater-20270330-unerhoerte-musik@myeventhub.de
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Berlin:20270330T200000
+DTEND;TZID=Europe/Berlin:20270330T220000
+SUMMARY:Unerhörte Musik
+LOCATION:BKA Theater\, Mehringdamm 34\, 10961 Berlin
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.bka-theater.de/spielplan.php
+URL:https://www.bka-theater.de/spielplan.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ber-uber-arena-20270401-clair-obscur-expedition-33-a-painted-symphony@m
  yeventhub.de
 DTSTAMP:20261011T000000Z
@@ -669,6 +669,18 @@ LOCATION:Uber Arena\, Uber Platz 1\, 10243 Berlin
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.uber-arena.de/events
 URL:https://www.uber-arena.de/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b-bka-theater-20270406-unerhoerte-musik@myeventhub.de
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Berlin:20270406T200000
+DTEND;TZID=Europe/Berlin:20270406T220000
+SUMMARY:Unerhörte Musik
+LOCATION:BKA Theater\, Mehringdamm 34\, 10961 Berlin
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.bka-theater.de/spielplan.php
+URL:https://www.bka-theater.de/spielplan.php
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

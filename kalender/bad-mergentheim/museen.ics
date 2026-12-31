@@ -10,23 +10,6 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VTIMEZONE
-TZID:Europe/Berlin
-BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-TZNAME:CEST
-DTSTART:19700329T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-DTSTART:19701025T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:tbb-residenzschloss-mergentheim-20261024-elefanten-wildtiere-und-kultur
  ikonen-ende@myeventhub.de
@@ -44,24 +27,6 @@ DESCRIPTION:Sonderausstellung über Elefanten als Wildtiere und kulturelle
 URL:https://www.schloss-mergentheim.de/besuchsinformation/fuehrungen-verans
  taltungen/weitere-informationen-zum-ausgewaehlten-angebot/elefanten-wildti
  ere-und-kulturikonen/9129/754697
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tbb-residenzschloss-mergentheim-20261230-stark-sanft-und-klug-familienf
- uehrung-zu-elefanten@myeventhub.de
-DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Berlin:20261230T143000
-DTEND;TZID=Europe/Berlin:20261230T163000
-SUMMARY:Stark\, sanft und klug! – Familienführung zu Elefanten
-LOCATION:Residenzschloss Mergentheim (Deutschordensmuseum)\, Schloss 16\, 9
- 7980 Bad Mergentheim
-DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
-  prüfen): https://www.schloss-mergentheim.de/besuchsinformation/fuehrunge
- n-veranstaltungen/weitere-informationen-zum-ausgewaehlten-angebot/stark-sa
- nft-und-klug/9144/755789
-URL:https://www.schloss-mergentheim.de/besuchsinformation/fuehrungen-verans
- taltungen/weitere-informationen-zum-ausgewaehlten-angebot/stark-sanft-und-
- klug/9144/755789
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
