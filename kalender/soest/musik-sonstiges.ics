@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:so-alter-schlachthof-20270117-fee-penafiel-die-wolken-ueber-uns@myevent
  hub.de
@@ -21,6 +38,37 @@ LOCATION:Kulturhaus Alter Schlachthof Soest\, Ulrichertor 4\, 59494 Soest
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://schlachthof-soes
  t.de/
 URL:https://schlachthof-soest.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270124-1900-berlin-comedian-harmonists-wunder-gib
+ t-es-immer-wi@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T190000
+DTEND;TZID=Europe/Berlin:20270124T210000
+SUMMARY:Berlin Comedian Harmonists – Wunder gibt es immer wieder
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Konzert in der Stadthalle Soest.\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/d
+ e/veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270404-1600-schlager-spass-mit-andy-borg-claudia-
+ jung-und-chri@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270404T160000
+DTEND;TZID=Europe/Berlin:20270404T180000
+SUMMARY:Schlager & Spaß mit Andy Borg\, Claudia Jung und Chris Andrews
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Schlagershow in der Stadthalle Soest.\nEnde: laut Quelle nicht 
+ angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest
+ .de/de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee1207
+ 3=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

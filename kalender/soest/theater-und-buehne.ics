@@ -10,6 +10,53 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270104-1700-international-european-ballet-der-nus
+ sknacker@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270104T170000
+DTEND;TZID=Europe/Berlin:20270104T190000
+SUMMARY:International European Ballet – Der Nussknacker
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Ballett in der Stadthalle Soest.\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/d
+ e/veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270105-2000-achtsam-morden-durch-bewusste-ernaehr
+ ung@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T200000
+DTEND;TZID=Europe/Berlin:20270105T220000
+SUMMARY:Achtsam morden durch bewusste Ernährung
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Theaterabend in der Stadthalle Soest.\nEnde: laut Quelle nicht 
+ angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest
+ .de/de/veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:so-alter-schlachthof-20270106-live-multivisionsshow-norwegen-schweden-r
  einhard-p@myeventhub.de
@@ -52,6 +99,96 @@ URL:https://schlachthof-soest.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:so-stadthalle-soest-20270121-2000-alfons-klasse@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+DTEND;TZID=Europe/Berlin:20270121T220000
+SUMMARY:Alfons – Klasse!
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Kabarett in der Stadthalle Soest.\nEnde: laut Quelle nicht ange
+ geben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/
+ de/veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270126-2000-bodo-wartke-was-wenn-doch@myeventhub.
+ de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270126T200000
+DTEND;TZID=Europe/Berlin:20270126T220000
+SUMMARY:Bodo Wartke: Was\, wenn doch?
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Klavierkabarett in der Stadthalle Soest.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-so
+ est.de/de/veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270130-2000-herr-schroeder-der-rest-ist-hausaufga
+ be@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270130T200000
+DTEND;TZID=Europe/Berlin:20270130T220000
+SUMMARY:Herr Schröder – Der Rest ist Hausaufgabe
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Comedy in der Stadthalle Soest.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/de
+ /veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270131-1900-doc-caro-live-lebe-jetzt@myeventhub.d
+ e
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T190000
+DTEND;TZID=Europe/Berlin:20270131T210000
+SUMMARY:Doc Caro LIVE – Lebe jetzt!
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Bühnenprogramm in der Stadthalle Soest.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-so
+ est.de/de/veranstaltungen/stadthalle/veranstaltungskalender.php
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270212-2000-nikita-miller-natural-born-miller@mye
+ venthub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270212T200000
+DTEND;TZID=Europe/Berlin:20270212T220000
+SUMMARY:Nikita Miller – Natural Born Miller
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Comedy in der Stadthalle Soest.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/de
+ /veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=2
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270213-2000-juergen-b-hausmann-dat-is-e-ding@myev
+ enthub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T200000
+DTEND;TZID=Europe/Berlin:20270213T220000
+SUMMARY:Jürgen B. Hausmann – Dat is e Ding!
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Kabarett in der Stadthalle Soest\, Ersatztermin für den 18.04.
+ 2026.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch pr
+ üfen): https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veransta
+ ltungskalender.php?pageIdbee12073=2
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:so-alter-schlachthof-20270220-pam-pengco-ich-entschuldige-mich-im-vorau
  s@myeventhub.de
 DTSTAMP:20261107T000000Z
@@ -77,6 +214,69 @@ URL:https://schlachthof-soest.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:so-stadthalle-soest-20270304-2000-ein-herz-und-eine-seele-fruehjahrsput
+ z-silvesterpu@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270304T200000
+DTEND;TZID=Europe/Berlin:20270304T220000
+SUMMARY:Ein Herz und eine Seele – Frühjahrsputz & Silvesterpunsch
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Theaterabend in der Stadthalle Soest.\nEnde: laut Quelle nicht 
+ angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest
+ .de/de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee1207
+ 3=2
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270305-2000-thomas-philipzen-gaeste-christian-sch
+ ulte-loh-und@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T200000
+DTEND;TZID=Europe/Berlin:20270305T220000
+SUMMARY:Thomas Philipzen & Gäste: Christian Schulte-Loh und Martin Zingshe
+ im
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Kabarett in der Stadthalle Soest.\nEnde: laut Quelle nicht ange
+ geben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/
+ de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=2
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270311-2000-gamechanger-by-bastian-bielendorfer@m
+ yeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270311T200000
+DTEND;TZID=Europe/Berlin:20270311T220000
+SUMMARY:GameChanger by Bastian Bielendorfer
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Comedy in der Stadthalle Soest.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/de
+ /veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=2
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270313-1930-musical-starlights-best-of-musicals@m
+ yeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T193000
+DTEND;TZID=Europe/Berlin:20270313T213000
+SUMMARY:Musical Starlights – Best of Musicals
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Musicalgala in der Stadthalle Soest.\nEnde: laut Quelle nicht a
+ ngegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.
+ de/de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073
+ =2
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:so-alter-schlachthof-20270313-robert-alan-aua-das-war-schoen@myeventhub
  .de
 DTSTAMP:20261107T000000Z
@@ -90,6 +290,68 @@ URL:https://schlachthof-soest.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:so-stadthalle-soest-20270318-2000-sven-bensmann-svenomenal@myeventhub.d
+ e
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270318T200000
+DTEND;TZID=Europe/Berlin:20270318T220000
+SUMMARY:Sven Bensmann – Svenomenal
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Comedy in der Stadthalle Soest.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/de
+ /veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270409-2000-das-geld-liegt-auf-der-fensterbank-ma
+ rie-glorreich@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270409T200000
+DTEND;TZID=Europe/Berlin:20270409T220000
+SUMMARY:Das Geld liegt auf der Fensterbank\, Marie – Glorreich versieben
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Kabarett in der Stadthalle Soest.\nEnde: laut Quelle nicht ange
+ geben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/
+ de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270416-2000-bjoern-von-morgenstern-kreisverkehrfe
+ st-2-zusatzsh@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270416T200000
+DTEND;TZID=Europe/Berlin:20270416T220000
+SUMMARY:Björn von Morgenstern – Kreisverkehrfest (2. Zusatzshow)
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Bühnenprogramm in der Stadthalle Soest.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-so
+ est.de/de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee1
+ 2073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270417-2000-bjoern-von-morgenstern-kreisverkehrfe
+ st@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270417T200000
+DTEND;TZID=Europe/Berlin:20270417T220000
+SUMMARY:Björn von Morgenstern – Kreisverkehrfest
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Bühnenprogramm in der Stadthalle Soest.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-so
+ est.de/de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee1
+ 2073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:so-alter-schlachthof-20270417-lennart-schilgen@myeventhub.de
 DTSTAMP:20261114T000000Z
 DTSTART;VALUE=DATE:20270417
@@ -99,6 +361,51 @@ LOCATION:Kulturhaus Alter Schlachthof Soest\, Ulrichertor 4\, 59494 Soest
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://schlachthof-soes
  t.de/
 URL:https://schlachthof-soest.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270418-1900-bjoern-von-morgenstern-kreisverkehrfe
+ st-zusatzshow@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T190000
+DTEND;TZID=Europe/Berlin:20270418T210000
+SUMMARY:Björn von Morgenstern – Kreisverkehrfest (Zusatzshow)
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Bühnenprogramm in der Stadthalle Soest.\nEnde: laut Quelle nic
+ ht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-so
+ est.de/de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee1
+ 2073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270424-2000-zensation-chinas-grossmeister-der-bal
+ ance@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270424T200000
+DTEND;TZID=Europe/Berlin:20270424T220000
+SUMMARY:ZENsation – Chinas Großmeister der Balance
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Show in der Stadthalle Soest.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/de/v
+ eranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:so-stadthalle-soest-20270425-1800-hagen-rether-liebe@myeventhub.de
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Berlin:20270425T180000
+DTEND;TZID=Europe/Berlin:20270425T200000
+SUMMARY:Hagen Rether – Liebe
+LOCATION:Stadthalle Soest\, Dasselwall 1\, 59494 Soest
+DESCRIPTION:Kabarett in der Stadthalle Soest.\nEnde: laut Quelle nicht ange
+ geben\nQuelle (bitte vor dem Besuch prüfen): https://www.so-ist-soest.de/
+ de/veranstaltungen/stadthalle/veranstaltungskalender.php?pageIdbee12073=3
+URL:https://www.so-ist-soest.de/de/veranstaltungen/stadthalle/veranstaltung
+ skalender.php?pageIdbee12073=3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
