@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Führungen in Coesfeld · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:coe-stadtmuseum-das-tor-20270114-1800-fuehrung-helden-taeter-opfer@myev
+ enthub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270114T180000
+DTEND;TZID=Europe/Berlin:20270114T200000
+SUMMARY:Führung: Helden\, Täter\, Opfer
+LOCATION:Stadtmuseum DAS TOR\, Mühlenplatz 3\, 48653 Coesfeld
+DESCRIPTION:Themenführung im Stadtmuseum Coesfeld\, ohne Anmeldung.\nEnde:
+  laut Quelle nicht angegeben\nPreis: Kostenlos\nQuelle (bitte vor dem Besu
+ ch prüfen): https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veran
+ staltungen
+URL:https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coe-stadtmuseum-das-tor-20270210-1800-uebersichtsfuehrung-durch-die-dau
+ erausstellung@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270210T180000
+DTEND;TZID=Europe/Berlin:20270210T200000
+SUMMARY:Übersichtsführung durch die Dauerausstellung
+LOCATION:Stadtmuseum DAS TOR\, Mühlenplatz 3\, 48653 Coesfeld
+DESCRIPTION:Themenführung im Stadtmuseum Coesfeld\, ohne Anmeldung.\nEnde:
+  laut Quelle nicht angegeben\nPreis: Kostenlos\nQuelle (bitte vor dem Besu
+ ch prüfen): https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veran
+ staltungen
+URL:https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coe-stadtmuseum-das-tor-20270310-1800-830-jahre-stadt-coesfeld-geschich
+ te-der-stadtentwi@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270310T180000
+DTEND;TZID=Europe/Berlin:20270310T200000
+SUMMARY:830 Jahre Stadt Coesfeld. Geschichte der Stadtentwicklung
+LOCATION:Stadtmuseum DAS TOR\, Mühlenplatz 3\, 48653 Coesfeld
+DESCRIPTION:Themenführung im Stadtmuseum Coesfeld\, ohne Anmeldung.\nEnde:
+  laut Quelle nicht angegeben\nPreis: Kostenlos\nQuelle (bitte vor dem Besu
+ ch prüfen): https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veran
+ staltungen
+URL:https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coe-stadtmuseum-das-tor-20270414-1800-biografien-in-der-ausstellung-per
+ soenliche-einblic@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270414T180000
+DTEND;TZID=Europe/Berlin:20270414T200000
+SUMMARY:Biografien in der Ausstellung. Persönliche Einblicke in vergangene
+  Zeiten
+LOCATION:Stadtmuseum DAS TOR\, Mühlenplatz 3\, 48653 Coesfeld
+DESCRIPTION:Themenführung im Stadtmuseum Coesfeld\, ohne Anmeldung.\nEnde:
+  laut Quelle nicht angegeben\nPreis: Kostenlos\nQuelle (bitte vor dem Besu
+ ch prüfen): https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veran
+ staltungen
+URL:https://stadtmuseum.coesfeld.de/programm/fuehrungen-und-veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

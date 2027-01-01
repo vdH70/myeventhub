@@ -1,0 +1,278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Theater & Bühne in Arnstadt · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270117-1800-friss-oder-stirb-die-kochshow@myevent
+ hub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T180000
+DTEND;TZID=Europe/Berlin:20270117T200000
+SUMMARY:„Friss oder stirb“ – Die Kochshow
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Unterhaltungsshow im Theater Arnstadt.\nEnde: laut Quelle nicht
+  angegeben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstad
+ t.de/programm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270123-1930-kabarett-zwiebelknolle-am-anfang-war-
+ es-schoen@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T193000
+DTEND;TZID=Europe/Berlin:20270123T213000
+SUMMARY:Kabarett Zwiebelknolle – Am Anfang war es schön
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Kabarett im Theater Arnstadt.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/prog
+ ramm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270124-1600-infinity-circus@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T160000
+DTEND;TZID=Europe/Berlin:20270124T180000
+SUMMARY:Infinity Circus
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Show im Theater Arnstadt.\nEnde: laut Quelle nicht angegeben\nQ
+ uelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/programm
+ /
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270131-1600-magisches-suedindien@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270131T160000
+DTEND;TZID=Europe/Berlin:20270131T180000
+SUMMARY:Magisches Südindien
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Multivisionsshow im Theater Arnstadt.\nEnde: laut Quelle nicht 
+ angegeben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt
+ .de/programm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270207-1930-it-s-showtime@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T193000
+DTEND;TZID=Europe/Berlin:20270207T213000
+SUMMARY:It's Showtime
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Musical im Theater Arnstadt.\nEnde: laut Quelle nicht angegeben
+ \nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/progr
+ amm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270212-1930-meine-tolle-scheidung@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270212T193000
+DTEND;TZID=Europe/Berlin:20270212T213000
+SUMMARY:Meine tolle Scheidung
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Schauspiel im Theater Arnstadt.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/pr
+ ogramm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270213-1930-travestie-de-luxe-taeuschungsmanoever
+ @myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270213T193000
+DTEND;TZID=Europe/Berlin:20270213T213000
+SUMMARY:Travestie de Luxe – Täuschungsmanöver
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Unterhaltungsshow im Theater Arnstadt.\nEnde: laut Quelle nicht
+  angegeben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstad
+ t.de/programm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270219-1930-die-grabowskis-die-unteren-10-000@mye
+ venthub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270219T193000
+DTEND;TZID=Europe/Berlin:20270219T213000
+SUMMARY:Die Grabowskis – Die unteren 10.000
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Unterhaltungsabend im Theater Arnstadt.\nEnde: laut Quelle nich
+ t angegeben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnsta
+ dt.de/programm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270221-1800-faust-meets-gretchen@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T180000
+DTEND;TZID=Europe/Berlin:20270221T200000
+SUMMARY:Faust meets Gretchen
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Schauspiel im Theater Arnstadt.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/pr
+ ogramm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270226-1930-der-koenig-der-bloeden-2@myeventhub.d
+ e
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270226T193000
+DTEND;TZID=Europe/Berlin:20270226T213000
+SUMMARY:Der König der Blöden 2
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Comedy im Theater Arnstadt.\nEnde: laut Quelle nicht angegeben\
+ nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/progra
+ mm/
+URL:https://theater-arnstadt.de/programm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270304-1930-poetry-slam@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270304T193000
+DTEND;TZID=Europe/Berlin:20270304T213000
+SUMMARY:Poetry Slam
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Poetry Slam im Theater Arnstadt.\nEnde: laut Quelle nicht angeg
+ eben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/p
+ rogramm/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270312-1930-der-sohn@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270312T193000
+DTEND;TZID=Europe/Berlin:20270312T213000
+SUMMARY:Der Sohn
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Schauspiel im Theater Arnstadt.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/pr
+ ogramm/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270321-1600-die-herkuleskeule-9m2-800-kalt@myeven
+ thub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T160000
+DTEND;TZID=Europe/Berlin:20270321T180000
+SUMMARY:Die Herkuleskeule: 9m2 – 800€ kalt
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Kabarett im Theater Arnstadt.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/prog
+ ramm/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270404-1800-mystic-moments-zaubershow@myeventhub.
+ de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270404T180000
+DTEND;TZID=Europe/Berlin:20270404T200000
+SUMMARY:„Mystic Moments“ – Zaubershow
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Zaubershow im Theater Arnstadt.\nEnde: laut Quelle nicht angege
+ ben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/pr
+ ogramm/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270411-1600-kabarett-academixer-da-flattert-der-o
+ strock@myeventhub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270411T160000
+DTEND;TZID=Europe/Berlin:20270411T180000
+SUMMARY:Kabarett academixer: Da flattert der Ostrock
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Kabarett im Theater Arnstadt.\nEnde: laut Quelle nicht angegebe
+ n\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/prog
+ ramm/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270418-1800-the-firebirds-burlesque-show@myeventh
+ ub.de
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T180000
+DTEND;TZID=Europe/Berlin:20270418T200000
+SUMMARY:The Firebirds Burlesque Show
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Revue im Theater Arnstadt.\nEnde: laut Quelle nicht angegeben\n
+ Quelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/program
+ m/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ik-theater-arnstadt-20270430-1930-die-grosse-musical-nacht@myeventhub.d
+ e
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Berlin:20270430T193000
+DTEND;TZID=Europe/Berlin:20270430T213000
+SUMMARY:Die große Musical-Nacht
+LOCATION:Theater Arnstadt (Theater im Schlossgarten)\, Schlossgarten 1\, 99
+ 310 Arnstadt
+DESCRIPTION:Musicalabend im Theater Arnstadt.\nEnde: laut Quelle nicht ange
+ geben\nQuelle (bitte vor dem Besuch prüfen): https://theater-arnstadt.de/
+ programm/page/2/
+URL:https://theater-arnstadt.de/programm/page/2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
