@@ -349,7 +349,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hn-harmonie-20270105-1930-neujahrskonzert-des-wuerttembergischen-kammer
  orche@myeventhub.de
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270105T193000
 DTEND;TZID=Europe/Berlin:20270105T213000
 SUMMARY:Neujahrskonzert des Württembergischen Kammerorchesters
@@ -388,7 +388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:msp-stadthalle-lohr-20270106-neujahrskonzert-kreisorchester-msp@myevent
  hub.de
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270106T180000
 DTEND;TZID=Europe/Berlin:20270106T200000
 SUMMARY:Neujahrskonzert Kreisorchester MSP
@@ -787,7 +787,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:msp-stadthalle-lohr-20270116-the-12-tenors@myeventhub.de
-DTSTAMP:20261030T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270116T200000
 DTEND;TZID=Europe/Berlin:20270116T220000
 SUMMARY:The 12 Tenors
@@ -879,14 +879,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:msp-stadthalle-lohr-20270117-django-asuel@myeventhub.de
-DTSTAMP:20261030T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270117T170000
 DTEND;TZID=Europe/Berlin:20270117T190000
-SUMMARY:Django Asül
+SUMMARY:ABGESAGT: Django Asül
 LOCATION:Stadthalle Lohr\, Jahnstraße 8\, 97816 Lohr a.Main
 DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
   prüfen): https://www.stadthalle-lohr.de/programm/
 URL:https://www.stadthalle-lohr.de/programm/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Django Asül am 17.1.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20270103T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
