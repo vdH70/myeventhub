@@ -67,15 +67,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hh-fabrik-20270109-reverend-hardy-hardon-the-church-of-elvis@myeventhub
  .de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
-SUMMARY:Reverend Hardy Hardon & The Church of Elvis
+SUMMARY:ABGESAGT: Reverend Hardy Hardon & The Church of Elvis
 LOCATION:Fabrik\, Barnerstraße 36\, 22765 Hamburg
 DESCRIPTION:Kong of Rock´n Roll Tour.\nEinlass 19:00\, Beginn 20:00 Uhr\nE
  nde: laut Quelle nicht angegeben\nPreis: 34\,00 €\nQuelle (bitte vor dem
   Besuch prüfen): https://fabrik.de/programm
 URL:https://fabrik.de/programm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Reverend Hardy Hardon & The Church of Elvis am 9.1.20
+ 27 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20270103T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -105,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hh-fabrik-20270110-wishbone-ash@myeventhub.de
-DTSTAMP:20261011T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270110T190000
 DTEND;TZID=Europe/Berlin:20270110T210000
 SUMMARY:Wishbone Ash
@@ -142,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hh-grosse-freiheit-36-20270115-barock@myeventhub.de
-DTSTAMP:20260925T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:BAROCK
