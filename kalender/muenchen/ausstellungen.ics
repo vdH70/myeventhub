@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:m-monacensia-20241027-maria-theresia-23-biografie-einer-muenchner-villa
  -ende@myeventhub.de
@@ -335,6 +352,20 @@ URL:https://www.kunsthalle-muc.de/barcelona/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:m-sammlung-goetz-20261117-jeff-wall-ende@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Letzter Tag: Jeff Wall
+LOCATION:Sammlung Goetz – Schaufenster\, Pacellistraße 5\, 80333 Münche
+ n
+DESCRIPTION:Ausstellung in der Sammlung Goetz /Schaufenster.\nLaufzeit: 17.
+ 11.2026 bis 30.4.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.
+ sammlung-goetz.de/
+URL:https://www.sammlung-goetz.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:m-architekturmuseum-tum-20261119-air-conditioned-architektur-zwischen-b
  ehaglichkeit-ende@myeventhub.de
 DTSTAMP:20261030T000000Z
@@ -473,6 +504,21 @@ LOCATION:Farbenladen
 DESCRIPTION:Laufzeit: 8.1.2027 bis 29.1.2027\nQuelle (bitte vor dem Besuch 
  prüfen): https://www.feierwerk.de/konzert-kulturprogramm/kkp
 URL:https://www.feierwerk.de/konzert-kulturprogramm/kkp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-bergson-20270204-1800-bergson-gallery-eroeffnet-you-can-t-unsee-this-
+ one@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270204T180000
+DTEND;TZID=Europe/Berlin:20270204T200000
+SUMMARY:Bergson Gallery eröffnet: YOU CAN'T UNSEE THIS & ONE YEAR WARRANTY
+LOCATION:Bergson Kunstkraftwerk\, Am Bergson Kunstkraftwerk 2\, 81245 Münc
+ hen
+DESCRIPTION:Ausstellungseröffnung in der Bergson Gallery.\nEnde: laut Quel
+ le nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://bergson
+ .com/
+URL:https://bergson.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

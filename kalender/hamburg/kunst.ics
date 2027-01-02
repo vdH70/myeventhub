@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:hh-mkg-20250801-xuly-bet-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
@@ -248,6 +265,20 @@ URL:https://www.deichtorhallen.de/de/ausstellungen/hito-steyerl/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hh-kunsthaus-20261105-stille-post-kastania-waldmueller-ende@myeventhub.
+ de
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Letzter Tag: Stille Post – Kastania Waldmüller
+LOCATION:Kunsthaus Hamburg\, Klosterwall 15\, 20095 Hamburg
+DESCRIPTION:Ausstellung im Kunsthaus Hamburg.\nLaufzeit: 5.11.2026 bis 31.1
+ .2027\nQuelle (bitte vor dem Besuch prüfen): https://www.kunsthaushamburg
+ .de/
+URL:https://www.kunsthaushamburg.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hh-deichtorhallen-20261120-expanded-horizons-neue-fotografische-perspek
  tiven-ende@myeventhub.de
 DTSTAMP:20261024T000000Z
@@ -297,6 +328,19 @@ URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/unstable-media-21s
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hh-kunsthaus-20261121-future-continuous-ende@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Letzter Tag: Future Continuous
+LOCATION:Kunsthaus Hamburg\, Klosterwall 15\, 20095 Hamburg
+DESCRIPTION:Ausstellung im Kunsthaus Hamburg.\nLaufzeit: 21.11.2026 bis 10.
+ 1.2027\nQuelle (bitte vor dem Besuch prüfen): https://www.kunsthaushambur
+ g.de/
+URL:https://www.kunsthaushamburg.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hh-mkg-20261127-contemporary-craft-kobina-adusah-ende@myeventhub.de
 DTSTAMP:20261011T000000Z
 DTSTART;VALUE=DATE:20270425
@@ -307,6 +351,105 @@ LOCATION:Museum für Kunst und Gewerbe Hamburg (MK&G)\, Steintorplatz\, 200
 DESCRIPTION:Laufzeit: 27.11.2026 bis 25.4.2027\nQuelle (bitte vor dem Besuc
  h prüfen): https://www.mkg-hamburg.de/ausstellungen
 URL:https://www.mkg-hamburg.de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-kunsthaus-20270110-1400-future-continuous-finissage-mit-performances
+ @myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270110T140000
+DTEND;TZID=Europe/Berlin:20270110T160000
+SUMMARY:Future Continuous: Finissage mit Performances
+LOCATION:Kunsthaus Hamburg\, Klosterwall 15\, 20095 Hamburg
+DESCRIPTION:Finissage bis 18 Uhr mit Performances von Jagrut Raval und Kenn
+ eth Lin.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.kunsthaushamburg.de/
+URL:https://www.kunsthaushamburg.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-geschichtsort-stadthaus-20270118-1800-die-plastiktuete@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270118T180000
+DTEND;TZID=Europe/Berlin:20270118T200000
+SUMMARY:Die Plastiktüte
+LOCATION:Geschichtsort Stadthaus\, Stadthausbrücke 6\, 20355 Hamburg
+DESCRIPTION:Vortrag und Gespräch im Geschichtsort Stadthaus.\nEnde: laut Q
+ uelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://stad
+ thaus.gedenkstaetten-hamburg.de/de/veranstaltungen
+URL:https://stadthaus.gedenkstaetten-hamburg.de/de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-kulturkirche-altona-20270124-1700-neuseeland-hautnah@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270124T170000
+DTEND;TZID=Europe/Berlin:20270124T190000
+SUMMARY:Neuseeland hautnah
+LOCATION:Kulturkirche Altona\, Bei der Johanniskirche 22\, 22767 Hamburg
+DESCRIPTION:Multimedia-Vortrag in der Kulturkirche Altona.\nEnde: laut Quel
+ le nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://kulturk
+ irche.de/termine/
+URL:https://kulturkirche.de/termine/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-sasel-haus-20270219-1900-resilienz-meine-ganz-persoenliche-superkraf
+ t@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270219T190000
+DTEND;TZID=Europe/Berlin:20270219T210000
+SUMMARY:RESILIENZ – meine ganz persönliche Superkraft
+LOCATION:Sasel-Haus\, Saseler Parkweg 3\, 22393 Hamburg
+DESCRIPTION:Veranstaltung im Sasel-Haus.\nEnde: laut Quelle nicht angegeben
+ \nQuelle (bitte vor dem Besuch prüfen): https://sasel-haus.de/veranstaltu
+ ngen/
+URL:https://sasel-haus.de/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-geschichtsort-stadthaus-20270222-1800-edith-sichel-als-kind-nach-arg
+ entinien-vertrieben@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270222T180000
+DTEND;TZID=Europe/Berlin:20270222T200000
+SUMMARY:Edith Sichel – als Kind nach Argentinien vertrieben
+LOCATION:Geschichtsort Stadthaus\, Stadthausbrücke 6\, 20355 Hamburg
+DESCRIPTION:Film und Vortrag im Geschichtsort Stadthaus.\nEnde: laut Quelle
+  nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://stadthaus
+ .gedenkstaetten-hamburg.de/de/veranstaltungen
+URL:https://stadthaus.gedenkstaetten-hamburg.de/de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-gedenkstaette-fuhlsbuettel-20270316-1800-zwischen-justiz-und-ss-verf
+ olgung-verantwortung-un@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270316T180000
+DTEND;TZID=Europe/Berlin:20270316T200000
+SUMMARY:Zwischen Justiz und SS: Verfolgung\, Verantwortung und Erinnerung h
+ eute
+LOCATION:Gedenkstätte Fuhlsbüttel (KZ und Strafanstalten Fuhlsbüttel)\, 
+ Suhrenkamp 98\, 22335 Hamburg
+DESCRIPTION:Vortrag und Gespräch in der Gedenkstätte Fuhlsbüttel.\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://fuhlsbuettel.gedenkstaetten-hamburg.de/de/veranstaltungen
+URL:https://fuhlsbuettel.gedenkstaetten-hamburg.de/de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-geschichtsort-stadthaus-20270319-1800-zwischen-hamburg-und-oslo-taet
+ erschaft-verfolgung@myeventhub.de
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Berlin:20270319T180000
+DTEND;TZID=Europe/Berlin:20270319T200000
+SUMMARY:Zwischen Hamburg und Oslo: Täterschaft\, Verfolgung und die Erinne
+ rung in den Familien
+LOCATION:Geschichtsort Stadthaus\, Stadthausbrücke 6\, 20355 Hamburg
+DESCRIPTION:Vortrag und Gespräch im Geschichtsort Stadthaus.\nEnde: laut Q
+ uelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https://stad
+ thaus.gedenkstaetten-hamburg.de/de/veranstaltungen
+URL:https://stadthaus.gedenkstaetten-hamburg.de/de/veranstaltungen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
