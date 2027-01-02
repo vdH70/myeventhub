@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:ke-kuenstlerhaus-20270220-faettes-b@myeventhub.de
 DTSTAMP:20261213T000000Z
@@ -35,6 +52,20 @@ LOCATION:Künstlerhaus Kempten\, Beethovenstraße 2\, 87435 Kempten (Allgä
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.kuenstlerhau
  s-kempten.de/news/veranstaltungen/
 URL:https://www.kuenstlerhaus-kempten.de/news/veranstaltungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ke-kuenstlerhaus-20271209-django-3000@myeventhub.de
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=Europe/Berlin:20271209T200000
+DTEND;TZID=Europe/Berlin:20271209T220000
+SUMMARY:DJANGO 3000
+LOCATION:Künstlerhaus Kempten\, Beethovenstraße 2\, 87435 Kempten (Allgä
+ u)
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.kuenstlerhaus-kempten.de/2027/12/09/09-12-27-django
+ -3000/
+URL:https://www.kuenstlerhaus-kempten.de/2027/12/09/09-12-27-django-3000/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

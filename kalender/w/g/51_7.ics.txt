@@ -901,7 +901,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ms-halle-muensterland-20270104-wiener-johann-strauss-konzert-gala@myeve
  nthub.de
-DTSTAMP:20261224T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270104T193000
 DTEND;TZID=Europe/Berlin:20270104T213000
 SUMMARY:Wiener Johann Strauß Konzert-Gala
@@ -1436,7 +1436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:so-stadthalle-werl-20270108-epische-musik-zu-der-herr-der-ringe@myevent
  hub.de
-DTSTAMP:20261024T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270108T170000
 DTEND;TZID=Europe/Berlin:20270108T190000
 SUMMARY:Epische Musik zu „Der Herr der Ringe“
@@ -1449,7 +1449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:so-stadthalle-werl-20270108-the-music-of-hans-zimmer-others-a-celebrati
  on-of-f@myeventhub.de
-DTSTAMP:20261024T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:The Music of Hans Zimmer & Others – a Celebration of Film Music
@@ -2975,7 +2975,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:so-stadthalle-werl-20270115-lieder-unseres-lebens-die-80er@myeventhub.d
  e
-DTSTAMP:20261024T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T220000
 SUMMARY:Lieder unseres Lebens – die 80er
@@ -3080,7 +3080,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ha-ischelandhalle-20270115-phoenix-hagen-fitness-first-wuerzburg-ba-200
  0@myeventhub.de
-DTSTAMP:20261201T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T220000
 SUMMARY:Phoenix Hagen – Fitness First Würzburg Baskets
@@ -3190,14 +3190,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ms-sputnikhalle-20270116-rock-cafe@myeventhub.de
-DTSTAMP:20261213T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Rock Café
+SUMMARY:ABGESAGT: Rock Café
 LOCATION:Sputnikhalle\, Am Hawerkamp 31 c\, 48155 Münster
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://sputnikhalle.de/
  page/2/
 URL:https://sputnikhalle.de/page/2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABGESAGT: Rock Café am 16.1.2027 (laut Veranstalter)
+TRIGGER;VALUE=DATE-TIME:20270103T170000Z
+END:VALARM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4474,6 +4479,18 @@ LOCATION:LVM-Preußenstadion\, Münster
 DESCRIPTION:3. Liga\, 20. Spieltag\nQuelle (bitte vor dem Besuch prüfen): 
  https://scpreussen-muenster.de/profis/saison/spielplan/
 URL:https://scpreussen-muenster.de/profis/saison/spielplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-sputnikhalle-20270123-alles-ausser-bohlen-die-80er-party-die-rockt-d
+ j-ni@myeventhub.de
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Alles außer Bohlen – die 80er-Party die rockt! (DJ Niggels)
+LOCATION:Sputnikhalle\, Am Hawerkamp 31 c\, 48155 Münster
+DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://sputnikhalle.de/
+URL:https://sputnikhalle.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5759,6 +5776,19 @@ DESCRIPTION:Konzert im Hot Jazz Club am Hafen.\nQuelle (bitte vor dem Besuc
  ist&tribe_paged=4
 URL:https://www.hotjazzclub.de/events/liste/?tribe_event_display=list&tribe
  _paged=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-sputnikhalle-20270130-onemore-luft-laune-die-kreativparty@myeventhub
+ .de
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:OneMore Luft&Laune – Die Kreativparty
+LOCATION:Sputnikhalle\, Am Hawerkamp 31 c\, 48155 Münster
+DESCRIPTION:Nachholtermin vom 07.11.2026.\nQuelle (bitte vor dem Besuch pr
+ üfen): https://sputnikhalle.de/page/2/
+URL:https://sputnikhalle.de/page/2/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:ler-bouleplatz-borkum-20261226-luettje-markt-borkum-beginn@myeventhub.d
  e
@@ -43,6 +60,50 @@ DESCRIPTION:Winterlicher Treffpunkt im Inselzentrum mit Getränken\, Speise
  -2/2026-12-26/
 URL:https://www.borkum.de/veranstaltung/luettje-markt-borkum-2025-2/2026-12
  -26/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ler-kulturinsel-borkum-20270115-danz-up-de-deel-meets-trachtengruppe@my
+ eventhub.de
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=Europe/Berlin:20270115T193000
+DTEND;TZID=Europe/Berlin:20270115T213000
+SUMMARY:Danz up de Deel meets Trachtengruppe
+LOCATION:Kulturinsel Borkum\, Goethestraße 25\, 26757 Borkum
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://www.borkum.de/veranstalter/kur-und-touristikservice-bor
+ kum/
+URL:https://www.borkum.de/veranstalter/kur-und-touristikservice-borkum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ler-walinsel-borkum-20270609-weinfest-beginn@myeventhub.de
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Beginn: Weinfest
+LOCATION:Walinsel Borkum\, Obere Promenade\, Jann-Berghaus-Straße\, 26757 
+ Borkum
+DESCRIPTION:Laufzeit: 9.6.2027 bis 16.6.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.borkum.de/veranstalter/kur-und-touristikservice-bork
+ um/seite/3/
+URL:https://www.borkum.de/veranstalter/kur-und-touristikservice-borkum/seit
+ e/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ler-walinsel-borkum-20270609-weinfest-ende@myeventhub.de
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Letzter Tag: Weinfest
+LOCATION:Walinsel Borkum\, Obere Promenade\, Jann-Berghaus-Straße\, 26757 
+ Borkum
+DESCRIPTION:Laufzeit: 9.6.2027 bis 16.6.2027\nQuelle (bitte vor dem Besuch 
+ prüfen): https://www.borkum.de/veranstalter/kur-und-touristikservice-bork
+ um/seite/3/
+URL:https://www.borkum.de/veranstalter/kur-und-touristikservice-borkum/seit
+ e/3/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
