@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ausstellungen in Dreieich · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:of-dreieich-museum-20270107-deutsch-ist-beautiful-eine-liebeserklaerung
+ -an-die-beginn@myeventhub.de
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Beginn: Deutsch ist Beautiful! Eine Liebeserklärung an die Deutsch
+ e Sprache
+LOCATION:Dreieich-Museum (Burg Hayn)\, Fahrgasse 52\, 63303 Dreieich
+DESCRIPTION:Ausstellung im Dreieich-Museum (bis 14. Februar 2027)\nLaufzeit
+ : 7.1.2027 bis 14.2.2027\nQuelle (bitte vor dem Besuch prüfen): https://w
+ ww.dreieich-museum.de/de/museum/aktuelle-ausstellung
+URL:https://www.dreieich-museum.de/de/museum/aktuelle-ausstellung
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:of-dreieich-museum-20270107-deutsch-ist-beautiful-eine-liebeserklaerung
+ -an-die-ende@myeventhub.de
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Letzter Tag: Deutsch ist Beautiful! Eine Liebeserklärung an die De
+ utsche Sprache
+LOCATION:Dreieich-Museum (Burg Hayn)\, Fahrgasse 52\, 63303 Dreieich
+DESCRIPTION:Ausstellung im Dreieich-Museum (bis 14. Februar 2027)\nLaufzeit
+ : 7.1.2027 bis 14.2.2027\nQuelle (bitte vor dem Besuch prüfen): https://w
+ ww.dreieich-museum.de/de/museum/aktuelle-ausstellung
+URL:https://www.dreieich-museum.de/de/museum/aktuelle-ausstellung
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
