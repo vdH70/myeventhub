@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:ef-musikpark-20270108-dark-tekk-feat-eycer-cracky-koksberg-and-more@mye
  venthub.de
@@ -22,6 +39,20 @@ DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.mupa.club/ev
  ents/dark-tekk-feat-eycer-cracky-koksberg-and-more-08-01-2027
 URL:https://www.mupa.club/events/dark-tekk-feat-eycer-cracky-koksberg-and-m
  ore-08-01-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef-engelsburg-20270122-best-of-both-worlds-2010-banger-vs-techno-trance
+ @myeventhub.de
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T230000
+DTEND;TZID=Europe/Berlin:20270123T010000
+SUMMARY:Best of both worlds – 2010/Banger vs Techno/Trance
+LOCATION:Kulturzentrum Engelsburg\, Allerheiligenstraße 20/21\, 99084 Erfu
+ rt
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://engelsburg.club/programm/
+URL:https://engelsburg.club/programm/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

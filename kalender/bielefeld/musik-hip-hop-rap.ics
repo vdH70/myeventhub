@@ -10,6 +10,23 @@ X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:bi-prime-20270205-azet-live-prime-bielefeld@myeventhub.de
 DTSTAMP:20261227T000000Z
@@ -20,6 +37,18 @@ LOCATION:PRIME Bielefeld\, Duisburger Str. 25\, 33647 Bielefeld
 DESCRIPTION:Quelle (bitte vor dem Besuch prüfen): https://www.prime-night.
  de/events/azet-live-prime-bielefeld-05-02-2027
 URL:https://www.prime-night.de/events/azet-live-prime-bielefeld-05-02-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bi-stereo-20270305-rap-ueber-hass-party@myeventhub.de
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T230000
+DTEND;TZID=Europe/Berlin:20270306T010000
+SUMMARY:Rap Über Hass - Party
+LOCATION:Stereo Live Club\, Boulevard 1\, 33613 Bielefeld
+DESCRIPTION:Ende: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch
+  prüfen): https://stereo-bielefeld.de/events
+URL:https://stereo-bielefeld.de/events
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
