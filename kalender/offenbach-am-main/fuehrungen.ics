@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//my Event Hub//Erinnert werden//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Führungen in Offenbach am Main · my Event Hub
+X-WR-CALDESC:Termine von https://www.myeventhub.de\, direkt von den Seiten 
+ der Veranstalter und Spielstätten. Angaben ohne Gewähr\, bitte vor dem B
+ esuch die verlinkte Quelle prüfen.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:of-ledermuseum-20270109-1400-leder-geschichten-wir-familienfuehrung-und
+ -worksho@myeventhub.de
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Berlin:20270109T140000
+DTEND;TZID=Europe/Berlin:20270109T160000
+SUMMARY:LEDER.GESCHICHTEN.WIR (Familienführung und Workshop)
+LOCATION:Deutsches Ledermuseum\, Frankfurter Straße 86\, 63067 Offenbach a
+ m Main
+DESCRIPTION:Interaktive Familienführung mit Workshop im Deutschen Ledermus
+ eum.\nEnde: laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prü
+ fen): https://www.ledermuseum.de/programm
+URL:https://www.ledermuseum.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:of-ledermuseum-20270110-1500-lederwelten-fuehrung-in-der-ausstellung-am
+ -wendepu@myeventhub.de
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Berlin:20270110T150000
+DTEND;TZID=Europe/Berlin:20270110T170000
+SUMMARY:LEDERWELTEN (Führung in der Ausstellung „AM WENDEPUNKT: Das Deut
+ sche Ledermuseum“)
+LOCATION:Deutsches Ledermuseum\, Frankfurter Straße 86\, 63067 Offenbach a
+ m Main
+DESCRIPTION:Führung durch die Ausstellung im Deutschen Ledermuseum.\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.ledermuseum.de/programm
+URL:https://www.ledermuseum.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:of-ledermuseum-20270117-1500-am-wendepunkt-fuehrung-in-der-ausstellung-
+ am-wende@myeventhub.de
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T150000
+DTEND;TZID=Europe/Berlin:20270117T170000
+SUMMARY:AM WENDEPUNKT (Führung in der Ausstellung „AM WENDEPUNKT: Das De
+ utsche Ledermuseum“)
+LOCATION:Deutsches Ledermuseum\, Frankfurter Straße 86\, 63067 Offenbach a
+ m Main
+DESCRIPTION:Führung durch die Ausstellung im Deutschen Ledermuseum.\nEnde:
+  laut Quelle nicht angegeben\nQuelle (bitte vor dem Besuch prüfen): https
+ ://www.ledermuseum.de/programm
+URL:https://www.ledermuseum.de/programm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
